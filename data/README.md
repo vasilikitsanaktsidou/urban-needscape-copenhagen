@@ -1,12 +1,12 @@
-# Data
+﻿# Data
 
 This folder contains the venue **metadata** for the thesis *Mapping Human Needs from
-Urban Venue Data — Urban Needscape of Copenhagen*. The review text that the analysis
-is built on is **deliberately not included** in this repository — see below.
+Urban Venue Data β€” Urban Needscape of Copenhagen*. The review text that the analysis
+is built on is **deliberately not included** in this repository β€” see below.
 
 ## `master_venues_metadata.csv`
 
-The canonical venue set: **1,418 food-and-drink venues** (603 restaurants, 519 cafés,
+The canonical venue set: **1,418 food-and-drink venues** (603 restaurants, 519 cafΓ©s,
 296 bars) across eight Copenhagen districts, with **40,111 Google Maps reviews**
 collected in total (the reviews themselves are excluded; only the per-venue count is
 kept here).
@@ -25,12 +25,12 @@ kept here).
 | `website`             | str     | Venue website from OSM (missing for 472 venues)                     |
 | `opening_hours`       | str     | Opening hours from OSM (missing for 483 venues)                     |
 
-Districts: Indre By (584), Vesterbro-Kongens Enghave (207), Nørrebro (158),
-Frederiksberg (154), Østerbro (131), Amager Vest (84), Amager Øst (62), Bispebjerg (38).
+Districts: Indre By (584), Vesterbro-Kongens Enghave (207), NΓΈrrebro (158),
+Frederiksberg (154), Γsterbro (131), Amager Vest (84), Amager Γst (62), Bispebjerg (38).
 
 ## How this dataset was built
 
-1. **Venue discovery** (`notebooks/data_collection_new.ipynb`): cafés, restaurants and
+1. **Venue discovery** (`notebooks/data_collection_new.ipynb`): cafΓ©s, restaurants and
    bars extracted from OpenStreetMap for the eight districts (2,500+ candidate venues).
 2. **Review collection.** Up to 30 Google Maps reviews per venue were collected with
    `scraping/scraping_reviews_selenium.py` (non-English reviews translated to English
@@ -44,12 +44,16 @@ The full cleaned dataset used in the analysis (`master_venues_clean.csv`) is thi
 file plus one additional column, `all_reviews_text`, holding the concatenated review
 text per venue.
 
-## Why the review text is excluded
+## `master_venues_clean.csv` and the review text
 
-The review corpus is user-generated content scraped from Google Maps. Redistributing
-it would conflict with Google's Terms of Service and with the privacy of the
-reviewers. The repository therefore contains the *method* (scraper, cleaning
-notebook, analysis notebooks) and the venue metadata, but not the text itself.
-All derived artifacts that embed the text (`.npy` embedding and topic matrices,
-`master_venues_clean.csv`) are excluded via `.gitignore` and are regenerable by
-running the pipeline end to end.
+While this repository is **private**, it also contains the full cleaned dataset,
+`master_venues_clean.csv`: identical to the metadata file plus one additional
+column, `all_reviews_text`, holding the concatenated review text per venue.
+
+The review corpus is user-generated content scraped from Google Maps.
+Redistributing it publicly would conflict with Google's Terms of Service and
+with the privacy of the reviewers. The full dataset is therefore included only
+for private archival and reproducibility; **it must be removed - including from
+the git history - before this repository is ever made public.** The derived
+binary artifacts (`.npy` embedding and topic matrices) remain excluded via
+`.gitignore` and are regenerable by running the pipeline end to end.
