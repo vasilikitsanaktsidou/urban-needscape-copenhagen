@@ -4,7 +4,6 @@
 # ---------------------------------------------------------------
 
 # Raw and processed review data
-master_venues_clean.csv
 *reviews*.csv
 scraper.log
 
