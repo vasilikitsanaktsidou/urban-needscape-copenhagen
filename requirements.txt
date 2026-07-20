@@ -1,0 +1,42 @@
+# Environment: conda env "thesis", Python 3.11.14 (Windows), captured 2026-07-20
+# Trimmed to the packages imported by the notebooks and the scraper.
+
+# --- core analysis ---
+numpy==2.4.3
+pandas==3.0.1
+scipy==1.17.1
+scikit-learn==1.8.0
+statsmodels==0.14.6
+
+# --- embeddings (Chapter 4 / Chapter 5) ---
+sentence-transformers==5.4.0
+torch==2.10.0
+umap-learn==0.5.12
+
+# --- geospatial ---
+geopandas==1.1.3
+shapely==2.1.2
+osmnx==2.1.0
+h3==4.5.0
+contextily==1.7.0
+
+# --- plotting ---
+matplotlib==3.10.8
+seaborn==0.13.2
+wordcloud==1.9.6
+
+# --- data collection & cleaning ---
+folium==0.20.0
+requests==2.33.1
+Unidecode==1.4.0
+rapidfuzz==3.14.5
+tqdm==4.67.3
+
+# --- scraping (scraping/scraping_reviews_selenium.py only) ---
+selenium==4.41.0
+webdriver-manager==4.0.2
+deep-translator==1.11.4
+langdetect==1.0.9
+
+# --- notebook runtime ---
+jupyterlab==4.5.5

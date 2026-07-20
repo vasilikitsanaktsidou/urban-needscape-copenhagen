@@ -1,0 +1,1419 @@
+venue_id,osm_name,google_name,venue_type,lat,lon,district,google_rating,google_review_count,n_reviews,website,opening_hours
+4328446365,Joe & The Juice,JOE & THE JUICE,cafe,55.6793484,12.5803529,Indre By,3.9,39.0,10,,
+4328446362,Espresso House,Espresso House,cafe,55.681469,12.5855013,Indre By,4.1,41.0,10,https://dk.espressohouse.com/,
+4328330528,Tante T Torvehal 2 Stade B2,Tante T i Torvehallerne,cafe,55.6836202,12.5698704,Indre By,4.6,46.0,30,https://tante-t.dk/,"Mo-Fr 10:00-19:00; Sa,Su 10:00-18:00"
+4320015396,Grand Teatret Cafe,Grand Teatret,cafe,55.6764312,12.5710792,Indre By,4.4,44.0,30,http://www.grandteatret.dk/cafe/om_cafeen/,
+4314940289,Thorvaldsend Museum Cafe,Thorvaldsens Museum,cafe,55.6766673,12.5780544,Indre By,4.5,45.0,30,,
+4314938987,Tak for Kaffe,Tak for Kaffe,cafe,55.6793082,12.5777421,Indre By,4.6,46.0,30,,Mo-Fr 08:00-17:30; Sa 09:30-16:30; Su 10:30-16:00
+4314938986,Original Coffee,Original Coffee Illum 4. Sal,cafe,55.6837495,12.5899752,Indre By,4.2,42.0,30,https://originalcoffee.dk/,"Mo-Fr 07:00-17:00; Sa,Su 08:30-16:00"
+4398227667,Original Coffee Rooftop,Original Coffee Illum Rooftop,cafe,55.6792917,12.5808619,Indre By,3.8,38.0,30,,
+4389594991,Kompa'9,Kompa'9,cafe,55.677427,12.5762478,Indre By,4.5,45.0,30,,09:30 - 18:00; Sa 08:00-18:00
+4388283464,Viften,Viften,cafe,55.6738378,12.5709055,Indre By,4.3,43.0,30,https://www.tivoli.dk/en/Mad-og-drikke/Spisesteder/Viften,
+4388201113,Cafe Ermanno,Cafe Ermanno,cafe,55.6811741,12.5885095,Indre By,4.4,44.0,30,,
+13051018877,BUKA Esplanaden,BUKA BAKERY,cafe,55.6874031,12.5919192,Indre By,4.2,42.0,30,,07:00-17:30
+283193400,Kalaset,Kalaset,cafe,55.6846984,12.566704,Indre By,4.2,42.0,30,https://kalaset.dk/,Su 10:00-23:00; Mo-Th 10:00-24:00; Fr-Sa 10:00-02:00
+281253914,Cafe Katz,Katz,cafe,55.6760515,12.5750716,Indre By,4.3,43.0,30,https://katz.dk/,"10:00-24:00, Fr-Sa 10:00-02:00"
+279471887,Zirup,Zirup,cafe,55.6779484,12.5771986,Indre By,3.9,39.0,30,https://zirup.dk/,Su-Th 10:00-23:00; Fr-Sa 10:00-24:00
+279471447,Europa 1989,Cafe EUROPA 1989,cafe,55.6786502,12.5793688,Indre By,3.9,39.0,30,https://europa1989.dk/,Mo-Th 07:45-23:00; Fr-Sa 07:45-24:00; Su 09:00-22:00
+104577598,Flindt & Ørsted Café,Flindt & Ørsted,cafe,55.68249455,12.56621743683946,Indre By,4.4,44.0,30,,10:00-19:00
+12917889937,AlaskaKaffe,Alaska Kaffe,cafe,55.6785752,12.569646,Indre By,4.8,48.0,30,,Th-Tu 09:00-18:00
+12917889932,Severin,Severin,cafe,55.6760146,12.5753174,Indre By,4.9,49.0,30,,Mo-Su 11:00-21:00
+12917889931,Original Coffee Vandkunsten,Original Coffee Vandkunsten,cafe,55.6763041,12.5744318,Indre By,4.5,45.0,30,https://originalcoffee.dk/pages/vandkunsten,07:00-18:00;Sa-Su 08:00-18:00; PH 08:00-16:00
+12913519840,Pantella City,Pantella Desserthus - Strøget,cafe,55.6775712,12.571576,Indre By,3.9,39.0,30,https://pantella.dk/,
+12954791139,Original Coffee Christianshavn,Original Coffee Christianshavn,cafe,55.6735305,12.5919187,Indre By,4.3,43.0,30,,
+12950253906,Sonny,Sonny,cafe,55.6809801,12.5821103,Indre By,4.3,43.0,20,https://www.sonnycph.dk/,09:00-17:00; Sa 09:00-17:00;Su 10:00-16:00
+12920336216,Starbucks,Starbucks,cafe,55.6809046,12.5729797,Indre By,3.5,35.0,29,,Mo-Fr 07:30-19:30; Sa 08:30-19:30; Su 08:30-18:00
+12920336209,Kismet,Kismet,cafe,55.6836702,12.583627,Indre By,4.4,44.0,30,,
+13015949501,Kultur Caféen,Kultur Caféen Christiania,cafe,55.6736226,12.5967347,Indre By,4.7,47.0,30,,
+13007579896,Café Niko,Café Niko,cafe,55.6784639,12.5984355,Indre By,4.5,45.0,22,,
+12331130383,P88,p88,cafe,55.6781176,12.5988291,Indre By,4.6,46.0,30,,
+12838271386,Nonna cafe,Nonna Cafe,cafe,55.6775089,12.5760598,Indre By,5.0,50.0,30,https://nonnacafe.dk/,
+12823251562,Kitchen,The Kitchen,cafe,55.6816676,12.5750169,Indre By,4.4,44.0,30,,
+12823251561,Breto,Breto Creperie,cafe,55.6817616,12.57581,Indre By,4.8,48.0,30,https://www.breto.dk/,
+893968357,Oscar,Oscar Bar & Café,cafe,55.6757728,12.5715987,Indre By,4.3,43.0,30,https://www.oscarbarcafe.dk/,11:00-23:00; Fr-Sa 11:00-02:00
+729601933,Christianshavns Beboerhus,Christianshavns Beboerhus,cafe,55.671257,12.5909995,Indre By,4.4,44.0,30,https://beboerhus.dk/,
+727823995,Cafe Rabes Have,Cafe Rabes Have,cafe,55.6701414,12.5862015,Indre By,4.4,44.0,30,,We-Su 11:00-16:00
+727708793,Sofiekælderen,Sofie Kælderen,cafe,55.6716209,12.5899698,Indre By,4.3,43.0,30,https://www.sofiekaelderen.dk/,11:00-23:00; Th 11:00-24:00; Fr-Sa 11:00-03:00; Sep-Mar Su off
+12907421567,Lille Fugl,Lille Fugl - Gl. Strand,cafe,55.677556,12.5776621,Indre By,4.3,43.0,30,https://www.flerefugle.dk/lille-fugl,
+12882855501,Coffee First cafe nr. 2,Coffee First,cafe,55.6753996,12.5615419,Indre By,4.4,44.0,30,,
+12871228301,Sommersko,Café Sommersko - Bar & Restaurant,cafe,55.6821782,12.586836,Indre By,3.5,35.0,5,https://cafesommersko.dk/,"Mo-Th 09:00-24:00,Fr 09:00-02:00,Sa 11:00-02:00,Su 10:00-23:00"
+12838475034,Chillz Ice & Coffee,Cafe Chillz,cafe,55.6863395,12.5892621,Indre By,5.0,50.0,30,https://chillz.dk/,10:00-21:00
+11813360177,Det Vide Hus,Det Vide Hus,cafe,55.6841802,12.5746572,Indre By,4.6,46.0,30,https://m.facebook.com/detvidehus/,Mo-Th 07:00-18:00; Fr-Sa 09:00-17:00
+11307418399,Café Væksthuset Operaparken,Restaurant Væksthuset,cafe,55.6808288,12.5999308,Indre By,4.1,41.0,30,https://norrlyst.dk/vaeksthuset/,"Mo-Fr 10:00-23:00; Sa, Su 09:00-23:00"
+11257390737,Hart,Hart,cafe,55.6911381,12.6115825,Indre By,4.6,46.0,30,,"Mo-Fr 07:30-17:00; Sa,Su 07:30-18:00"
+898927641,The Coffee Factory,The Coffee Factory,cafe,55.6818906,12.5832644,Indre By,4.3,43.0,30,,Mo-Fr 07:30-19:00; Sa 09:00-18:30; Su 09:00-18:00
+894404556,Café Paludan,Paludan Bog & Café,cafe,55.6803897,12.5732256,Indre By,4.5,45.0,30,http://www.paludan-cafe.dk/,Mo-Th 09:00-22:00; Sa 10:00-23:00; Fr 09:00-23:00; Su 10:00-22:00
+894402369,Democratic Coffee,Democratic Coffee,cafe,55.680835,12.573416,Indre By,4.4,44.0,30,,"Mo-Fr 07:30-17:00; Sa,Su 09:00-16:00"
+894343689,Toldbod Bodega,Toldbod Bodega,cafe,55.6872437,12.5907062,Indre By,4.2,42.0,30,https://www.toldbod-bodega.dk/,"12:15-24:00; Sa,PH 12:15-22:00; Su 12:15-17:00; Mo off"
+894309869,Café Oscar,Cafe Oscar,cafe,55.6853951,12.5913921,Indre By,4.3,43.0,30,https://www.cafeoscar.dk/,10:00-23:00
+894229233,Holberg No 19,Holberg no 19,cafe,55.678725,12.5904021,Indre By,4.3,43.0,30,http://www.holbergno19.dk/,Mo-Fr 08:00-22:00; Sa 10:00-18:00; Su 11:00-17:00
+12821370116,Cafe Lili,Café Lili,cafe,55.6766592,12.57107,Indre By,4.6,46.0,29,https://www.cafelili.dk/,
+12805056903,bookmark coffee,Bookmark Coffee,cafe,55.6769103,12.5684423,Indre By,4.8,48.0,29,,
+12800658940,Riviera,Riviera,cafe,55.683595,12.5654234,Indre By,4.3,43.0,30,https://www.instagram.com/riviera_cph/,Mo-Fr 08:00-17:00; Sa-Su 09:00-17:00
+12769833302,Social Brew Kultorvet,Social Brew,cafe,55.6822485,12.5737167,Indre By,4.7,47.0,30,https://www.socialbrew.dk/,07:30-20:00; Sa 09:00-22:00;Su 09:00-18:00
+12734039469,Den Frie Café Pegasus,Café Pegasus at Den Frie,cafe,55.6912899,12.5873292,Indre By,5.0,50.0,5,,"Mo-Tu off; We,Fr 12:00-18:00; Th 12:00-21:00; Sa-Su 10:00-18:00"
+10828212608,Over Plænen,Plænen,cafe,55.6734568,12.5672091,Indre By,4.7,47.0,12,https://www.tivoli.dk/en/haven-og-forlystelser/spillesteder/over-plaenen,
+10828202002,Original Coffee Koncertsalen,Original Coffee,cafe,55.672758,12.5686877,Indre By,3.4,34.0,12,,
+10807087540,Coffee Industry Sweden Ströget,Coffee Industry Sweden,cafe,55.6775064,12.5714577,Indre By,3.3,33.0,30,,
+1234145622,Månefiskeren,Månefiskeren,cafe,55.673593,12.60148,Indre By,4.5,45.0,30,http://www.maanefiskeren.dk/,Tu-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 10:00-23:00
+898977596,Konditori La Glace,Conditori La Glace,cafe,55.6785929,12.5736372,Indre By,4.4,44.0,30,https://laglace.dk/en/,Mo-Fr 08:30-18:00; Sa 09:00-18:00; Su 10:00-18:00
+898972853,Joe & The Juice,JOE & THE JUICE,cafe,55.6791826,12.5741546,Indre By,3.5,35.0,30,,Mo-Fr 09:00-18:00; Sa 10:00-17:00; Su 10:00-15:00; Dec 24 off; Dec 31 off
+898955748,Huks Fluks,Huks Fluks,cafe,55.6800196,12.5756472,Indre By,4.1,41.0,30,https://www.huksfluks.dk/,10:00-23:00
+11169106000,Vital Foods,Vital Foods,cafe,55.6763552,12.5737138,Indre By,4.8,48.0,30,,Mo-Fr 08:00-18:00; Sa 11:00-17:00
+10939585814,La Cabra Risteri,La Cabra,cafe,55.6815598,12.578995,Indre By,4.4,44.0,30,https://www.lacabra.dk/da/pages/montergade,Mo-Fr 08:00-18:00; Sa-Su 09:00-17:00
+10929149516,Opera Caféen,Opera Caféen,cafe,55.6820508,12.601685,Indre By,4.9,49.0,12,,
+10928222987,Cafe bådklubben,BÅDEN,cafe,55.6758785,12.5943305,Indre By,4.8,48.0,30,,
+10916802086,Original Coffee Jorcks Passage,Original Coffee Jorcks Passage,cafe,55.6787842,12.5743867,Indre By,4.6,46.0,30,,"Mo-Fr 07:30-17:00; Sa,Su 09:00-17:00"
+11844940087,Cafe Valkenborg,Cafe Valkenborg,cafe,55.6790522,12.576067,Indre By,4.9,49.0,30,https://cafevalkenborg.dk/,
+9662619922,Cafe Phenix City,Café Phenix City,cafe,55.679504,12.575813,Indre By,4.6,46.0,30,https://www.cafephenix.dk/cafeerne/,
+10790585417,Strutto,Strutto,cafe,55.6782481,12.5749305,Indre By,4.9,49.0,30,https://www.struttocph.com/,11:30-20:00; Su 11:30-16:00
+10790371329,Ø12,Ø12 Coffee and Eatery,cafe,55.6770543,12.5660156,Indre By,4.7,47.0,30,https://www.12cph.dk/,"Mo-Fr 07:00-16:00; Sa,Su 07:00-17:00"
+10790371328,Palace Diner,Palazzo Diner,cafe,55.676297,12.5644945,Indre By,4.5,45.0,30,https://palazzodiner.com/,
+10775877568,Espresso House Scandic Spectrum,Espresso House,cafe,55.669141,12.572862,Indre By,4.1,41.0,30,https://dk.espressohouse.com/find-os/scandic-spectrum,07:00-19:00; Sa-Su 08:00-19:00
+1489625801,Skaal,Skaal,cafe,55.682326,12.573648,Indre By,4.3,43.0,30,https://www.skaal.dk/,"Mo-Th 11:30-01:00, Fr,Sa 11:30-03:00, Su 11:30-23:00"
+1478768949,Café Sorgenfri,Cafe Sorgenfri,cafe,55.6777181,12.5747112,Indre By,4.5,45.0,30,https://www.cafesorgenfri.dk/,Mo-Sa 11:00-23:00; Su 12:00-18:00
+1321111715,Café Nemoland,Cafe Nemoland,cafe,55.6727811,12.6001646,Indre By,4.5,45.0,30,https://www.nemoland.dk/,
+10893737029,Andersen & Maillard,Andersen & Maillard,cafe,55.6813619,12.5824347,Indre By,4.4,44.0,30,https://www.andersenmaillard.dk/,"Mo-Fr 07:00-18:00; Sa-Su,PH 08:00-18:00"
+10880759930,Café Spirrevippen,Café spirrevippen,cafe,55.6742884,12.5725878,Indre By,4.7,47.0,30,https://cafespirrevippen.com/,09:00-18:00
+10868149780,Coffee kiosk,Coffee Collective Torvehallerne,cafe,55.6872165,12.5732108,Indre By,4.6,46.0,30,,
+10841574556,Atelier September,Atelier September,cafe,55.6874119,12.5849837,Indre By,3.8,38.0,30,https://cafeatelierseptember.com/,07:30-18:00; Sa-Su 09:00-17:00
+10828212613,Emmylou Café,Emmylou,cafe,55.6813002,12.574665,Indre By,4.9,49.0,30,https://www.emmylou.dk/,10:00-17:00; Su 10:00-16:00; We off
+9280335555,Easypeacylimonesqueezy,Easypeacylimonesqeezy,cafe,55.6751442,12.5622964,Indre By,5.0,50.0,3,https://www.easypeacylimonesqueezy.com/,
+9157556086,Perchs Tea Room,A.C. Perchs Thehandel,cafe,55.680654,12.5788341,Indre By,4.6,46.0,30,https://perchstearoom.dk/,Mo-Fr 10:00-17:30; Sa 10:00-17:00
+1558472609,Café Camino,Café Camino,cafe,55.6767826,12.575788,Indre By,5.0,50.0,26,,
+1497193833,Cafe Blå Time,Cafe Blå Time,cafe,55.6826376,12.5864454,Indre By,4.3,43.0,30,http://www.cafeblaatime.dk/,08:00-23:00
+1497185953,Taste,Taste bistro & patisserie,cafe,55.684952,12.5884754,Indre By,4.1,41.0,30,http://taste-bistro-patisserie.dk/,09:30-18:00; Sa 10:00-17:00; Su 10:00-18:00
+1497165394,Kafferiet Esplanaden,Kafferiet,cafe,55.6877682,12.5952827,Indre By,4.4,44.0,30,https://kafferiet.dk,Mo-Fr 07:30-18:00; Sa-Su 10:00-18:00
+9645254583,Frydenlund Cookies,Frydenlund Cookies,cafe,55.6828833,12.5731831,Indre By,4.6,46.0,24,,Su-Th 11:00-18:00; Fr-Sa 11:00-19:00
+9642934841,Terminalen kaffebar - Seaside Toldboden,Seaside Toldboden,cafe,55.6900376,12.5997834,Indre By,3.9,39.0,30,,
+9642607407,Propaganda,Propaganda,cafe,55.6748148,12.5623673,Indre By,4.1,41.0,30,https://propagandakitchen.dk/,"We,Th,Su 17:00-01:00, Fr,Sa 17:00-02:00"
+9590509653,Studio X,studio x kitchen,cafe,55.6847217,12.5836397,Indre By,4.6,46.0,30,,
+9554772173,Illums Bolighus,Illums Bolighus,cafe,55.6789305,12.5785567,Indre By,4.4,44.0,30,,
+9554772172,Meyers BerlingskeMedia,Berlingske Media,cafe,55.6808565,12.5804742,Indre By,3.7,37.0,14,,
+10669078527,Espresso House,Espresso House,cafe,55.6772622,12.5713469,Indre By,4.1,41.0,30,,Mo-Fr 07:30-19:30; Sa 08:30-20:00; Su 08:30-19:30
+1613010941,Bastard Cafe,Bastard Café HUSET,cafe,55.6764713,12.5749848,Indre By,4.7,47.0,30,https://bastardcafe.dk/,Mo-Th 12:00-24:00; Fr 12:00-02:00; Sa 10:00-02:00; Su 10:00-24:00
+1612949145,Funder,Funder,cafe,55.6749353,12.5724839,Indre By,4.7,47.0,29,http://www.funders.dk/vester-voldgade.html,Mo-Fr 07:30-16:00; Sa 10:00-15:00
+1596747835,Din Nye Ven,Din Nye Ven,cafe,55.678834,12.567288,Indre By,4.4,44.0,30,https://www.dinnyeven.dk/,"Mo 12:00-24:00, Tu-Th 10:00-24:00, Fr,Sa 10:00-02:00, Su 10:00-18:00"
+1596737154,The Living Room,The Living Room,cafe,55.6785517,12.5691035,Indre By,4.5,45.0,30,,Mo 09:00-22:00; Tu-Th 09:00-23:00; Fr-Sa 09:00-01:00; Su 09:00-19:00
+9156241453,Hygge Chi,Hygge Chi,cafe,55.6820302,12.572207,Indre By,4.7,47.0,30,https://hyggechi.business.site/,"Mo-Th 11:30-20:00; Fr,Sa 11:30-21:00; Su 12:30-19:00"
+9155476572,Seks,Seks,cafe,55.681234,12.574478,Indre By,4.5,45.0,30,https://www.sekscph.com/,Th-Tu 09:00-18:00; We off
+9153366841,Segalls,Café Segalls,cafe,55.6784856,12.5829657,Indre By,4.8,48.0,30,https://www.segalls.dk/,Mo-Th 08:00-20:00; Fr 08:00-22:00; Sa 09:00-22:00; Su 09:00-18:00
+9109551227,Venner,Venner,cafe,55.6796659,12.5680199,Indre By,4.6,46.0,30,https://vennercph.dk/,"We-Su 08:30-17:00; Mo,Tu off"
+8910166778,Toll Havs,Toll Havs Kiosk,cafe,55.6902686,12.6111092,Indre By,4.6,46.0,30,,"Mo-We 10:00-21:00, Th 10:00-23:00, Fr,Sa 10:00-24:00, Su 10:00-22:00"
+8790043210,Original Coffee,Original Coffee,cafe,55.688929,12.589768,Indre By,4.5,45.0,30,,
+8625360479,Fælleskøkkenet,Foreningen Fælleskøkkenet,cafe,55.6734199,12.5991935,Indre By,4.9,49.0,7,,
+8582838547,MUJI / ILLUM,MUJI København,cafe,55.6792857,12.5805002,Indre By,4.4,44.0,30,,
+8399508284,Den Lille Cafe,Den Lille Café,cafe,55.6964859,12.5868649,Indre By,4.8,48.0,30,https://denlillecafe.dk/,07:00-17:00; Sa-Su 10:00-16:00
+8300566278,Nordhavn Coffee Room,Nordhavn Coffee Room,cafe,55.6875473,12.5790556,Indre By,4.0,40.0,30,https://nordhavncoffee.com/kaffebar/,
+8235789178,Tårnet Kultorvet,Tårnet,cafe,55.6825783,12.5737823,Indre By,4.6,46.0,30,,
+1628841888,Den Franske Bogcafe,Den Franske Bogcafe,cafe,55.6805124,12.5731699,Indre By,4.4,44.0,30,http://denfranskebogcafe.dk/,Mo-Fr 11:00-18:00; Sa 10:00-16:00; Su off
+9084325437,Les Amis,Les Amis,cafe,55.6742489,12.5911009,Indre By,4.6,46.0,30,https://lesamis.dk/,
+9084281054,Cafe Sandø,Café Sandø,cafe,55.6758166,12.5929773,Indre By,4.4,44.0,30,,
+1616690479,Fredco's Deli,Fredco's deli,cafe,55.6813307,12.5833214,Indre By,4.2,42.0,30,https://www.fredco.dk/,Mo-Fr 10:30-20:00; Sa 11:00-17:00
+8096792687,Gudruns Goodies,Guðrun's Goodies,cafe,55.678911,12.568424,Indre By,4.9,49.0,30,http://www.gudrunsgoodies.dk/,Mo-Fr 09:00-18:00; Sa 09:00-18:00; Su 09:00-16:00
+8089020099,à côté,à côté,cafe,55.682292,12.581818,Indre By,4.1,41.0,14,,
+8087849735,Apotek 57,Apotek 57,cafe,55.6869333,12.5859298,Indre By,4.1,41.0,30,https://framacph.com/stories/apotek-57,07:30-17:00; Sa 09:00-17:00; Su 09:00-16:00; Mo-Tu off
+7833004114,Beans & Beads,Beans & Beads,cafe,55.6824911,12.5863578,Indre By,4.6,46.0,30,https://www.byhincheldey.dk/,
+7832475782,Cafe Frihedsmuseet,Frihedsmuseet,cafe,55.6882087,12.5958294,Indre By,4.4,44.0,30,,Mo-Su 10:00-17:00
+2452231120,Beau Marché Cafe & Vin,Beau Marché,cafe,55.6821205,12.5814434,Indre By,4.2,42.0,30,http://beau-marche.dk,Sa 11:00-24:00; Mo-Fr 08:00-24:00
+2345947140,Herkules Pavillonen,Herkules Pavillonen Café,cafe,55.6862931,12.5803972,Indre By,4.4,44.0,30,https://www.herkulespavillonen.dk/,"Mar 01-Apr 15,Oct: 12:30-17:30, Apr 16-30,Sep: 11:00-20:30, May-Aug: 10:00-21:30"
+2195099143,Café Oven Vande,Café Oven Vande,cafe,55.6733732,12.5928654,Indre By,3.9,39.0,30,http://www.cafeovenvande.dk/,
+2122105640,Tranquebar,Tranquebar Boghandel,cafe,55.6830359,12.5848237,Indre By,4.5,45.0,30,https://www.tranquebar.net/,Mo-Fr 10:00-18:00; Sa 10:00-16:00
+1847695775,Woodstock,Café Woodstock,cafe,55.6734935,12.6001511,Indre By,4.4,44.0,30,https://www.christiania.org/modules.php?name=Woodstock,Mo-Su 09:00-04:45
+8124949024,Café Rundetårn,Rundetaarn,cafe,55.681417,12.5758746,Indre By,4.5,45.0,30,https://www.rundetaarn.dk/en/good-to-know/,Mo-Su 10:00-16:00
+8200275555,Café Vito,Café Vito,cafe,55.679824,12.5763295,Indre By,4.9,49.0,30,,
+8177690787,Taste of Taiwan-R,Taste of Taiwan,cafe,55.680232,12.576721,Indre By,4.4,44.0,30,https://www.tasteoftaiwan.dk/,
+7204798704,Bobuska,Bobuska,cafe,55.6845195,12.57146,Indre By,4.5,45.0,30,,
+7201802847,Lille SULT Meyers Venues,Sult,cafe,55.6830662,12.5786497,Indre By,4.2,42.0,30,https://meyers.dk/restaurant-sult/,Mo-Sa 11:00-21:30; Su 11:00-19:30
+7196457099,Paustian Design Management 2,Paustian,cafe,55.679851,12.576948,Indre By,4.4,44.0,30,,
+7100810285,Coffeeholic,Coffeeholic,cafe,55.6858187,12.5655946,Indre By,4.5,45.0,30,,Mo-Fr 08:00-18:00; Sa 10:00-18:00; Su 11:00-17:00
+7741931220,Rørt,Rört,cafe,55.6837967,12.5700197,Indre By,5.0,50.0,20,https://roert.dk/,
+7734967264,Riccos Kaffe NHM,Riccos Kaffebar,cafe,55.687181,12.577181,Indre By,4.0,40.0,29,https://www.riccos.dk,Tu-Su 10:10-17:00
+7713115160,SALT Bar,SALT bar og restaurant,cafe,55.6819362,12.5941154,Indre By,4.1,41.0,30,https://saltrestaurant.dk/cocktails/,
+7684763781,Social Brew,Social Brew,cafe,55.674923,12.561845,Indre By,4.5,45.0,30,https://socialbrew.dk/,"Mo-Fr 07:30-20:00; Sa,Su 09:00-20:00"
+7297711212,TheVan,TheVan,cafe,55.670169,12.580336,Indre By,4.7,47.0,30,,
+7289328539,Espresso House,Espresso House,cafe,55.6924524,12.5872936,Indre By,4.1,41.0,30,,Mo-Fr 06:30-18:00; Sa 09:00-17:00; Su 09:00-16:00
+5792643663,Lille Bakery,Lille Bakery,cafe,55.6900933,12.6130934,Indre By,4.4,44.0,30,https://lillebakery.com/,We-Su 08:00-17:00
+6680198138,Boltens Café & Vinbar,Camping Boltens Gård,cafe,55.6819814,12.5849163,Indre By,4.4,44.0,30,,
+6068987930,ROAST Coffee - Studiestræde,Roast,cafe,55.6787258,12.5696407,Indre By,4.7,47.0,30,,Mo-Fr 07:30-18:00; Sa 10:00-18:00; Su 10:00-17:00
+6039131318,Arket cafe,ARKET CAFÉ,cafe,55.6804778,12.578049,Indre By,4.6,46.0,30,,
+5938364314,Espresso House Tivoli,Espresso House,cafe,55.6742306,12.5653808,Indre By,4.0,40.0,30,,
+3791986685,Zalt,Zalt,cafe,55.6778235,12.5767602,Indre By,4.2,42.0,30,https://www.cafezalt.dk/,"Su-We 09:00-24:00, Th-Sa 09:00-02:00"
+6766572590,Lagkagehuset,Lagkagehuset,cafe,55.6876728,12.5920916,Indre By,4.1,41.0,30,,Mo-Su 07:00-18:00
+6746050585,H A N S Coffee,H A N S Coffee,cafe,55.677462,12.5818903,Indre By,4.6,46.0,30,https://www.instagram.com/hanscoffeecph/,"Mo-Fr 07:30-17:00; Sa,Su 09:00-17:00"
+6710880670,20 grams,20 Grams,cafe,55.6822653,12.572321,Indre By,4.5,45.0,30,https://www.20grams.dk,09:00-18:00
+6705186705,Frederik Bagger Flagship,Frederik Bagger,cafe,55.681489,12.5834876,Indre By,3.6,36.0,10,,
+6700012138,Il Mattarello,Il_mattarello,cafe,55.6836258,12.5698213,Indre By,4.7,47.0,30,https://www.ilmattarello.dk/,
+6699489666,Brøg Litteraturbar,BRØG Litteraturbar,cafe,55.6811695,12.5725843,Indre By,4.4,44.0,30,,Mo-Th 09:00-17:30; Fr 09:00-18:00; Sa 10:00-16:00; Su off
+5631278573,The Packhouse,The Packhouse,cafe,55.672503,12.5902857,Indre By,4.6,46.0,30,,08:00-17:00; Sa-Su 09:00-17:00
+5479068356,Smör,Restaurant Smör,cafe,55.6745157,12.5745981,Indre By,3.8,38.0,30,https://restaurant-smor.dk/,
+5433820149,magnolia,Magnolias,cafe,55.6885988,12.5786723,Indre By,3.7,37.0,17,https://www.smk.dk/article/magnolia-cafeen-paa-smk/,10:00-18:00;Tu 10:00-20:00; Mo off
+4005982996,Café Leo,Ristorante Café Leo,cafe,55.6857829,12.5849015,Indre By,4.5,45.0,30,https://cafeleo.dk/,12:00-22:00; Sa 11:00-22:00; Su 10:00-22:00
+4005982994,Format,FORMAT café,cafe,55.6867011,12.592971,Indre By,3.8,38.0,30,https://designmuseum.dk/besog-os/cafe/,Th-Su 10:00-16:00
+4004982522,Parterre,Parterre Christianshavn,cafe,55.6753303,12.5961531,Indre By,4.4,44.0,30,,07:00-18:00; Sa-Su 09:00-18:00
+4001626586,Cafe Marzano,Café Marzano,cafe,55.6915064,12.5773252,Indre By,4.7,47.0,30,https://cafemarzano.dk/,Tu-Su 12:00-22:00
+5917638828,Riccos Kaffebar,Riccos Kaffebar,cafe,55.6791539,12.5846627,Indre By,4.3,43.0,30,https://www.riccos.dk,Mo-Su 10:00-20:00
+5902641228,Café kopenhag,Café Kopenhag,cafe,55.6716862,12.5725179,Indre By,4.4,44.0,30,http://kopenhag.dk/,07:00-20:00; Th-Sa 07:00-21:00
+5901316905,Dalle Valle Axeltorv,Dalle Valle,cafe,55.675424,12.565102,Indre By,3.9,39.0,30,,
+5900252906,Matrikel 1,Matrikel1,cafe,55.678061,12.579514,Indre By,4.3,43.0,30,https://matrikel1.com/,08:00-21:00
+5900039854,Dac Cafe,DAC Café,cafe,55.6721282,12.5793149,Indre By,3.8,38.0,30,https://dac.dk/en/cafe/,10:00-17:30; Th 10:00-20:30
+5875650169,Dina Bar og Kafe,Dina,cafe,55.6777338,12.567316,Indre By,4.4,44.0,30,,"Mo-Th 09:00-22:00, Fr 09:00-01:00, Sa 10:00-01:00, Su 10:00-18:00"
+5848469725,Kabys,Kabys,cafe,55.68364,12.5654606,Indre By,4.8,48.0,30,https://www.kabyskbh.dk/,"""check website, it varies"""
+4558613833,Cafiola,Cafe Fiol,cafe,55.6813099,12.5727159,Indre By,4.1,41.0,30,http://cafiola.nu/,Mo-Th 10:00-20:00; Fr-Su 10:00-22:00
+4893898073,Cakenhagen,Cakenhagen,cafe,55.6740812,12.5670142,Indre By,4.2,42.0,30,https://www.tivoli.dk/da/haven/cafe+is+og+slik/cakenhagen,
+4888144319,Espresso House,Espresso House,cafe,55.6728865,12.5908641,Indre By,4.0,40.0,30,,Mo-Fr 07:00-19:30; Sa 08:00-20:00; Su 08:00-20:00
+4881659271,Sonny,Sonny,cafe,55.6769327,12.5742719,Indre By,4.3,43.0,30,https://www.sonnycph.dk/,Mo 07:30-16:00; Tu-Fr 07:30-18:00; Sa 09:00-18:00; Su 09:00-16:00
+4873747938,Café G,Cafe G,cafe,55.680184,12.5754088,Indre By,3.9,39.0,30,,Mo-Th 08:00-23:00; Fr 08:00-24:00; Sa 10:00-24:00; Su 10:00-21:00
+4018484841,Next Door Cafe,Next Door Café,cafe,55.6788659,12.5688139,Indre By,4.7,47.0,30,https://www.nextdoorcafe.dk/,Mo-Fr 07:00-18:00; Sa-Su 09:00-18:00
+4017359905,OKKO Café og Bar,Okko Kitchen & Sport,cafe,55.6780225,12.5775409,Indre By,4.0,40.0,30,,10:45-02:00
+4016686788,The American Pie Company,The Pie Co.,cafe,55.679689,12.574734,Indre By,4.5,45.0,30,https://www.theamericanpieco.com/,Mo-Sa 11:00-18:00; Su off; Su[1] 12:00-17:00
+5304803568,Joe & The Juice,JOE & THE JUICE,cafe,55.6754814,12.5659621,Indre By,3.6,36.0,30,https://www.joejuice.com/stores/denmark-sjaelland/axel-towers/,
+5139581601,Pods of Beans,Pods of Beans,cafe,55.6737027,12.5758978,Indre By,4.9,49.0,30,https://podsofbeans.dk/,We-Su 10:00-18:00
+5134018887,Cafe Dællekatessen,Dællekatessen,cafe,55.6826974,12.5845197,Indre By,4.6,46.0,30,,
+5118372733,Coffee Collective Bernikow,Coffee Collective Bernikow,cafe,55.6800267,12.5824501,Indre By,4.6,46.0,30,https://coffeecollective.dk/,Mo-Fr 07:00-19:00; Sa 08:00-19:00; Su 08:00-19:00
+5041831580,Cafe Glyptoteket,Picnic på Glyptoteket,cafe,55.6729778,12.5722135,Indre By,3.8,38.0,30,,
+4430760869,La Banchina,La Banchina,cafe,55.6892932,12.6109061,Indre By,4.6,46.0,30,https://www.labanchina.dk/,
+4430760863,Brønnum,Brønnum,cafe,55.6796959,12.5867673,Indre By,4.2,42.0,30,http://www.broennumshus.dk/,
+4423509693,Søcafeen,"Søcafeen, Tivoli",cafe,55.6741402,12.5687527,Indre By,4.1,41.0,30,https://www.tivoligardens.com/en/mad/soecafeen,
+4414786938,Abegrotten,Abegrotten,cafe,55.6732684,12.5991873,Indre By,4.7,47.0,30,,Mo-Fr 09:00-21:00; Tu off; Sa-Su 09:00-22:00
+4018777299,Mums Deli,MUMS Deli,cafe,55.6766816,12.5745801,Indre By,4.8,48.0,30,,Mo-Fr 09:00-16:30; Sa 11:00-16:00
+4018777297,Fars Dreng,Fars Dreng,cafe,55.681259,12.5835806,Indre By,4.0,40.0,30,https://www.farsdreng.com/,08:00-19:00; Sa 09:30-19:00; Su 09:30-16:30
+4018617794,Kaf' Bar,Kaf' Bar,cafe,55.6804313,12.5812536,Indre By,4.9,49.0,30,https://kaf-bar.dk/,Mo-Fr 08:00-17:00; Sa 10:00-17:00
+4018546254,Guldmagerens Hus,Guldmagerens Hus,cafe,55.6796592,12.5923302,Indre By,2.8,28.0,30,https://streckers.dk/en/guldmagerens-hus-2/,10:00-20:00
+4018546253,H.C. Andersens Café,H.C. Andersens Cafe,cafe,55.679499,12.5929185,Indre By,2.8,28.0,30,,
+4018546248,Holms Bager,Holms Bager,cafe,55.6793162,12.5801939,Indre By,4.2,42.0,30,https://www.holmsbager.dk/,Mo-Su 07:00-20:00
+4729863169,Blue Bike Café,Blue Bike Café,cafe,55.6869232,12.5808914,Indre By,4.0,40.0,30,,Mo-Sa 08:30-18:00
+4723359796,Joe & The Juice,JOE & THE JUICE,cafe,55.6819058,12.5910634,Indre By,3.8,38.0,30,,
+4721221755,Apollo Bar,Apollo Bar,cafe,55.680021,12.588415,Indre By,3.7,37.0,30,https://apollobar.dk/,
+4694407060,Les Voyageurs,Les Voyageurs,cafe,55.6782072,12.5883929,Indre By,4.3,43.0,30,,
+4330149151,Grød,Grød,cafe,55.683719,12.5699849,Indre By,4.6,46.0,30,,
+4328446369,Gravy,Gravy,cafe,55.6905248,12.5750841,Indre By,4.7,47.0,30,https://www.gravycph.dk/,11:00-22:30; Sa-Su off
+4314938984,Mormors,Mormors,cafe,55.6841995,12.5899405,Indre By,4.4,44.0,30,https://mormors.dk/,08:30-17:00; Sa-Su 10:00-17:00
+4314938980,Joe & The Juice,JOE & THE JUICE,cafe,55.67243,12.5917208,Indre By,4.0,40.0,30,,"Mo-Fr 08:00-20:00; Sa,Su 10:00-19:00"
+4176260528,No. 11,Café No. 11,cafe,55.6820433,12.5904264,Indre By,3.9,39.0,30,,
+4024784418,Lusso,Lusso,cafe,55.6807486,12.5834898,Indre By,2.6,26.0,30,https://www.lusso.nu/,19:00-05:00; Su-We off
+4536881149,The Dellie,The Dellie,cafe,55.6769333,12.5716636,Indre By,5.0,50.0,16,,
+4489479212,Rapha,Rapha,cafe,55.679983,12.582045,Indre By,4.7,47.0,30,https://ti.to/rapha-europe/Rapha-Copenhagen,"Mo,Tu 10:00-18:00; We 11:00-18:00; Th,Fr 10:00-18:00; Sa 10:00-17:00; Su off"
+4439314891,Emmery's,Emmerys,cafe,55.6776559,12.5703741,Indre By,4.0,40.0,30,https://emmerys.dk/,Mo-Fr 07:00-17:00; Sa-Su 07:00-16:00
+4437752488,Joe & The Juice,Joe & the Juice,cafe,55.6724941,12.5689911,Indre By,3.8,38.0,30,https://www.tivoli.dk/en/mad/joe+and+the+juice/,
+12959895457,Joe & The Juice,JOE & THE JUICE,cafe,55.6811162,12.582483,Indre By,3.9,39.0,30,,
+313730187,Cafe Wilder,Cafe Wilder,cafe,55.6739679,12.5915653,Indre By,4.5,45.0,30,https://www.cafewilder.dk/,
+311470440,Studenterhuset,Studenterhuset,cafe,55.681192,12.576282,Indre By,4.3,43.0,30,https://studenterhuset.com/,"Mo-Th 12:00-00:00; Fr, Sa 12:00-02:00; Su 12:00-22:00"
+301511854,Det Elektriske Hjørne,Det Elektriske Hjørne,cafe,55.6815478,12.5822074,Indre By,3.9,39.0,30,,
+283581117,Teatermuseet,Teatermuseet i Hofteatret,cafe,55.6747822,12.5786288,Indre By,4.5,45.0,30,https://www.teatermuseet.dk/,
+13047593092,Prolog Coffee Bar Papirøen,Prolog Coffee Bar Papirøen,cafe,55.6783845,12.5987269,Indre By,4.7,47.0,30,https://prologcoffee.com/,Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00
+13043832483,Petisco Kaffetteria,Petisco Wine & Tapas,cafe,55.6781407,12.5684728,Indre By,5.0,50.0,21,,
+13021012865,No deux bistro,No deux,cafe,55.6802691,12.5632132,Indre By,4.7,47.0,30,https://www.nodeux.dk/,
+13020664899,Ærligt Nørre Voldgade,Ærligt,cafe,55.6789574,12.5664967,Indre By,4.3,43.0,30,,
+13443070217,Switch Coffee,Switch Coffee,cafe,55.6789202,12.5705973,Indre By,5.0,50.0,18,,
+279471969,Kafe Kys Cafe & Bar,Kafe Kys,cafe,55.6781594,12.5784029,Indre By,4.2,42.0,30,https://kafekys.dk/,Mo-Th 11:30-22:00; Fr 11:30–23:00; Sa 11:00-23:00; Su off
+279472058,Hoppe's,Hoppes Café & Bar,cafe,55.6780367,12.5780645,Indre By,4.0,40.0,30,https://www.cafehoppes.dk/,"Su-We 09:00-24:00, Th 09:00-02:00, Fr-Sa 09:00-04:00"
+279472070,Wanna B,Wanna`b,cafe,55.6777283,12.5765653,Indre By,3.7,37.0,30,https://www.cafewannab.dk/,Su-We 09:00-24:00; Th-Sa 09:00-02:00
+279472397,Flottenheimer,Cafe Flottenheimer,cafe,55.6802012,12.5750978,Indre By,4.5,45.0,30,http://www.cafeflottenheimer.dk/,Mo-Sa 09:00-22:00; Su 10:00-21:00
+13462319374,Biscoff Cph,Biscoff Cph,cafe,55.6817196,12.5834115,Indre By,4.8,48.0,30,https://www.biscoffcph.dk/,08:00-18:00;Fr 08:00-19:00;Sa 09:00-19:00;Su 10:00-15:00
+13473940353,Boba Zone,Boba Zone,cafe,55.6848184,12.5678028,Indre By,5.0,50.0,29,https://www.facebook.com/bobazone.dk/,
+13476658600,Bocca Alimentari,Bocca Alimentari,cafe,55.6751335,12.5622676,Indre By,4.8,48.0,10,,
+13479374524,Signature coffee shop&bar,Signature Coffee,cafe,55.6790718,12.5689853,Indre By,4.8,48.0,30,,
+13506266252,Arakai Pantry,Ara'kai Pantry,cafe,55.6813628,12.5808995,Indre By,5.0,50.0,5,https://arakaibeauty.com/da/pages/arakai-pantry,
+13574676646,Cabin,Cabin,cafe,55.6824802,12.5863404,Indre By,4.6,46.0,23,https://cabincph.dk/,Mo-Sa 07:30-16:30
+13584527275,Nude Coffee,Nude Coffee,cafe,55.6843662,12.5875338,Indre By,5.0,50.0,22,https://nudecoffee.dk/,We-Fr 10:00-18:00;Sa-Su 10:00-17:00
+653186020,Chaplon Tesalon i Tivoli,Chaplon Tesalon,cafe,55.6734914,12.568130206010892,Indre By,4.0,40.0,30,,
+281254516,Marv & Ben,Marv & Ben,restaurant,55.6772838,12.5769463,Indre By,4.7,47.0,30,https://www.marvogben.dk,Tu-Sa 18:00-24:00
+281253328,Wok On,Wok On,restaurant,55.6780529,12.5803408,Indre By,4.3,43.0,30,http://hojbroplads.wokon.dk/,"Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su,PH 12:00-21:00"
+281063912,Zeleste,Zeleste,restaurant,55.6809061,12.5883161,Indre By,4.2,42.0,30,https://zeleste.dk/,Mo-Su 12:00-22:00
+280790408,Shahi,Shahi Indisk Restaurant,restaurant,55.6787069,12.5727364,Indre By,3.9,39.0,30,https://shahirestaurant.dk/,"Mo-Th 17:00-23:00; Fr,Sa 12:00-23:00; Su 17:00-23:00"
+280790034,Ankara,Ankara Durum House,restaurant,55.6811269,12.5741096,Indre By,4.5,45.0,30,https://ankaracity.dk/,"11:00-24:00; Su,PH 13:00-24:00"
+280679974,Krog's Fiskerestaurant,Krogs Fiskerestaurant,restaurant,55.6777413,12.5785538,Indre By,4.3,43.0,30,https://www.krogs.dk/,"""lunch and dinner"""
+13592210691,Bottega Barlito,Bottega Barlito,restaurant,55.6875946,12.5918855,Indre By,4.1,41.0,11,https://barlito.dk/,Mo-We 11:00-23:00;Th-Fr 11:00-24:00; Sa 10:00-24:00; Su off
+27212585,Orangeriet,Orangeriet,restaurant,55.6845862,12.582125575359704,Indre By,4.2,42.0,30,https://www.restaurant-orangeriet.dk/,Mo-Sa 18:00-22:00
+28463686,Mazzolis,Mazzoli's,restaurant,55.67447355,12.568186107750392,Indre By,3.7,37.0,30,http://www.mazzolis.dk/,"""in Tivoli season"""
+104486880,Restaurant Aure,Restaurant Aure,restaurant,55.68423695,12.610358206380138,Indre By,4.8,48.0,30,https://www.restaurantaure.dk/,"We-Sa 18:00-18:00, 24:00-00:00"
+104557260,Restaurant Kanalen,Restaurant Kanalen,restaurant,55.675562850000006,12.593144649999994,Indre By,4.5,45.0,30,https://restaurant-kanalen.dk/,"Mo-Sa 11:30-16:00,17:30-24:00"
+1487058307,Under Uret,Restaurant Under Uret,restaurant,55.6896143,12.5750925,Indre By,4.5,45.0,30,,Mo-Su 11:30-16:00
+1462223632,La Petanque,Restaurant La Petanque,restaurant,55.683478,12.567996,Indre By,4.5,45.0,30,,"Tu-Sa 11:30-22:00; Mo, Su 11:30-21:00"
+9554772171,The Market Italian,The Market Italian,restaurant,55.6803497,12.5816443,Indre By,4.0,40.0,30,https://italian.themarketcph.dk/,11:30+
+9530504817,Mæxico City,Mæxico City,restaurant,55.6788415,12.5732073,Indre By,4.4,44.0,30,https://maexico.com/,"Mo-Th 17:00-23:00; Fr,Sa 11:30-23:00+; Su 12:30-21:30"
+4018786112,Bar' Vin,Bar'Vin,restaurant,55.680739,12.576194,Indre By,4.6,46.0,30,http://barvin.dk/,Mo-Su 14:00-24:00
+137534794,Rio Bravo,Rio Bravo,restaurant,55.6742501,12.5730625,Indre By,3.9,39.0,30,https://www.riobravo.dk/,Mo-Sa 11:30-23:00; PH 17:00-23:00; Su off
+13481796920,Neni Copenhagen,NENI København,restaurant,55.681637,12.5771197,Indre By,4.2,42.0,30,https://www.nenicopenhagen.dk,"Mo-Su 12:00-15:00,17:00-23:00"
+13468239929,Primero,Primero,restaurant,55.6933272,12.5841112,Indre By,4.8,48.0,27,https://primerocph.dk/,We-Sa 16:00-24:00
+13459380129,Nonna regina,Nonna Regina,restaurant,55.6902,12.5997894,Indre By,4.6,46.0,29,https://nonnareginacph.dk/,"Tu-Th 17:00-23:00; Fr 12:00-16:30, 18:00-23:00"
+280466677,Dubrovnik,Restaurant Dubrovnik,restaurant,55.6781715,12.5680739,Indre By,4.3,43.0,30,https://www.restaurant-dubrovnik.dk/,17:00-24:00
+280466425,L'education Nationale,L'Education Nationale,restaurant,55.678228,12.569743,Indre By,4.4,44.0,30,https://www.leducation.dk/,11:30-24:00
+280466297,La Galette,Restaurant La Galette,restaurant,55.6778757,12.5695321,Indre By,4.4,44.0,30,http://www.lagalette.dk/,"Mo-Sa 12:00-16:00,17:30-22:00; Su 13:00-22:00"
+280465638,Jensen's Bøfhus Axeltorv,Jensens Bøfhus,restaurant,55.6763037,12.5644933,Indre By,3.9,39.0,30,https://www.jensens.com/restaurant/koebenhavn-axeltorv/,11:30-21:00
+279199290,Wagamama,Wagamama,restaurant,55.6722759,12.5690757,Indre By,3.8,38.0,30,https://www.wagamama.dk/restauranter/kobenhavn/tivoli,Su-Th 12:00-21:00; Fr-Sa 12:00-22:00
+281539304,Beijing,Beijing,restaurant,55.6770342,12.5703318,Indre By,2.9,29.0,30,http://www.restaurantbeijing.dk/,11:00-22:00
+4729459335,Restaurant Flammen Nyropsgade,Restaurant Flammen - Nyropsgade,restaurant,55.680252,12.561461,Indre By,4.1,41.0,30,,"Su-Th 17:00-22:00; Fr,Sa 17:00-23:00"
+4583923961,Ambassaden og Konsulatet,Ambassaden & Konsulatet,restaurant,55.6937622,12.5833449,Indre By,4.6,46.0,30,https://restaurantambassaden.dk/,"Mo,Tu 11:00-16:00; We-Sa 11:00-21:00+"
+292353501,El Viejo Mexico,El Viejo Mexico,restaurant,55.6844872,12.5876301,Indre By,4.0,40.0,30,https://www.elviejomexico.dk/,Mo 17:00-22:00; Tu-We 17:00-23:00; Th-Sa 17:00-24:00; Su 17:00-22:00
+292353033,Royal Garden,Royal Garden,restaurant,55.6841125,12.5856999,Indre By,3.9,39.0,30,https://www.royalgarden.dk/,Tu-Su 12:00-23:00
+292352764,Restaurant Vita,Restaurant Vita,restaurant,55.6826427,12.5860671,Indre By,4.1,41.0,30,https://restaurantvita.dk/,"Mo-Tu 11:30-01:00, 11:30-03:00, Fr-Sa 11:30-05:00, Su 11:30-23:00"
+292352715,Den Lille Fede,Den Lille Fede,restaurant,55.6821848,12.5856599,Indre By,4.5,45.0,30,https://denlillefede.com/,17:30-22:00; Su off
+286533157,Cantina,Cantina,restaurant,55.6823201,12.5841755,Indre By,4.1,41.0,30,https://www.cantinacph.dk/,Su-We 11:00-23:00; Th 11:00-01:00; Fr-Sa 11:00-02:00
+286532706,Restaurant Koefoed,Restaurant Koefoed,restaurant,55.6829182,12.5854059,Indre By,4.6,46.0,30,https://www.restaurant-koefoed.dk/,
+286530909,Cafe Munk,Café Munk,restaurant,55.6843897,12.5673006,Indre By,4.4,44.0,30,,Mo-Sa 11:00-23:00; Su 11:00-17:00
+286529734,Sushi Nørregade,Sushi Nørregade,restaurant,55.6818262,12.5712029,Indre By,4.0,40.0,30,https://www.sushinorregade.dk/,Su-We 16:00-22:00; Th-Sa 16:00-23:00
+283194050,Pintxos,Pintxos,restaurant,55.6844442,12.5660522,Indre By,4.3,43.0,30,https://pintxos.dk/,17:00-23:00; Dec 23 off; Jan 1 off
+4897543568,Nærvær,Nærvær,restaurant,55.6771212,12.5964137,Indre By,4.0,40.0,30,https://www.vinministeriet.dk/naervaer/,
+4886302862,Nr.30,Nr.30 RESTAURANT,restaurant,55.6818869,12.563396,Indre By,4.6,46.0,30,https://www.nr30.dk/,
+4880666926,Garden,Garden Restaurant & Vinbar,restaurant,55.6832992,12.5779925,Indre By,4.5,45.0,30,https://gardenrestaurant.dk/,11:30-24:00; Th-Sa 11:30-02:00
+4016736738,Restaurant Sankt Annæ,Sankt Annæ,restaurant,55.6813617,12.5912272,Indre By,4.4,44.0,30,https://restaurantsanktannae.dk/,"11:00-17:00; Sa 11:30-14:00,14:15-17:00; Su,PH off; Dec 24-Jan 3 off"
+4018777295,Locale 21,Locale 21,restaurant,55.6817306,12.5818425,Indre By,4.4,44.0,30,https://locale21.dk/,"MO-Th11:00-24:00,Fr-Su 11:00-01:00"
+4018777293,Hereford Village,Hereford Village,restaurant,55.6770249,12.5707796,Indre By,3.8,38.0,30,https://www.herefordvillage.dk/,
+4018736334,Tight,Restaurant Tight,restaurant,55.6781301,12.5764893,Indre By,4.5,45.0,30,https://tight-cph.dk/,"11:00-15:00,17:00-22:00; Fr-Sa 11:00-15:00,17:00-23:00; Su 17:00-22:00"
+4018546257,Restaurant Fyrtøjet,Fyrtøjet,restaurant,55.6806168,12.5887007,Indre By,3.3,33.0,30,http://www.fyrtojet.dk/,11:00-21:00; Fr-Sa 10:00-21:00; Su 10:00-17:00
+4018546256,NyhavnC,NyhavnC,restaurant,55.6801972,12.5902748,Indre By,4.2,42.0,30,https://www.nyhavnc.dk/,
+5416925514,Noma,Noma,restaurant,55.6825096,12.6107888,Indre By,4.6,46.0,30,https://noma.dk/,"Tu-Th 17:00-23:00; Fr 12:30-17:30,18:00-23:30; Sa-Mo off"
+4016613458,Slotskælderen hos Gitte Kik,Slotskælderen Gitte Kik,restaurant,55.6780017,12.5808754,Indre By,4.5,45.0,30,https://slotskaelderen.dk/,"10:00-17:00+; Su,Mo,PH off; Dec 31 off"
+4016613452,L'Appetito,L'appetito,restaurant,55.6756538,12.5616858,Indre By,4.2,42.0,30,http://lappetito.dk/,12:00-24:00
+4016509778,Diamond Rice,Diamond Rice,restaurant,55.6822905,12.588367,Indre By,3.9,39.0,30,https://diamond-rice.dk/,12:00-22:00
+4014711099,Fru Nimb,Fru Nimb,restaurant,55.6735593,12.5660283,Indre By,4.3,43.0,30,http://frunimb.nimb.dk/,
+4013660829,Restaurant Amalie,Restaurant Amalie,restaurant,55.682714,12.59194,Indre By,4.6,46.0,30,https://restaurantamalie.dk,"11:30-16:00; Su,PH off"
+4013660819,The Grill,The Grill,restaurant,55.6750742,12.5595006,Indre By,3.2,32.0,22,,
+5276233168,Frank,Frank,restaurant,55.6811035,12.5842178,Indre By,4.7,47.0,30,https://restaurantfrank.dk/,
+5141147707,Trio,Trio Restaurant & Bar,restaurant,55.675829,12.565714,Indre By,4.3,43.0,30,https://restauranttrio.dk/,
+5125972258,The Pescatarian,The Pescatarian,restaurant,55.6878773,12.5961728,Indre By,4.6,46.0,30,https://thepescatarian.dk/,17:30-22:00; Fr-Sa 17:30-23:00
+5017218129,Restaurant Barr,Barr,restaurant,55.6779025,12.5962675,Indre By,4.3,43.0,30,https://restaurantbarr.com/,Mo-Th 16:00-24:00; Fr-Su 12:00-24:00
+5120378538,Aamanns 1921,Aamanns 1921,restaurant,55.68021,12.57594,Indre By,4.5,45.0,30,https://aamanns.dk/aamanns-1921/,"11:30-16:00,18:00-23:00; Su-Mo 11:30-16:00"
+5739756777,Trattoria SUD,Trattoria SUD,restaurant,55.6847132,12.5683542,Indre By,4.5,45.0,30,https://trattoria-sud.dk/,10:00-22:00; Fr-Sa 10:00-23:00
+5732791399,Punk Royale København,Punk Royale,restaurant,55.6835352,12.5878103,Indre By,4.7,47.0,30,http://www.punkroyale.dk/,18:00+; Su-Tu off
+5715669829,Frenchy,Frenchy,restaurant,55.684969,12.588091,Indre By,4.3,43.0,30,https://www.frenchy.dk/,09:00-21:00; Jun-Aug 09:00-19:00
+5714304565,Nebbiolo Antipasti,Nebbiolo Winebar,restaurant,55.6785116,12.5898703,Indre By,4.5,45.0,30,https://nebbiolo-antipasti.com/,15:00-24:00
+5677773649,Ark,Ark,restaurant,55.6852177,12.5682623,Indre By,4.6,46.0,30,https://www.restaurantark.dk,17:00-22:00; Mo-Tu off
+5633545243,OURI restaurant,OURI,restaurant,55.6789881,12.5681243,Indre By,4.7,47.0,30,https://www.ouri.dk/,"Mo 17:00-22:00; Fr 17:00-23:00; Sa 11:30-15:00,17:00-23:00"
+5630438447,Selma,Selma,restaurant,55.6847517,12.5699647,Indre By,4.4,44.0,30,https://selmacopenhagen.dk/,"18:00-24:00; Mo-Sa 11:30-16:00,18:00-24:00; Su off ""last order 22:00"""
+5451395422,Bazaar,Bazaar,restaurant,55.6837592,12.5862493,Indre By,4.1,41.0,30,,"Mo-Th 17:30-24:00, Fr,Sa 17:30-02:00"
+5419138819,Khmer Cuisine,Khmer Cuisine,restaurant,55.685815,12.589232,Indre By,4.7,47.0,30,,Tu-Su 16:00-21:00
+12950339017,HIAN,HIAN - Vietnamese Eatery and Drinks,restaurant,55.6843915,12.5701588,Indre By,4.2,42.0,30,https://www.hian.dk/,12:00-22:00; Fr-Sa 12:00-24:00
+12950253907,Osteria Il Magnifico,Il Magnifico | Tuscan Pasta Restaurant Copenhagen,restaurant,55.6788712,12.5664039,Indre By,4.7,47.0,30,https://www.ilmagnifico.eu,Mo-Sa 17:00-24:00
+12941708402,Texture Restaurant,Texture,restaurant,55.6897943,12.5738837,Indre By,4.8,48.0,30,https://www.texturerestaurant.com/,"We,Sa 17:30-01:00"
+12920336206,India Royale København,India Royale - Restaurant Copenhagen,restaurant,55.6830589,12.5868259,Indre By,4.4,44.0,30,https://indiaroyale.dk/indisk-restaurant-kobenhavn-k/,16:00-22:00; Fr-Sa 16:00-23:00
+12920336204,Petit Bistro Royal,Petit Bistro Royal,restaurant,55.6803881,12.580489,Indre By,3.9,39.0,22,https://www.madklubben.dk/restauranter/koebenhavn/petit-bistro-royal/pilestraede,"17:30-24:00,Fr-Sa 17:00-02:00"
+3799572491,Husmanns Vinstue,Husmanns Vinstue,restaurant,55.6778099,12.570144,Indre By,4.7,47.0,30,https://www.husmannsvinstue.dk/,Mo-Fr 11:30-16:00; Sa 12:00-16:00; PH off; easter -1 day off
+4012704893,Sticks'n'Sushi,Sticks'n'Sushi - Restaurant Nansensgade,restaurant,55.6843041,12.5658742,Indre By,4.5,45.0,30,http://www.sushi.dk/restauranter/nansensgade.html,10:00-22:30; Fr-Sa 10:00-23:00
+4008485356,Lillians Smørrebrød,Ibens Smørrebrød,restaurant,55.6719238,12.577772,Indre By,4.8,48.0,30,https://lillians-smorrebrod.dk/,Mo-Fr 06:00-14:00
+4005983004,Uma,Uma,restaurant,55.6813469,12.5645739,Indre By,4.4,44.0,30,https://uma.dk/,Mo-Sa 16:00-22:00; Su off
+4005983003,Turesen,Turesen,restaurant,55.6813932,12.5639983,Indre By,4.2,42.0,30,http://www.turesen.dk/,12:00-16:00; Su-Mo off
+4001191952,Restaurant Kastellet,Restaurant Kastellet,restaurant,55.6872726,12.5956867,Indre By,4.7,47.0,30,http://restaurantkastellet.dk/,
+3932209403,China Palace,China Palace,restaurant,55.6743178,12.5620654,Indre By,3.9,39.0,30,http://chinapalace-cph.dk/,12:00-23:00
+3921256682,Ravage,Ravage,restaurant,55.6813283,12.5860369,Indre By,3.9,39.0,30,https://ravage.dk/,Su-Th 10:00-24:00; Fr-Sa 10:00-02:00
+3887006773,Bistro Royal,Bistro Royal,restaurant,55.6814081,12.5850751,Indre By,4.1,41.0,30,https://www.madklubben.dk/bistro-royal/menu/,Mo-Fr 08:00-24:00; Sa 12:00-24:00; Su 12:00-23:00
+3887005213,Kong Hans Kælder,Kong Hans Kælder,restaurant,55.6787557,12.5840367,Indre By,4.7,47.0,30,https://konghans.dk/,Tu-Sa 18:00-24:00
+5923739188,Restaurant 1733,Restaurant 1733,restaurant,55.6764748,12.5763083,Indre By,4.6,46.0,30,https://1733.dk/,11:00-16:00; Su off
+5908110295,Basso KBH,Basso,restaurant,55.6838988,12.5864285,Indre By,4.4,44.0,30,https://restaurantbasso.dk/basso-koebenhavn/,17:00-22:00; Su-Tu 17:00-21:00
+5907058570,Bistro Central,Bistro Central,restaurant,55.6816643,12.582487,Indre By,4.0,40.0,30,https://bistrocentral.dk/,Mo-We 10:30-24:00; Th 10:30-01:00; Fr-Su 10:30-02:00
+5879928592,Iluka,Iluka,restaurant,55.6777522,12.5892445,Indre By,4.5,45.0,30,https://restaurantiluka.dk/,17:30-24:00; Tu-We off
+6712648706,Wakha Wakha,Wahka,restaurant,55.6744794,12.5651668,Indre By,2.6,26.0,30,https://www.tivoli.dk/da/mad+og+drikke/spisesteder/wakha+tivoli+food+hall,
+5879351363,Restaurant Alouette,Alouette,restaurant,55.6831507,12.5813254,Indre By,4.7,47.0,30,https://www.restaurantalouette.dk/,17:30+; Su-We off
+5876747242,H Table,H table,restaurant,55.6804287,12.5628313,Indre By,4.7,47.0,30,https://www.htable.dk/,Mo-Sa 16:00-22:00
+5848469724,Mahalle Nansensgade,Mahalle,restaurant,55.6837192,12.5655588,Indre By,4.1,41.0,30,https://mahalle.dk/,"PH,Mo-Su 10:00-23:00"
+6689815453,The Shrimp,The Shrimp,restaurant,55.6812303,12.5916864,Indre By,4.6,46.0,30,https://theshrimp.dk/,
+6689815452,The Modern,The Modern,restaurant,55.681486,12.5926011,Indre By,3.9,39.0,30,https://themodern.dk/,
+6689617066,Alchemist,Alchemist,restaurant,55.6939603,12.6139149,Indre By,4.8,48.0,30,http://www.restaurant-alchemist.dk/,18:00+; Mo off
+6468364297,WOK Christianshavn,WOK - Christianshavn,restaurant,55.6720329,12.5925263,Indre By,4.5,45.0,30,,10:00-22:00
+6372623585,Luca Pizzaria,Pizzeria Luca,restaurant,55.6777061,12.5783464,Indre By,4.3,43.0,30,,
+573418986,Morgenstedet,Morgenstedet,restaurant,55.6737546,12.6031876,Indre By,4.7,47.0,30,https://morgenstedet.dk,Tu-Su 12:00-21:00
+567867795,Spiseloppen,Spiseloppen,restaurant,55.6739921,12.5972675,Indre By,4.4,44.0,30,https://spiseloppen.dk/,"Jan-Apr: Tu-Th 17:00-22:30; Jan-Apr: Fr,Sa 17:00-23:00; May-Dec: Tu-Th 17:00-22:00; May-Dec: Fr,Sa 17:00-22:30"
+523734249,Hard Rock Cafe,Hard Rock Cafe Copenhagen,restaurant,55.6766219,12.5690951,Indre By,4.2,42.0,30,https://www.hardrock.com/cafes/copenhagen/,11:30-22:00; Fr-Sa 11:30-23:00
+3872240467,Riz Raz,Riz Raz,restaurant,55.6801828,12.5742858,Indre By,4.2,42.0,30,https://rizraz.dk/,Mo-Su 11:30-24:00
+3771908693,Cock's & Cows SP34,Cocks & Cows SP34,restaurant,55.6787142,12.5665053,Indre By,4.1,41.0,30,https://cocksandcows.dk,Su-Th 12:00-21:30; Fr-Sa 12:00-22:30
+3766558734,"Cafe og Ølhalle ""1892""","Café & Ølhalle ""1892""",restaurant,55.6849944,12.5702547,Indre By,4.6,46.0,30,https://www.arbejdermuseet.dk/index.php?option=com_content&view=article&id=89&Itemid=42,Mo-Sa 11:00-16:00
+3763675171,Cocks & Cows,Cock’s & Cows,restaurant,55.6777981,12.5788252,Indre By,4.1,41.0,30,https://cocksandcows.dk/,Su-Th 11:30-21:30; Fr-Sa 11:30-22:30
+6770661263,À terre,À Terre,restaurant,55.678621,12.587411,Indre By,4.8,48.0,30,https://www.aterre.dk/,Tu-Sa 17:00-22:00; Su-Mo off
+6762381877,Yaffa,yaffa,restaurant,55.6796755,12.575417,Indre By,4.4,44.0,30,https://www.yaffa.dk/,"11:30-24:00, Th 11:30-01:00, Fr-Sa 11:30-02:00, Su off"
+12887062816,Fjora,Fjora,restaurant,55.6806944,12.5715842,Indre By,4.6,46.0,18,https://www.1hotels.com/copenhagen/taste/fjora,
+12883681905,Nu&Da,Restaurant NU&DA,restaurant,55.674075,12.5874757,Indre By,4.2,42.0,30,https://nuogda.com/,"11:30-15:00,17:30-24:00; Su off"
+12842187463,Donna,Donna Restaurant,restaurant,55.677367,12.5678205,Indre By,4.3,43.0,30,https://cofoco.dk/en/donna/,"11:30-15:00,17:00-24:00"
+12842163666,Restaurant Glassalen,Restaurant Glassalen,restaurant,55.67392,12.5684713,Indre By,4.4,44.0,25,https://formelfamily.dk/glassalen/,
+12917889936,Halifax København K,Halifax,restaurant,55.6781377,12.5695977,Indre By,4.5,45.0,30,https://www.halifax.dk/restauranter/koebenhavn_k,11:30-21:00
+12917889935,Restaurant Gabrielle,Restaurant Gabrielle,restaurant,55.6779728,12.5712054,Indre By,4.6,46.0,30,https://norrlyst.dk/restaurantgabrielle/,"12:00-16:00,17:30-23:00;Su off"
+12913519841,Boutique Emilia,Boutique Emilia,restaurant,55.6759052,12.5749447,Indre By,4.9,49.0,30,https://www.boutiqueemilia.com/,17:00-22:00
+12912713630,Posh Jah,Posh Jah,restaurant,55.68427,12.585321,Indre By,4.3,43.0,30,https://poshjah.dk/,"17:30-24:00,Fr-Sa 17:30-01:00"
+7201369318,Nozomi,Nozomi,restaurant,55.6837909,12.5874458,Indre By,4.2,42.0,30,https://www.nozomi.dk,12:00-22:00; Su 16:00-21:30
+7197466620,Restaurant Capa,Capa Restaurant,restaurant,55.6762332,12.5702485,Indre By,4.4,44.0,30,https://capa.nu/,"Mo-Su 12:00-16:00,17:00-23:00"
+7192155661,Lucifer,Lucifer // Cielo,restaurant,55.6842087,12.5874396,Indre By,4.0,40.0,30,https://lucifer.dk/,16:00+;Su-Mo off
+6967636485,Norrlyst,Norrlyst,restaurant,55.6775891,12.5762576,Indre By,4.5,45.0,30,,
+3762408693,Nyhavnskroen,Nyhavnskroen,restaurant,55.6799215,12.5913418,Indre By,4.2,42.0,30,https://nyhavnskroen.dk/,
+3762386665,Fishmarket,Fishmarket,restaurant,55.6809171,12.5844498,Indre By,4.2,42.0,30,https://fishmarket.dk/,Mo-Th 11:00-24:00; Fr-Sa 11:00-01:00
+3734943923,No. 2,No.2,restaurant,55.6724145,12.5845011,Indre By,4.5,45.0,30,https://nummer2.dk,"Mo-Th 12:00-14:30,17:30-22:00; Fr-Sa 12:00-14:30,17:30-01:00; Su off"
+3496562903,Palæo Torvehal 1 Stade E1-F1,Palæo,restaurant,55.6838775,12.5691044,Indre By,3.7,37.0,30,https://www.palaeo.dk/,Mo-Fr 08:00-20:00; Sa 10:00-19:00; Su 11:00-18:00
+3495646186,Kanal Caféen,Kanal-Caféen,restaurant,55.6743994,12.5767875,Indre By,4.4,44.0,30,https://www.kanalcafeen.dk/,Mo-Fr 11:30-17:00; Sa 11:30-15:00
+3773228831,L'Enoteca di Mr. Brunello,L'Enoteca di Mr. Brunello,restaurant,55.671218,12.574053,Indre By,4.4,44.0,30,https://lenoteca.dk/,18:00-24:00; Su-Mo off
+3773126985,Restaurant Karla,Restaurant Karla,restaurant,55.6736846,12.5741057,Indre By,4.5,45.0,30,https://karla.nu/,Mo-Su 11:30-23:00
+3773083772,Le Diamant,Le Diamant Bistro 59,restaurant,55.6790273,12.580426,Indre By,4.3,43.0,30,http://www.lediamant.dk/,10:00-23:00
+3772681792,KöD,KöD København,restaurant,55.6776029,12.5823423,Indre By,4.4,44.0,30,http://koedkbh.dk/,Su-Th 17:00-21:00; Fr-Sa 17:00-22:00
+12891709283,Epicurus II,Epicurus,restaurant,55.6838504,12.5744021,Indre By,4.2,42.0,30,https://epicurus.dk/,
+2508465520,Kronborg,Restaurant Kronborg,restaurant,55.6776072,12.5744986,Indre By,4.5,45.0,30,https://restaurantkronborg.dk/,"Mo-Sa 11:00-17:00, Nov Mo-Sa 11:00-23:00, Su 11:00-17:00"
+2493545932,Københavner Caféen,Københavner Caféen,restaurant,55.6781664,12.575025,Indre By,4.4,44.0,30,https://xn--kbenhavnercafeen-lxb.dk/,11:30-22:00
+3404342225,Famo Metro,Famo Metro,restaurant,55.6957451,12.5795519,Indre By,4.4,44.0,30,https://www.famo.dk/,Mo-Sa 17:00-22:00
+2910703868,Restaurant Tårnet,Norrlyst i Tårnet,restaurant,55.6762303,12.5804107,Indre By,4.5,45.0,29,https://norrlyst.dk/taarnet/,"Tu-Sa 11:15-16:00,17:00-22:00; Su 11:15-16:00"
+2713781505,AOC,AOC,restaurant,55.6832803,12.5888493,Indre By,4.6,46.0,30,https://www.restaurantaoc.dk/,Tu-Sa 18:00-01:00
+2713759585,Kadeau København,Kadeau,restaurant,55.6722547,12.5888555,Indre By,4.7,47.0,30,https://www.kadeau.dk,"Tu-We 18:00+; Th-Sa 12:00-13:30,18:00+"
+2713744916,Marchal,Marchal,restaurant,55.6803805,12.584728,Indre By,4.5,45.0,30,https://www.marchal.dk/,"Mo-Th 07:30-10:00,12:00-16:30,18:00-22:00; Fr-Sa 07:30-10:00,12:00-16:30,18:00-23:00; Su 07:30-10:00,12:00-16:30,18:00-22:00"
+7711964568,Keyser Social,Keyser Social,restaurant,55.68395,12.571327,Indre By,4.6,46.0,30,https://keysersocial.dk/,"Mo-We, Su 17:00-21:00; Th-Sa 17:00-22:00"
+7706844189,Rangoli,Rangoli,restaurant,55.6845705,12.5881385,Indre By,4.2,42.0,30,https://rangoli.dk/,
+7704850530,Barabba,Barabba,restaurant,55.6825697,12.5864106,Indre By,4.2,42.0,30,https://www.barabba.dk/,
+6711627238,Maison,Maison,restaurant,55.6844446,12.583696,Indre By,4.5,45.0,30,https://restaurantmaison.dk/,Fr-Sa 17:30-02:00; Su off
+6705186709,Cholon by Lâm Lê,Cholon Vingårdstræde,restaurant,55.6784069,12.582529,Indre By,4.5,45.0,30,https://www.restaurantcholon.dk/,
+6705186703,Restaurant Babylon,Restaurant Babylon,restaurant,55.6818679,12.5592221,Indre By,3.9,39.0,30,http://restaurantbabylon.dk/,"Th 17:30-23:00, Fr 17:30-02:00, Sa 10:00-02:00"
+7684763778,Frankies,Frankies Pizza,restaurant,55.6781339,12.5728654,Indre By,3.6,36.0,30,,
+7207037423,Las americas,Americas Grill /El México,restaurant,55.6789726,12.5806061,Indre By,3.6,36.0,30,https://www.lasamericascph.com/,Mo-Su 12:00-24:00
+8109952211,Wallmans,Wallmans Cirkusbygningen,restaurant,55.6759302,12.5651134,Indre By,4.4,44.0,30,,
+8097234216,Restaurant Palægade,Restaurant Palægade,restaurant,55.6823022,12.5864119,Indre By,4.6,46.0,30,https://palaegade.dk/,
+7934080651,Dandelion Burger,Dandelion Burger,restaurant,55.6844878,12.5879948,Indre By,4.6,46.0,30,https://www.dandelionburger.com/,Mo-Su 11:00-21:00
+727708770,Asador,Asador,restaurant,55.6723928,12.5900587,Indre By,4.4,44.0,30,https://www.asador.dk/,"Su-Th 17:30-24:00; Fr,Sa 17:00-24:00"
+709213873,Ravelinen,Ravelinen,restaurant,55.6703637,12.5957099,Indre By,4.3,43.0,30,https://ravelinen.dk/,11:30-21:00
+872697609,Sticks'n'Sushi,Sticks'n'sushi,restaurant,55.6905436,12.5755799,Indre By,4.5,45.0,30,http://www.sushi.dk/restauranter/oesterbro.html,Fr-Sa 10:00-22:30; Su-Th 10:00-22:00
+733810536,MASH Steakhouse Bredgade,MASH Bredgade,restaurant,55.6817859,12.5883393,Indre By,4.3,43.0,30,https://www.mashsteak.dk/restauranter/mash-bredgade/,"Sa 17:30-23:00; Su 17:30-22:00; Mo-We 12:00-15:00,17:30-22:00; Th-Fr 12:00-15:00,17:30-23:00"
+733808221,Madklubben Bistro de luxe,Madklubben København,restaurant,55.684161,12.5877522,Indre By,4.2,42.0,30,https://madklubben.dk/madklubben-koebenhavn/,Mo-Sa 15:30-24:00
+733807422,Tony's,Tonys,restaurant,55.6780986,12.5917974,Indre By,4.2,42.0,30,https://www.madklubben.dk/tonys/,17:30-24:00
+733806482,Vespa,Vespa,restaurant,55.6857251,12.5890942,Indre By,4.0,40.0,30,https://cofoco.dk/da/restauranter/vespa/,Mo-Sa 17:30-24:00
+12898226763,Kilden i Haven tivoli,"Kilden i haven, Tivoli",restaurant,55.6736706,12.5691481,Indre By,3.8,38.0,30,,
+1681735581,Zahida,Zahida,restaurant,55.6845789,12.5697732,Indre By,4.6,46.0,30,https://www.zahida.dk/,Tu-Sa 17:00-22:00; Su 16:00-21:00
+1630198838,Tango & Vinos,Restaurant Tango & Vinos,restaurant,55.6791271,12.5897144,Indre By,4.3,43.0,30,https://tangoyvinos.dk/,Tu-Su 17:00+
+1630006984,Ved Kajen,Ved Kajen,restaurant,55.6800414,12.5909221,Indre By,3.4,34.0,30,http://www.ved-kajen.dk/,12:00-22:15
+12889478717,Restaurant Nepali Bhancha,Restaurant Nepali Bhancha,restaurant,55.681724,12.5632289,Indre By,4.6,46.0,30,https://nepalibhancha.dk/,12:00-22:00; Fr-Sa 12:00-23:00
+12234816717,WokXpress,WokXpress,restaurant,55.6847068,12.587896,Indre By,4.8,48.0,30,,
+12194915263,Saibowl x ChenChen,Saibowl X Chenchen,restaurant,55.6797394,12.5761599,Indre By,4.6,46.0,30,https://www.saibowl.dk/,
+12834811088,Fiasco,Fiasco,restaurant,55.6867103,12.5879169,Indre By,4.3,43.0,20,https://fiasco.dk/,15:00-24:00; Su-Mo off; Fr-Sa 15:00-01:00
+12832435040,Restaurant Damindra,Damindra,restaurant,55.6813092,12.591503,Indre By,4.6,46.0,30,https://www.damindra.dk/,"12:15-14:00,17:00-22:00; Su-Mo off"
+12832410665,Restaurant Anton,Restaurant Anton,restaurant,55.6809932,12.587938,Indre By,4.6,46.0,30,https://www.restaurant-anton.dk/home-1,"11:30-15:00,17:00-01:00"
+12825973671,Kopan,KOPAN Linnésgade,restaurant,55.6786462,12.5722788,Indre By,4.4,44.0,30,,
+12823319101,Mother (City),MOTHER in the city,restaurant,55.6813612,12.582802,Indre By,4.1,41.0,30,,
+12823251564,RUGSTIK,RUGSTIK,restaurant,55.6787385,12.5696876,Indre By,4.4,44.0,10,https://cafe-rugstik.dk/,11:30-15:30;Su-We off
+8119069625,Lilo,Vinoria Lilo,restaurant,55.6812828,12.5792306,Indre By,4.1,41.0,30,https://www.vinorialilo.com/,Mo-Sa off; Mo-Fr 15:00-00:00; Sa 12:00-00:00
+12823251563,Restaurant Abigail,Restaurant Abigail,restaurant,55.6817292,12.5712815,Indre By,4.5,45.0,29,https://norrlyst.dk/abigail/,17:00-24:00; Su-Mo off
+894212149,Told & snaps,Told & Snaps,restaurant,55.6799914,12.5917501,Indre By,4.5,45.0,30,https://www.toldogsnaps.dk/,Su-Fr 11:30-15:30; Sa 11:30-16:00
+898930444,Pastis,Pastis,restaurant,55.6825061,12.582179,Indre By,4.3,43.0,30,https://bistro-pastis.dk/,Su-Th 11:00-23:00; Fr-Sa 11:00-01:00
+895769852,Bryggeriet Apollo,Apollo Grill & Brew,restaurant,55.6748243,12.5661037,Indre By,4.1,41.0,30,http://a-h-b.dk/tivoli/,"Su-Th 10:00-16:00,17:00-24:00; Fr-Sa 10:00-16:00,17:00-01:30"
+894340379,Bistro Boheme,Bistro Boheme,restaurant,55.6873169,12.5912553,Indre By,4.5,45.0,30,https://bistroboheme.dk/,11:30-00:30; Su off
+894328164,Café Petersborg,Cafe Petersborg,restaurant,55.6873553,12.5929855,Indre By,4.2,42.0,30,https://www.cafe-petersborg.dk/,"Mo-Sa 11:45-16:00,17:00-21:00"
+894234116,La Sirène,La Sirène,restaurant,55.67981,12.5918566,Indre By,3.1,31.0,30,https://www.lasirene.dk/,11:00-24:00
+12804964458,ZaRa Etiopisk Restaurant,Restaurant zaRa,restaurant,55.6818622,12.572059,Indre By,4.8,48.0,30,,
+12796571943,Meyers Filmhusets Spiseri og Bar,Filmtagets Spiseri og Bar,restaurant,55.6827255,12.5782876,Indre By,2.3,23.0,4,,
+12731353722,Basara,BASARA sushi restaurant,restaurant,55.6796177,12.579579,Indre By,4.4,44.0,30,https://basara.dk/,
+1629994151,Cap Horn,Cap Horn,restaurant,55.6804068,12.5895232,Indre By,4.1,41.0,30,https://www.caphorn.dk/,09:00-24:00
+1629988941,Heering,Heering,restaurant,55.680554,12.588985,Indre By,4.1,41.0,30,https://restaurantheering.dk/,09:00-24:00
+8177690786,The Union Kitchen,The Union Kitchen,restaurant,55.690407,12.57555,Indre By,4.3,43.0,30,https://www.theunionkitchen.dk/osterbro,07:30-17:00; Fr-Sa 07:30-24:00
+2443014719,Dag H.,Dag H,restaurant,55.6958392,12.5806623,Indre By,4.1,41.0,30,https://www.dagh.dk/,Mo-Fr 8:00-23:00; Sa 10:00-23:00; Su 10:00-22:00
+2122105641,Pluto,Pluto,restaurant,55.6834694,12.5852555,Indre By,4.3,43.0,30,https://restaurantpluto.dk/,"Mo-Th 17:30-24:00, Fr-Sa 17:30-02:00, Su 17:30-23:00"
+8803282744,Darling,Darling Bistro & Bar,restaurant,55.677693,12.58104,Indre By,4.0,40.0,30,https://www.restaurantdarling.dk/,"12:00-15:30, 16:30-23:00; Mo off"
+1630003367,Restaurant Havfruen,Restaurant Havfruen,restaurant,55.680111,12.590678,Indre By,4.3,43.0,30,https://www.restauranthavfruen.dk/,11:00-23:00
+1629999920,Venezia,Venezia - On the Sunny side,restaurant,55.6802483,12.590156,Indre By,4.5,45.0,30,https://venezia-nyhavn.dk/,10:00-24:00
+12331139529,Tiger Lily,Tiger Lily,restaurant,55.6792939,12.5996476,Indre By,4.5,45.0,30,https://25hours-hotels.com/copenhagen/paper-island/restaurants-and-bars/tiger-lily/,Mo-Su 12:00-23:00
+10928220334,Hooked,Fiskerestaurant Hooked Indre By,restaurant,55.6779865,12.5965388,Indre By,4.5,45.0,30,,
+10920266879,Bistro Gustav,Bistro Gustav,restaurant,55.6793479,12.5683641,Indre By,4.2,42.0,30,,
+10920266876,Restaurant Odette,Restaurant Odette,restaurant,55.6772045,12.5754492,Indre By,4.2,42.0,30,https://norrlyst.dk/odette/,
+10920266872,Restaurant China,Restaurant China,restaurant,55.6818552,12.574564,Indre By,4.1,41.0,30,,
+12036775177,Food Club Vesterbro,Food Club,restaurant,55.6741301,12.5621729,Indre By,4.2,42.0,30,https://foodclub.dk/restauranter/foodclub-vesterbro,
+11844940086,Bobe,Bobe,restaurant,55.6796597,12.5760225,Indre By,3.9,39.0,30,https://www.restaurantbobe.com/,11:30-24:00
+11844940083,Saigoneer,Sàigòner Bistro,restaurant,55.6901747,12.5752686,Indre By,4.5,45.0,30,http://saigonerbistro.dk/,"17:00-23:00; Fr 17:00-24:00; Su 12:00-16:00; Sa 12:00-16:00,17:00-24:00; Mo off"
+11844868466,Restaurant Khun Juk Oriental,Khun Juk,restaurant,55.6798243,12.5925501,Indre By,4.6,46.0,30,https://khunjuk.dk/,17:00-23:00; Su off
+11844868465,Bistro 23,BISTRO 23,restaurant,55.6803686,12.5896233,Indre By,3.8,38.0,30,https://bistro23.dk/,
+11063347206,Indian Swaad,Indian swaad,restaurant,55.6824011,12.5724003,Indre By,4.2,42.0,30,https://www.indianswaad.dk/,12:00-21:30; Fr-Sa 12:00-22:00
+9156264742,Almanak i Operaen,Almanak i Operaen,restaurant,55.6819231,12.601622,Indre By,4.2,42.0,30,https://almanakioperaen.dk/,"""at events"""
+1628951473,El Meson,El Meson,restaurant,55.682357,12.575696,Indre By,4.2,42.0,30,https://www.elmeson.dk,Mo-Sa 17:00-23:00
+1628944947,Schønnemann,Restaurant Schønnemann,restaurant,55.682815,12.576023,Indre By,4.7,47.0,30,https://www.restaurantschonnemann.dk/,Mo-Sa 11:30-17:00
+1628914282,Brdr. Price,Brdr. Price Tivoli,restaurant,55.6839789,12.5743876,Indre By,3.6,36.0,30,https://www.brdr-price.dk/,Mo-Su 12:00+
+1628902657,San Giorgio's,Ristorante San Giorgio,restaurant,55.6835622,12.5739764,Indre By,4.5,45.0,30,http://www.san-giorgio.dk/,Mo-Sa 18:00-23:00
+1628856189,Scurry Hub,Scurry Hub,restaurant,55.6815692,12.5725665,Indre By,4.3,43.0,30,https://scurryhub.dk/,Mo-Fr 11:30-21:00; Sa 12:00-20:00
+1628835305,Det Lille Apotek,Det Lille Apotek,restaurant,55.680325,12.5745687,Indre By,4.5,45.0,30,https://detlilleapotek.dk/,11:30-24:00
+1628441953,Sakura,Sakura벚꽃,restaurant,55.6821031,12.5801549,Indre By,4.4,44.0,30,http://www.sakura22.dk/,Mo-Sa 17:00-23:00
+9094826537,Hallernes Smørrebrød,Hallernes Smørrebrød,restaurant,55.6839078,12.5690034,Indre By,4.4,44.0,30,https://www.hallernes.dk/torvehallerne/,Mo-Fr 10:00-19:00; Sa-Su 10:00-18:00
+9094792916,Figaro,Figaro - bar & bistro,restaurant,55.6734393,12.5672476,Indre By,4.4,44.0,30,,
+9025612543,Restaurant Komplet,Restaurant Komplet,restaurant,55.6809565,12.5740229,Indre By,4.7,47.0,30,https://www.restaurantkomplet.dk/,
+8910115525,Øens Have,Øens Have,restaurant,55.6910561,12.6121234,Indre By,4.5,45.0,30,https://www.oenshave.dk/,"Th-Sa 11:30-17:00,17:30-23:00; Su 11:30-16:30"
+10893010206,Gemini,Restaurant Gemini,restaurant,55.6744339,12.5579579,Indre By,4.3,43.0,30,,
+10811477835,JuJu,Restaurant Juju,restaurant,55.6898535,12.5750047,Indre By,4.0,40.0,30,https://www.jujucph.dk/,"12:00-15:00,17:30-22:00 ; Sa-Su off"
+10810876386,Ripotot,Ripotot,restaurant,55.6834822,12.587209,Indre By,4.8,48.0,30,https://www.ripotot.dk/,17:00-24:00 ; Mo off
+9049386890,Charm,Charm Thai Cuisine,restaurant,55.6801626,12.5915873,Indre By,4.8,48.0,30,,
+1612961569,Restaurant Puk,Restaurant Puk,restaurant,55.6761458,12.5739423,Indre By,4.3,43.0,30,https://www.restaurantpuk.dk/,"11:30-16:00,17:30-22:00; Dec 23-26 off; Jan 01 12:00-21:30"
+1608834392,Skindbuksen,Skindbuksen,restaurant,55.6797421,12.5844793,Indre By,4.1,41.0,30,https://www.skindbuksen.dk/,Su 11:00-23:00; Mo-Th 11:00-24:00; Fr-Sa 11:00-02:00
+1206449717,Restaurant Long Feng,Long Feng v/Ying Zhao Feng,restaurant,55.6718729,12.5920754,Indre By,3.9,39.0,30,,12:00-23:00
+898960148,Limone,Limone Piazza,restaurant,55.680047,12.5755261,Indre By,4.0,40.0,30,https://limone-piazza.dk/,17:00-22:00
+898958559,Le Pavé,Restaurant Le Pavé,restaurant,55.6797205,12.5754643,Indre By,4.5,45.0,30,https://lepave.dk/,11:00-24:00
+9150188301,Ristorante IL Rosmarino,Ristorante Il Rosmarino,restaurant,55.679347,12.5935523,Indre By,4.4,44.0,30,https://www.71nyhavnhotel.dk/restaurant/,
+9150188296,Skagen Fiskerestaurant Esplanaden,Skagen Fiskerestaurant Esplanaden,restaurant,55.6874375,12.5931364,Indre By,4.2,42.0,30,https://skagenfiskerestaurant.dk/forside-esplanaden/,11:00-23:00
+9109551236,Restaurant Replik,Aamanns Replik,restaurant,55.6796993,12.5949778,Indre By,4.0,40.0,30,https://aamanns.dk/restaurants/aamanns-replik/,
+9456608240,Mr. Ramen,Mr. Ramen,restaurant,55.6766105,12.5647215,Indre By,4.3,43.0,30,https://ramencopenhagen.dk/,Su-Th 12:00-21:00; Fr-Sa 12:00-22:00
+9350660861,Pho Hanoi,Pho Hanoi,restaurant,55.6747638,12.562413,Indre By,4.3,43.0,30,https://www.phohanoi.dk/,Mo-Su 15:00-23:00
+9310728697,Hooked Christianshavn,Hooked,restaurant,55.6732604,12.5893843,Indre By,4.4,44.0,30,https://gethooked.dk/restaurant-christianshavn/,12:00-22:00
+9216533673,Feed Bistro,Feed Bistro,restaurant,55.6749946,12.5664369,Indre By,4.6,46.0,30,https://feed.dk/,17:00-21:00; Fr-Sa 17:00-22:00
+10928222990,Magstræde 16 og 18,Magstræde 16,restaurant,55.6763328,12.5751126,Indre By,4.1,41.0,30,,
+1453510446,Restaurant Maven,Maven,restaurant,55.678578,12.5815308,Indre By,4.4,44.0,30,,"Mo-Th 11:30-24:00, Fr-Sa 11:30-02:00"
+1448422015,Höst,Høst,restaurant,55.6832824,12.5661022,Indre By,4.6,46.0,30,https://cofoco.dk/en/restaurants/hoest/,"17:30-24:00 ""last order 21:30"""
+1448418513,La Rocca,La Rocca,restaurant,55.6847357,12.5661151,Indre By,4.6,46.0,30,https://www.larocca.dk/,12:00-22:30; Dec 25 off
+1432479757,Restaurant Lynetten,Restaurant Lynetten,restaurant,55.6891576,12.6185022,Indre By,4.1,41.0,30,https://restaurantlynetten.dk/,"Mo-Su 11:00-22:00; Jul-Aug Mo-Fr 11:00-22:00,Sa-Su 10:00-22:00"
+1239313216,Christianshavns Færgecafé,Christianshavns Færgecafé,restaurant,55.6754822,12.5924697,Indre By,4.5,45.0,30,https://faergecafeen.dk/,"Mo-Th 11:30-15:30,17:30-21:00; Fr,Sa 11:30-15:30,17:30-22:00; Su 11:30-20:00"
+10904862337,Gorms Nyhavn 14,Nyhavn 14,restaurant,55.6796707,12.5899481,Indre By,4.1,41.0,30,https://wearegorms.dk/restauranter/gorms-nyhavn/,"Mo-We,Su 17:00-22:00; Th 12:00-22:00; Fr-Sa 12:00-23:00"
+10771069692,Kappo Andō,Kappo Andō,restaurant,55.6953569,12.5793606,Indre By,4.7,47.0,30,https://www.kappoando.com/,
+10739110456,Kolumbia,Kolumbia,restaurant,55.6716993,12.5924215,Indre By,4.4,44.0,30,,
+1487067233,Stue 11,Stue 11,restaurant,55.6886663,12.5730861,Indre By,4.3,43.0,30,https://www.stue11.dk/,"Mo-We 10:00-24:00, Th-Sa 10:00-02:00"
+9714064108,Theo,Theo,restaurant,55.6793247,12.5743883,Indre By,4.4,44.0,30,https://restauranttheo.dk/,"12:00-16:00, 17:00-23:00; Su off"
+1538103622,Lumskebugten,Lumskebugten,restaurant,55.6883845,12.5980095,Indre By,4.5,45.0,30,http://www.lumskebugten.dk/,"Mo-Tu 11:30-15:00; We-Sa 11:30-15:00,17:30-22:00"
+1497197048,Trattoria Fiat,Trattoria FIAT,restaurant,55.6813679,12.5858844,Indre By,4.2,42.0,30,https://f-i-a-t.dk/,"Su-We 12:00-16:00,17:30-22:00; Th-Sa 12:00-16:00,17:30-23:00"
+1497192555,The Red Box,The Red Box,restaurant,55.6829652,12.586713,Indre By,4.5,45.0,30,https://www.theredbox.dk/,Mo-Sa 17:00-23:00
+1497190407,Rebel,Restaurant Rebel,restaurant,55.6832778,12.5869911,Indre By,4.3,43.0,30,https://restaurantrebel.dk/,Tu-Sa 17:30-24:00
+1497177434,Nakorn Thai,Nakorn Thai,restaurant,55.6862276,12.5891791,Indre By,4.2,42.0,30,https://www.nakornthai.dk/,Tu-Su 12:00-22:00
+1489660498,Sporvejen,Sporvejen,restaurant,55.679453,12.575676,Indre By,4.7,47.0,30,https://sporvejen.dk/,"Mo-Th 11:00-22:00; Fr,Sa 11:00-23:00; PH,Su 12:00-22:00"
+1489626961,Phønix,Phønix Cafe & Restaurant,restaurant,55.6823983,12.5736627,Indre By,4.3,43.0,30,http://xn--cafephnix-kultorvet-07b.dk/,09:00-24:00
+9642934842,Patagonia Grill,Patagonia Grill,restaurant,55.6900476,12.5998689,Indre By,4.8,48.0,28,https://seasidecph.dk/en/kitchens/patagonia-grill/,
+9155476563,Det Glade Vanvid,Det Glade Vanvid - København K,restaurant,55.678327,12.578874,Indre By,4.6,46.0,30,https://detgladevanvid.dk/koebenhavnk/,18:30-21:30; Th-Sa 18:30-22:30; Su-Mo off
+9152723304,Bocado,Bocado,restaurant,55.680047,12.582004,Indre By,4.0,40.0,30,https://bocado.dk/,
+9152602901,Lille Norrlyst,Lille Norrlyst,restaurant,55.678328,12.574838,Indre By,4.5,45.0,22,https://lillenorrlyst.dk/,
+10601893305,ISSEI Copenhagen,ISSEI COPENHAGEN,restaurant,55.6747583,12.5638287,Indre By,4.4,44.0,30,https://www.radissonhotels.com/en-us/hotels/radisson-collection-copenhagen/dining/issei-copenhagen,
+10106148655,Bistro Verde,Bistro Verde,restaurant,55.6811201,12.5921761,Indre By,4.5,45.0,30,https://www.bistroverdecph.com/,Mo-Fr 12:00-21:00; Sa-Su 10:00-21:00
+10055230051,Pilekælderen,Restaurant Pilekælderen,restaurant,55.6811859,12.5795107,Indre By,4.5,45.0,30,http://www.pilekaelderen.dk/,11:30-17:00; Su off
+10054226779,Next EATERY,Next Eatery,restaurant,55.6695864,12.5709855,Indre By,3.0,30.0,30,https://www.nexthousecopenhagen.com/next-eatery,17:00-24:00
+9922077959,The MidWestern Diner,The Midwestern Diner,restaurant,55.6826026,12.5735729,Indre By,4.3,43.0,30,https://midwestern.dk/,Tu-Su 10:00-22:00
+9913350491,ITALGASTRO,ItalGastro,restaurant,55.6841983,12.572532,Indre By,4.8,48.0,30,https://italgastro.dk/,12:00-20:00; Mo off
+9804183438,Restaurant Mark,Restaurant MARK - Bistro & Bar,restaurant,55.6756776,12.563961,Indre By,4.4,44.0,30,https://restaurantmark.dk/,07:30-24:00; Sa-Su 09:00-24:00
+9727549017,Kristinedal Burgers,Kristinedal Burgers,restaurant,55.6780951,12.5683259,Indre By,4.8,48.0,30,https://kristinedal.dk/,Tu-Th 12:00-20:00; Fr-Su 12:00-22:00
+10810876378,Zio & Nonna,Zio & Nonna,restaurant,55.696118,12.5910248,Indre By,4.5,45.0,30,https://ziononna.dk/,
+9662350847,Levi,Levi,restaurant,55.6818155,12.5822735,Indre By,4.3,43.0,30,https://restaurantlevi.dk/,Mo-Sa 12:00-01:00; Su off
+10790595112,Lundgren VIP 2 Vin & Tapas,Lundgren V.I.P.,restaurant,55.6833541,12.5777549,Indre By,4.3,43.0,30,https://lundgren-vip.dk/gothersgade/,
+10790595111,Level six Restaurant,Level Six Rooftop Bar & Terrace,restaurant,55.683798,12.5717122,Indre By,4.1,41.0,30,https://levelsix.dk/,"12:30-16:30, 17:00-22:00"
+10790371332,Saji,Saji,restaurant,55.678808,12.5698571,Indre By,4.8,48.0,30,https://www.saji.dk/,"12:00-15:00,17:00-22:00; Su-Mo off"
+10790371331,Restaurant Le Gourmand,Le Gourmand,restaurant,55.6791811,12.5693851,Indre By,4.5,45.0,30,,
+10782758272,Indian Bites,Indian bites,restaurant,55.6822389,12.5748841,Indre By,4.7,47.0,30,,
+13043832482,Ambassador,Ambassador - Indian Dining,restaurant,55.6776959,12.5664006,Indre By,4.6,46.0,30,https://ambassador.dk/,
+4231017620,Pincho Nation A/S,Pincho Nation,restaurant,55.6764,12.564357,Indre By,4.2,42.0,30,,
+4160156938,Restaurant Hummer,Restaurant Hummer,restaurant,55.679603,12.592546,Indre By,4.2,42.0,30,https://www.restauranthummer.dk/,
+4074248177,Skagen Fiskerestaurant kbh,Skagen Fiskerestaurant Illum ROOFTOP,restaurant,55.6792416,12.5806831,Indre By,4.1,41.0,30,https://skagenfiskerestaurant.dk/,Mo-Sa 10:00-24:00; Su 11:00-18:00
+4020117778,Brdr. Price i Tivoli,Brdr. Price Tivoli,restaurant,55.6741644,12.5679346,Indre By,3.6,36.0,30,https://brdrprice-tivoli.dk/,
+4460697864,Uformel,Uformel,restaurant,55.67653,12.56447,Indre By,4.6,46.0,30,https://uformel.dk/,"17:30-00:00, Fr-Sa 17:30-02:00"
+4460696842,Vækst,Vækst,restaurant,55.6788004,12.5671517,Indre By,4.6,46.0,30,https://cofoco.dk/en/vaekst,"Mo-Sa 12:00-17:00,17:30-22:00; Su 17:30-22:00"
+4436384259,Barock,Barock,restaurant,55.6808434,12.5879591,Indre By,3.2,32.0,30,https://www.streckers.dk/en/barock-2/,
+4331285862,Brooklyn Bar,Brooklyn Bar,restaurant,55.6799959,12.5914182,Indre By,4.2,42.0,30,,
+13018169837,Restaurant Udtryk,Restaurant Udtryk,restaurant,55.6795846,12.5686668,Indre By,4.8,48.0,29,https://norrlyst.dk/udtryk/,Tu-Sa 18:00-24:00
+13442689598,Brasserie Hugo,Brasserie Hugo,restaurant,55.6829675,12.5889337,Indre By,4.2,42.0,30,https://www.phoenixcopenhagen.dk/restaurant,"Mo,Tu,We,Th,Su 12:00-23:00;Fr-Sa 12:00-24:00"
+13094759669,Sahil,Sahil Restaurant,restaurant,55.6768792,12.5894133,Indre By,4.2,42.0,30,https://www.sahilrestaurant.dk/,"Mo,We-Su 16:00-22:30; Tu off"
+13051338394,Jade,Jade,restaurant,55.673828,12.5726203,Indre By,4.4,44.0,30,https://jadecph.dk/,
+279474458,La Vecchia Signora,La Vecchia Signora,restaurant,55.6809107,12.5824969,Indre By,4.4,44.0,30,http://www.la-vecchia-signora.dk/,12:00-23:00
+279474704,L'Alsace,l'Alsace,restaurant,55.6807191,12.5828713,Indre By,4.5,45.0,30,https://www.alsace.dk/,"Mo-Sa 11:30-24:00, PH off"
+4389544397,Chim Chim,川香居 Chim Chim,restaurant,55.6756,12.5642035,Indre By,3.8,38.0,30,https://www.chimchim.dk/,12:00-23:00
+4389594992,Lalala,LaLaLa Private Dining,restaurant,55.676601,12.5951708,Indre By,4.3,43.0,30,http://www.la-la-la.dk/,17:30-21:00; Th-Sa 17:30-22:00; Su off
+4328324010,Voraz,Voraz,restaurant,55.6772807,12.5755837,Indre By,4.2,42.0,30,https://www.voraz.dk/,
+279472282,Il Ponte,Il Ponte,restaurant,55.6765807,12.5718891,Indre By,4.2,42.0,30,http://www.ilponteitaliano.dk/,16:00-23:00
+279472775,Ristorante Amalfi,Restaurant Amalfi,restaurant,55.679433,12.575349,Indre By,4.3,43.0,30,https://www.restaurantamalfi.dk/,11:00-24:00
+279473881,Cafe Victor,Café Victor,restaurant,55.6807127,12.5832761,Indre By,4.1,41.0,30,https://cafevictor.dk/en/,"Mo-Th 11:30-16:00,18:00-22:00; Fr-Sa 11:30-16:00,18:00-23:00; Su 11:30-16:00,18:00-22:30"
+246489323,Grøften,Restaurant Grøften,restaurant,55.67434075,12.56686999305153,Indre By,4.1,41.0,30,https://www.groeften.dk/,"""in Tivoli season"""
+13574676647,Skamløs,Skamløs,bar,55.6820975,12.5711348,Indre By,5.0,50.0,29,,
+25869217,Black Swan,Black Swan,bar,55.6864894,12.5874331,Indre By,4.6,46.0,30,https://www.blackswanbar.dk/,"Mo-We,Su 15:00-01:00; Th 15:00-02:00; Fr-Sa 14:00-02:00"
+279472194,Drop Inn,Drop Inn,bar,55.6763998,12.5733293,Indre By,4.3,43.0,30,https://drop-inn.dk/,"Mo,Tu 14:00-24:00, We,Th 14:00-02:00, Fr,Sa 14:00-03:00; Su off"
+4328446361,Balthazar Champagne Bar,Balthazar,bar,55.6805372,12.5833472,Indre By,4.3,43.0,30,,"We 18:00-24:00, Th 16:00-02:00, Fr 16:00-02:00, Sa 14:00-02:00"
+4328324015,Strøm Bar,Strøm,bar,55.6802804,12.5761179,Indre By,4.5,45.0,30,,Tu-Th 18:00-01:00; Fr-Sa 16:00-03:00; Su 18:00-00:00
+4318843593,La Fontaine,La Fontaine,bar,55.6773717,12.576151,Indre By,4.5,45.0,30,https://www.lafontaine.dk/,Mo-Su 20:00-05:00
+4389544398,Imperial Bio Øvre Bar,Imperial,bar,55.6752253,12.5612217,Indre By,4.5,45.0,30,,
+281063934,Klods Hans,Café Klods Hans,bar,55.680579,12.588872,Indre By,4.2,42.0,30,,
+9642934833,La Bonita,La Bonita,bar,55.6750582,12.5722086,Indre By,2.6,26.0,30,,
+9642934828,Rosengaardens Vinstue,Rosengaardens Vinstue,bar,55.68224,12.5725521,Indre By,4.1,41.0,30,https://rosengaardensvinstue.dk/,16:00-24:00; Fr 14:00-24:00; Sa 12:00-24:00; Su-Mo off
+9645254585,Kiss kiss,Kiss Sprogcenter,bar,55.677945,12.568094,Indre By,4.6,46.0,9,,Su-Tu off
+10790585416,Luke's,"Luke's Rock, Metal & Whisky Bar",bar,55.679395,12.5748785,Indre By,4.7,47.0,30,https://www.lukes.dk/,Mo 16:00-00:00; Tu-Th 16:00-02:00; Fr-Sa 16:00-05:00
+10790371330,Gaia Cocktails,Gaia Cocktails,bar,55.6787418,12.5675146,Indre By,4.8,48.0,30,,
+9710167696,BarrDrew,BarrDrew,bar,55.6850036,12.5677383,Indre By,5.0,50.0,30,https://barrdrew.com/,"Mo-Tu,Su off; We 20:00-02:00; Th 17:00-02:00; Fr 16:00-03:00; Sa 17:00-03:00"
+9157404750,Pausebar,PAUSE,bar,55.6794264,12.5861867,Indre By,4.7,47.0,21,,
+1596733408,Masken Bar,Masken Bar,bar,55.6781756,12.5686176,Indre By,4.0,40.0,30,,"Mo-Th 14:00-03:00, Fr,Sa 14:00-05:00"
+1591124412,Nørreport Bodega,Nørreport Bodega,bar,55.682421,12.571505,Indre By,4.1,41.0,30,,
+1497201304,Da Vinci,Da Vinci Bar,bar,55.6817658,12.5837032,Indre By,3.9,39.0,30,,
+1497198641,Palæ Bar,Palæ Bar,bar,55.6812131,12.5837207,Indre By,4.5,45.0,30,,"Mo 11:00-01:00, Tu-Sa 11:00-03:00, Su 16:00-01:00"
+9645254584,Blume,Blume,bar,55.6787997,12.5698363,Indre By,4.0,40.0,30,https://blumecph.dk/,Fr-Sa 20:00-05:00
+9109551235,Skuespilhuset Pausebar,Det Kongelige Teater - Skuespilhuset,bar,55.6803066,12.5948097,Indre By,4.5,45.0,30,,
+9173401696,Bar Somm,Bar Somm',bar,55.6840689,12.5680688,Indre By,4.7,47.0,30,,
+1462221515,Jagtstuen,Jagtstuen Bodega,bar,55.6839289,12.5684807,Indre By,4.3,43.0,30,,Mo-Su 16:00-02:00
+1462189989,Funchs Vinstue,Funchs Vinstue,bar,55.6845001,12.5674404,Indre By,4.3,43.0,30,https://www.funchs55.com/,
+1443471679,Borgerkroen,Borgerkroen,bar,55.686467,12.5876904,Indre By,4.2,42.0,30,,
+1324781959,Toga Vinstue,Toga Vin- og Ølstue,bar,55.6787751,12.5803397,Indre By,4.1,41.0,30,https://www.toga.dk/,"Mo-We 14:00-03:00, Th 14:00-04:00, Fr 12:00-05:00, Sa 11:00-05:00, Su 16:00-22:00, Jan 1 off"
+9159589169,Two Socks V,Two Socks,bar,55.677625,12.5664495,Indre By,4.6,46.0,30,https://two-socks.dk/,
+9094792907,Nohrlund Bar,Nohrlund - Organic Cocktails,bar,55.6735178,12.5668344,Indre By,4.7,47.0,14,,
+9033531390,ØL BAR,Øl bar,bar,55.6778129,12.5974989,Indre By,4.3,43.0,29,,
+1628406934,Wessels Kro,Wessels Kro,bar,55.681166,12.580734,Indre By,4.2,42.0,30,,
+1612954850,Mojo Blues Bar,Mojo,bar,55.6756583,12.5735337,Indre By,4.5,45.0,30,https://www.mojo.dk/,
+1596735570,The Log Lady,The Log Lady Café,bar,55.6783036,12.568967,Indre By,4.5,45.0,30,,
+10807009231,Kolme,Kolme,bar,55.6768422,12.561147,Indre By,3.9,39.0,26,https://www.kolmekbh.dk/,
+978057337,Bibendum,Bibendum,bar,55.6837431,12.56518,Indre By,4.3,43.0,30,https://bibendum.dk/,Mo-Th 17:00-23:00; Fr-Sa 16:00-23:00; Su off
+898964645,Den glade Gris,Den Glade Gris,bar,55.6800207,12.5746175,Indre By,3.8,38.0,30,,
+898953156,Hornsleth,By Hornsleth,bar,55.6805487,12.5771236,Indre By,4.6,46.0,4,https://hornslethbar.dk/kobenhavn/,Fr-Sa 22:00-05:00
+898951399,Bo-Bi Bar,Bo-Bi Bar,bar,55.6810096,12.5786867,Indre By,4.4,44.0,30,,Mo-Su 12:00-24:00
+898939487,Basement,Basement Bar,bar,55.6818705,12.5825994,Indre By,4.0,40.0,30,,
+11214981554,Carambar,Carambar,bar,55.6751234,12.5721095,Indre By,4.0,40.0,30,,
+1628427956,R Vinbar,R vinbar,bar,55.6819319,12.5801525,Indre By,4.3,43.0,30,,
+1628413117,Kjær & Sommerfeldt,Kjær & Sommerfeldt - Vinhandel & vinbar,bar,55.6811342,12.5816783,Indre By,4.6,46.0,30,https://www.kjaersommerfeldt.dk/butik-k%C3%B8benhavn,"Mo-Th,Sa 10:00-18:00; Fr 10:00-20:00"
+9101970216,Chums,"Chums Vinbar & Bistro, København",bar,55.6853486,12.5690851,Indre By,4.9,49.0,30,,"Tu 14:00-22:00; We-Sa 14:00-23:00; Su,Mo off"
+9094826517,Anarkist,Anarkist Bar,bar,55.6728484,12.5667755,Indre By,4.3,43.0,30,,
+8144347980,Nyhavns Champagnebodega,Nyhavns Champagnebodega,bar,55.680729,12.589781,Indre By,4.8,48.0,30,,
+8144238933,Centre Stage Bar & Lounge,Centre Stage CPH,bar,55.6784007,12.5687681,Indre By,4.9,49.0,30,https://www.centrestage.dk/,"Su-Th 16:00-02:00, Fr,Sa 16:00-05:00"
+8143723562,Little Village bar,Village Bar,bar,55.693767,12.6094043,Indre By,2.4,24.0,3,,
+8897923329,Mikkeller Baghaven,Mikkeller Baghaven,bar,55.6934851,12.6078635,Indre By,4.6,46.0,30,https://mikkeller.com/locations/mikkeller-baghaven,"Mo-Th 14:00-22:30; Fr,Sa 12:00-01:30; Su 12:00-22:30"
+8227922735,Orangeriet Bar,Orangeriet,bar,55.6739216,12.5687429,Indre By,4.2,42.0,30,,
+11844940085,Bar Godt,Bar' Godt,bar,55.6799972,12.57512,Indre By,4.7,47.0,30,https://bargodt.dk/,14:00-24:00; Su 14:00-22:00; Tu-We 14:00-23:00; Mo off
+11844940084,Rum Club Cph,Rum Club,bar,55.6834917,12.5871909,Indre By,4.8,48.0,30,https://www.rumclubcph.com/,10:00-18:00; Fr 10:00-22:00; Su 10:00-17:00
+898933924,Cucaracha Bar,Cucaracha Bar,bar,55.6823061,12.5816691,Indre By,3.8,38.0,30,,
+898930207,Andy's Bar,Andy's Bar København,bar,55.6821592,12.5822351,Indre By,4.0,40.0,30,https://andysbar.dk/,16:00+;Fr 14:00+
+898920410,Natcafeen,Natcaféen,bar,55.6815566,12.5842922,Indre By,3.8,38.0,30,https://natcafeen.dk/,
+894227347,Café Mønten,Café Mønten,bar,55.6789623,12.5910624,Indre By,4.4,44.0,30,,Mo-Sa 10:00-24:00
+8119069621,Alpehytten,Alpehytten,bar,55.682048,12.582457,Indre By,4.0,40.0,30,http://www.alpe-hytten.dk/,
+8117602443,Tyrolia,Tyrolia Bier Klub,bar,55.6777981,12.5703019,Indre By,3.1,31.0,30,,
+8117602439,Rabalder Bar,Rabalder Bar København,bar,55.68209,12.5824986,Indre By,4.0,40.0,30,https://rabalderbar.dk/kobenhavn/,15:00 -22:00; Fr-Sa 13:00-22:00
+8205379977,The Union Local,The Union Local,bar,55.681017,12.590068,Indre By,4.6,46.0,30,https://www.theunionkitchen.dk/local,
+8203996160,Piola,Piola Pastificio,bar,55.6938233,12.6077044,Indre By,4.6,46.0,30,,
+8200381042,Rævens Bar,Rævens Bar,bar,55.681228,12.579438,Indre By,4.4,44.0,30,http://raevensbar.dk/,"15:00+,Su-Mo off"
+2165235074,The Globe,The Globe Irish Pub,bar,55.681795,12.5709215,Indre By,4.4,44.0,30,https://www.the-globe.dk/,
+8124949026,Galathea Dybet,Galathea Kroen,bar,55.6766152,12.5745601,Indre By,4.4,44.0,30,https://www.galatheakroen.dk/,Tu-Sa 15:00-24:00
+8124949021,Tata bar,Tata Cocktail Bar,bar,55.678374,12.587563,Indre By,4.5,45.0,30,https://hotelsanders.com/tatacocktailbar/,Su-Tu 17:00-00:00; We-Th 17:00-01:00; Fr-Sa 17:00-02:00
+12887062817,PÆRE,PÆRE,bar,55.6807132,12.5717706,Indre By,4.9,49.0,18,https://www.1hotels.com/copenhagen/taste/paere,
+12825973670,Eldorado Bar,Eldorado Bar,bar,55.6788527,12.5722171,Indre By,3.8,38.0,30,,
+12823287600,Bar Poldo,Bar Poldo,bar,55.679712,12.5843188,Indre By,4.5,45.0,30,https://www.barpoldo.dk/,16:00-23:00; Th 16:00-24:00; Fr-Sa 16:00-01:00
+8119069626,Kongens bar,Kongens Bar,bar,55.6811217,12.584053,Indre By,4.4,44.0,30,,"Tu-Th 15:00-01:00, Fr,Sa 15:00-02:00; Su,Mo off"
+7692582438,Café Blomsten,Café Blomsten,bar,55.6806926,12.5893772,Indre By,4.6,46.0,17,,
+8112044321,Aloha Beach Bar,Aloha Beach Bar,bar,55.6816061,12.5843072,Indre By,3.6,36.0,30,https://alohabeachbar.dk/,"Mo-We 18:00-03:00, Th 18:00-04:00, Fr-Sa 18:00-03:05"
+8109952209,Ibiza Beach Bar,Ibiza Beach Bar,bar,55.6821665,12.5821748,Indre By,3.7,37.0,30,,
+8090448342,Cocktail Bar 1105,1105,bar,55.68047,12.582208,Indre By,4.5,45.0,30,,
+8090448341,Melo Vinbar,Melo,bar,55.682092,12.573523,Indre By,4.9,49.0,30,,Tu-Sa 16:00-24:00
+7741931221,Vinum Historia,Vinum Historia,bar,55.6839892,12.5676699,Indre By,4.8,48.0,30,https://www.vinumhistoria.com/,"Tu-Sa 16:00-24:00; Su,Mo,PH off"
+893968817,Villa Vino,Villa Vino,bar,55.6764611,12.5713541,Indre By,4.6,46.0,30,,
+893959430,Axelborg Bodega,Axelborg Bodega,bar,55.6754287,12.5644398,Indre By,4.2,42.0,30,http://www.axelborgbodega.dk/,"11:00-16:00,16:00+"
+12912713629,Kappa Bar København,Kappa Bar Copenhagen,bar,55.6769276,12.5739407,Indre By,4.3,43.0,30,https://www.kappabar.dk/copenhagen/,"Tu 16:00-22:00;We 16:00-23:00;Th,Fr 16:00-24:00;Su 12:00-20:00"
+12898226762,Old Irish Pub Karaoke,The Old Irish Karaoke bar,bar,55.6755882,12.5665413,Indre By,3.2,32.0,30,,
+3404321338,The Shamrock Inn,The Shamrock Inn,bar,55.67592,12.56586,Indre By,4.3,43.0,30,https://theshamrockinn.dk/,"Mo 15:00-02:00,Tu 15:00-01:01; We 15:00-02:00,Th 15:00-03:00,Fr 12:30-05:00,Sa 13:30-05:00, Su 15:00-01:00"
+3372385621,Barkowski,Barkowski,bar,55.6846268,12.5675944,Indre By,4.3,43.0,30,https://barkowskibar.dk/,"Tu-We 16:00-24:00, Th 14:00-02:00, Fr 14:00-05:00, Sa 13:00-05:00, Su 14:00-02:00"
+2837243901,Floss,Floss Bar,bar,55.6781561,12.5698566,Indre By,4.4,44.0,30,,
+2599935006,Ruby,Ruby,bar,55.6766934,12.5766194,Indre By,4.5,45.0,30,https://rby.dk/,"Mo-Sa 16:00-02:00, Su 18:00-02:00"
+2543973526,The Jane,The Jane,bar,55.6801316,12.5761475,Indre By,3.9,39.0,30,https://www.thejane.dk/,Th 20:00+; Fr 16:00+; Sa 20:00+
+2523038593,Little Green Door,Little Green Door,bar,55.6777292,12.5784331,Indre By,3.8,38.0,30,http://madamchu.dk,"16:00-01:00,Fr-Sa 16:00-02:00,Su-Tu off"
+7704420213,Café Dan Turell,Café Dan Turèll,bar,55.6816096,12.5817854,Indre By,3.8,38.0,30,https://cafedanturell.dk/,"Mo 16:00-22:00, Tu-Th 16:00-24:00, Fr,Sa 16:00-02:00"
+648987105,Siciliansk Is,Siciliansk Is,cafe,55.6691686,12.5542314,Vesterbro-Kongens Enghave,4.7,47.0,30,https://www.sicilianskis.dk,Mo-Su 12:00-21:00
+648988838,Sort Kaffe og Vinyl,Sort Kaffe & Vinyl,cafe,55.6690548,12.5539577,Vesterbro-Kongens Enghave,4.6,46.0,30,https://www.facebook.com/pages/SORT-KAFFE-VINYL/249507311748138,Mo-Fr 8:00-18:00;Sa 10:00-18:00;Su 11:00-18:00
+676006224,Café Sonja,Café Sonja,cafe,55.6682341,12.5511083,Vesterbro-Kongens Enghave,4.6,46.0,30,http://cafesonja.dk/,Mo-Sa 10:00-16:00
+683136818,Café Sweet Surrender,Café Sweet Surrender,cafe,55.666574,12.5502824,Vesterbro-Kongens Enghave,4.6,46.0,30,https://sweetsurrender.dk/,
+683138832,Riccos,Riccos,cafe,55.6675122,12.5481394,Vesterbro-Kongens Enghave,4.3,43.0,29,https://www.riccos.dk,07:30-23:00; Sa-Su 08:30-23:00
+12986434353,Samværk,Samværk,cafe,55.6712395,12.5544817,Vesterbro-Kongens Enghave,5.0,50.0,19,https://samvaerkcph.com/,
+12986524861,Original Coffee Postbyen,Original Coffee Postbyen,cafe,55.6701878,12.5688408,Vesterbro-Kongens Enghave,4.2,42.0,30,https://originalcoffee.dk/pages/postbyen,
+13018169838,Coffee Minor,coffee minor,cafe,55.6699339,12.5554706,Vesterbro-Kongens Enghave,4.9,49.0,30,,
+13020722649,Disc Caféen,Disc Caféen,cafe,55.6476242,12.526993,Vesterbro-Kongens Enghave,4.9,49.0,28,,"We-Fr 11:00-17:00; Sa,Su,PH 10:00-16:00"
+12862276917,Rug Bakery,Rug Bakery,cafe,55.6712538,12.5672633,Vesterbro-Kongens Enghave,4.5,45.0,30,https://rugbakery.com,07:00-23:00
+12886646972,Stoltzestudio,Stoltzestudio Art & Coffee,cafe,55.6457902,12.546036,Vesterbro-Kongens Enghave,4.9,49.0,11,https://stoltzestudio.com/,
+12921033024,Joe & The Juice,Joe & The Juice,cafe,55.6555117,12.5515294,Vesterbro-Kongens Enghave,3.8,38.0,22,,
+12921033025,ROAST Coffee - Sydhavn,ROAST Coffee,cafe,55.6555482,12.5514156,Vesterbro-Kongens Enghave,4.9,49.0,28,,
+12800830929,Joe & The Juice,JOE & THE JUICE,cafe,55.6623688,12.5627906,Vesterbro-Kongens Enghave,3.0,30.0,30,,
+12836275601,Orsa Coffee,ORSA coffee,cafe,55.6724726,12.5552798,Vesterbro-Kongens Enghave,4.7,47.0,30,https://www.instagram.com/orsacoffee/,Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00
+12840447866,FUNHOUSE,FUNHOUSE Cafe Vinyl & Vinbar,cafe,55.6711755,12.5434557,Vesterbro-Kongens Enghave,5.0,50.0,30,,
+10909998419,Københavns Bageri,Københavns Bageri,cafe,55.6647617,12.5354977,Vesterbro-Kongens Enghave,4.6,46.0,30,https://www.carlsbergbyen.dk/en/eat-and-drink/eateries-in-the-carlsberg-city-district/kobenhavns-bageri,Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00
+10911662405,Wild Horses Copenhagen,Wild horses,cafe,55.6524322,12.538748,Vesterbro-Kongens Enghave,4.8,48.0,30,https://www.wildhorsescph.dk/,
+10918330246,Kaffe Karma,Kaffe Karma,cafe,55.6622772,12.5419395,Vesterbro-Kongens Enghave,4.4,44.0,6,https://kaffekarma.dk/,
+12042126583,Anker Sydhavnen,Anker,cafe,55.6486359,12.5349255,Vesterbro-Kongens Enghave,4.8,48.0,25,,"Mo-We 08:00-18:00; Th,Fr 08:00-20:00; Sa 10:00-22:00; Su 10:00-18:00"
+12162260411,Sing Tehus,Sing Tehus,cafe,55.673177,12.5503174,Vesterbro-Kongens Enghave,4.7,47.0,30,https://singtehus.dk/da/,
+10828202001,Donda Deli,DONDA,cafe,55.6668811,12.5498279,Vesterbro-Kongens Enghave,4.6,46.0,30,https://www.donda.dk/deli,
+10832230254,Joe & The Juice,JOE & THE JUICE,cafe,55.6729338,12.5658207,Vesterbro-Kongens Enghave,3.5,35.0,30,https://www.joejuice.com/stores/denmark-sjaelland/hovedbanegaarden/,Mo-Sa 06:00-22:00; Su 08:00-18:00
+893928981,Kaffe Plantagen,Kaffeplantagen,cafe,55.667297,12.5477577,Vesterbro-Kongens Enghave,4.3,43.0,30,https://www.kaffeplantagen.dk/,
+893929266,Stempel,Stempel - Bar & Kitchen,cafe,55.6673953,12.5477771,Vesterbro-Kongens Enghave,4.0,40.0,30,https://www.stempelcph.dk/,11:00-21:30; Sa-Su 10:00-21:30
+899018814,Skammekrogen,Café Skammekrogen,cafe,55.671735,12.5547646,Vesterbro-Kongens Enghave,4.3,43.0,30,,
+1304611931,Kaffeslabberasen,Kaffeslabberasen,cafe,55.6668363,12.5462605,Vesterbro-Kongens Enghave,3.5,35.0,30,http://da-dk.facebook.com/pages/Kaffeslabberasen/125641667489059?v=info,Mo-Fr 07:00-20:00; Sa-Su 09:00-18:00
+2424088052,Enghave Kaffe,Enghave Kaffe,cafe,55.66694,12.5479559,Vesterbro-Kongens Enghave,4.6,46.0,30,http://www.enghavekaffe.dk/,
+9236222510,Aller Media,Aller Media,cafe,55.6624243,12.5654692,Vesterbro-Kongens Enghave,4.1,41.0,21,,
+9350829302,Perron,Perron,cafe,55.6584136,12.5427014,Vesterbro-Kongens Enghave,3.9,39.0,30,https://www.perroncph.dk/,Tu-Fr 08:30-16:00; Sa-Su 08:00-17:00
+9516748651,Nón Lá Coffee,Nón Lá Coffee,cafe,55.6700636,12.5455427,Vesterbro-Kongens Enghave,4.8,48.0,30,,
+9590509649,Grimal,Grimal,cafe,55.6682524,12.5497422,Vesterbro-Kongens Enghave,4.5,45.0,30,https://grimal.dk/,
+8898888052,Nachbar,Nachbar Engholmene,cafe,55.6578515,12.5617876,Vesterbro-Kongens Enghave,4.3,43.0,30,https://nachbar.dk/,Mo-Su 07:00-18:00
+9152669137,DSB København,København H,cafe,55.6717938,12.5669729,Vesterbro-Kongens Enghave,4.2,42.0,30,,
+9180771128,Rufino Panino,Rufino Panino,cafe,55.648117,12.5538613,Vesterbro-Kongens Enghave,4.4,44.0,25,https://www.rufino.dk/panino/,
+9180771140,Lagkagehuset,Lagkagehuset,cafe,55.6457997,12.5478794,Vesterbro-Kongens Enghave,3.5,35.0,30,,"Mo-Fr 06:30-18:30; Sa,Su 06:30-18:00"
+9180771144,Beta Boulders Sydhavn,Beta Boulders Sydhavn (South),cafe,55.6557971,12.5510318,Vesterbro-Kongens Enghave,4.8,48.0,30,https://betaboulders.com/,Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00; Sa-Su 09:00-22:00
+8217907846,Banegaardens cafe,BaneGaarden,cafe,55.6587172,12.5425612,Vesterbro-Kongens Enghave,4.2,42.0,30,,
+8693127007,Burger Garage,Burger Garage Vesterbro,cafe,55.6705683,12.5603892,Vesterbro-Kongens Enghave,4.2,42.0,30,,
+8086386560,Espresso House - Webers,Espresso House,cafe,55.673136,12.560939,Vesterbro-Kongens Enghave,4.2,42.0,30,,"Mo-Fr 07:00-19:00; Sa,Su 07:30-19:00"
+8111960800,Sola,SOLA,cafe,55.6583952,12.5380582,Vesterbro-Kongens Enghave,4.9,49.0,16,,"Mo-Fr 07:30-14:30; Sa,Su 08:00-15:00"
+8119008312,Musikkens hus VEGA Artistkantine,Vega,cafe,55.6679583,12.544243,Vesterbro-Kongens Enghave,4.5,45.0,30,,
+6800547155,Darcy's & Friends,Darcy's & Friends,cafe,55.6670753,12.5542541,Vesterbro-Kongens Enghave,4.6,46.0,30,,Mo-Fr 07:30-17:00; Sa-Su 09:00-16:30
+7185304746,Café 98,Café 98,cafe,55.6741369,12.5587149,Vesterbro-Kongens Enghave,4.3,43.0,30,https://cafe98.dk/,
+7287901878,Bows & Balloons,Bows & Balloons,cafe,55.6492057,12.5548316,Vesterbro-Kongens Enghave,4.4,44.0,30,https://www.bowsandballoons.dk/,"""by appointment"""
+7331511379,Recycles Cafeen,Recycles,cafe,55.6668449,12.5486347,Vesterbro-Kongens Enghave,4.8,48.0,30,https://recycles.dk/cafe/,
+4012704897,Risteriet,Risteriet Coffee Halmtorvet,cafe,55.6712059,12.5617494,Vesterbro-Kongens Enghave,4.3,43.0,30,http://www.risteriet.dk/risteriet-halmtorvet/,07:30-18:00; Sa-Su 09:00-18:00
+4245221889,Prolog Coffee,Prolog Coffee Kødbyen,cafe,55.6682749,12.557548,Vesterbro-Kongens Enghave,4.6,46.0,30,https://m.facebook.com/prologcoffeebar/,Mo-Fr 07:00-18:00; Sa-Su 09:00-18:00
+4328324001,Byens Bogcafé Vesterbro,Byens Forlag og Bogcafé,cafe,55.6689188,12.551967,Vesterbro-Kongens Enghave,4.9,49.0,30,https://byensforlag.dk/,08:00-19:00; Sa-Su 10:00-17:00
+4341887287,Cafébiografen Vester Vov Vov,Vester Vov Vov,cafe,55.6719315,12.5540583,Vesterbro-Kongens Enghave,4.5,45.0,30,,
+4388283466,Rist,Rist,cafe,55.6731654,12.5500985,Vesterbro-Kongens Enghave,4.5,45.0,30,,Mo-Fr 09:00-19:00; Sa 08:00-19:00; Su 08:00-18:00
+4419014639,Starbucks,Starbucks,cafe,55.6617944,12.5607407,Vesterbro-Kongens Enghave,3.7,37.0,30,,
+6462286092,Espresso House Fisketorvet,Espresso House,cafe,55.6614924,12.5611643,Vesterbro-Kongens Enghave,3.8,38.0,30,,
+4435367938,Joe & The Juice,JOE & THE JUICE,cafe,55.6618656,12.5612342,Vesterbro-Kongens Enghave,3.0,30.0,30,https://www.joejuice.com/,Mo-Su 10:00-20:00
+4554558854,Ello Food Cafe,Ello Food Aps,cafe,55.655539,12.546925,Vesterbro-Kongens Enghave,4.5,45.0,3,https://www.supermarco.dk/da/,Mo-Fr 08:30-19:00; Sa 08:30-16:00
+4717336088,South Harbour Café,South Harbour Café,cafe,55.6537185,12.5382146,Vesterbro-Kongens Enghave,4.6,46.0,30,https://southharbourcafe.dk/,Mo-Su 10:00-20:00
+4819045768,Beat Café,Beat Café,cafe,55.6667879,12.5458444,Vesterbro-Kongens Enghave,4.6,46.0,30,,
+5900039847,Yum Yoga Café,Yum Yoga & Café,cafe,55.6477797,12.5521797,Vesterbro-Kongens Enghave,4.3,43.0,30,https://www.yum.dk,08:00-20:00; Sa 08:30-20:00; Su 08:30-19:00
+282699526,Cafe Karen,Cafe Karen (i Karens Minde Kulturhus),cafe,55.6466429,12.5301017,Vesterbro-Kongens Enghave,4.5,45.0,17,https://karensmindekulturhus.kk.dk/,13:00-19:30; Fr 13:00-16:00; Sa-Su off
+13064470968,Bake my day,Bake my Day,cafe,55.6614113,12.5617691,Vesterbro-Kongens Enghave,4.0,40.0,29,https://www.bakemydaydk.com/,11:00-21:00
+13167242604,Original Coffee Bag Elefanterne,Original Coffee Carlsberg Byen (Bag Elefanterne),cafe,55.6679005,12.5321444,Vesterbro-Kongens Enghave,4.3,43.0,4,,
+13476696704,Buna & Co. Vesterbrogade,Buna & Co.,cafe,55.6715977,12.5452675,Vesterbro-Kongens Enghave,5.0,50.0,30,https://bunaandco.dk/,08:00-18:30
+13584527278,Belanja,Belanja,restaurant,55.6736364,12.5533507,Vesterbro-Kongens Enghave,4.8,48.0,30,https://www.belanja.dk/,"Tu-Th 17:00-23:00;Fr-Sa 12:00-14:30,17:00-24:00"
+13476760943,Latin Geisha,Latin Geisha,restaurant,55.6706322,12.558415,Vesterbro-Kongens Enghave,4.5,45.0,30,https://latingeisha.dk/,"Tu,Th 17:30-24:00,Fr-Sa 17:30-01:00"
+13456726585,Olise,Olise,restaurant,55.6723895,12.5566281,Vesterbro-Kongens Enghave,4.7,47.0,28,https://cofoco.dk/en/olise/,Fr-We 17:30-24:00
+13155804237,Saito,Saito CPH,restaurant,55.671247,12.5438454,Vesterbro-Kongens Enghave,4.9,49.0,9,https://en.saito.dk/,We-Sa 15:00-21:00
+527908941,Famo Carne,FAMO CARNE,restaurant,55.6743041,12.5503686,Vesterbro-Kongens Enghave,4.3,43.0,30,https://www.famo.dk/,Mo-Sa 18:00-22:00
+340502719,Restaurant Klubben,Restaurant Klubben,restaurant,55.6711195,12.5457687,Vesterbro-Kongens Enghave,4.0,40.0,30,https://www.restaurant-klubben.dk/,11:00-23:00
+281255578,Le Basilic,Le Basilic,restaurant,55.6719106,12.5562393,Vesterbro-Kongens Enghave,3.7,37.0,30,,"Tu-Sa 17:30-22:30; Fr-Sa 12:00-15:00, 17:30-22:30"
+281256703,Apropos,Café Apropos,restaurant,55.6707876,12.5610473,Vesterbro-Kongens Enghave,4.0,40.0,30,https://cafeapropos.dk/,Su-Th 09:00-24:00; Fr-Sa 09:00-01:00
+281256994,Porn-Sak,Porn Sak,restaurant,55.6692654,12.5577022,Vesterbro-Kongens Enghave,4.3,43.0,30,https://www.pornsak.dk/,12:00-22:00
+292175138,Kebabish,Kebabish,restaurant,55.6731288,12.5604195,Vesterbro-Kongens Enghave,3.8,38.0,30,https://www.kebabish.dk/,"Mo-Th 11:00-24:00, Fr 11:00-02:00, Sa 12:00-02:00, Su 12:00-24:00"
+298795699,Vestauranten,DGI Byens Restaurant,restaurant,55.6695947,12.5646074,Vesterbro-Kongens Enghave,3.8,38.0,30,https://www.dgi-byen.dk/vestauranten/,17:00-23:00; Su 11:00-14:00
+4783212021,Fleisch,Fleisch,restaurant,55.6691055,12.5587033,Vesterbro-Kongens Enghave,4.4,44.0,30,https://fleisch.dk/,"Mo-Th 11:30-24:00, Fr-Sa 11:30-01:00, Su 10:00-23:00"
+4460697903,Paté Paté,Paté Paté,restaurant,55.66917,12.55864,Vesterbro-Kongens Enghave,4.2,42.0,30,https://www.patepate.dk/,"Mo-We 09:00-24:00, Th 09:00-01:00, Fr 09:00-03:00, Sa 11:00-03:00"
+6761916201,Angelini,"Angelini, København",restaurant,55.6737791,12.5645743,Vesterbro-Kongens Enghave,4.0,40.0,30,https://ligula.se/da/angelini-kobenhavn,
+4493312378,Jah Izakaya & Sake Bar,Jah Izakaya & Sake Bar,restaurant,55.6707131,12.5574865,Vesterbro-Kongens Enghave,4.5,45.0,30,https://jahizakaya.dk/,"17:30-24:00, Fr-Sa 17:30-01:00, Su off"
+4460697907,Restaurant Gorilla,Gorilla,restaurant,55.6677,12.56114,Vesterbro-Kongens Enghave,4.0,40.0,30,https://restaurantgorilla.dk/,"Mo-We,Su 17:00-00:00; Th 17:00-01:00; Fr,Sa 17:00-02:00"
+4516251466,Ramen to Bíiru,Ramen to Bíiru,restaurant,55.6656945,12.5429694,Vesterbro-Kongens Enghave,4.4,44.0,30,https://ramentobiiru.dk/vesterbro/,Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-21:00
+4564215677,Maya,MAYA,restaurant,55.667699,12.557941,Vesterbro-Kongens Enghave,4.4,44.0,30,https://www.maya.dk,
+4692078130,Café Patina,Café Patina,restaurant,55.6679591,12.5479378,Vesterbro-Kongens Enghave,4.6,46.0,30,http://WWW.cafepatina.dk,
+4013431589,The South Indian Vesterbro,The South Indian,restaurant,55.672535,12.556082,Vesterbro-Kongens Enghave,4.0,40.0,30,https://southindian.dk/bookboard/southindian-vesterbro/,17:00-23:00
+4012955500,Teaterkælderen,Restaurant Teaterkælderen,restaurant,55.6732196,12.5555639,Vesterbro-Kongens Enghave,4.3,43.0,30,https://www.teaterkaelderen.dk/,"17:00-24:00,Fr 17:00-01:00,Sa 14:00-01:00,Su 14:00-22:00,Mo-Tu off"
+4081959050,Papa Ramen,Papa Ramen,restaurant,55.668575,12.5541382,Vesterbro-Kongens Enghave,4.3,43.0,30,,Tu-Su 12:00-21:00; Mo off
+6372108579,MØR Restaurant & Bar,MØR,restaurant,55.6669001,12.5573055,Vesterbro-Kongens Enghave,4.0,40.0,30,https://xn--mr-kdbyen-l8ad.dk/,
+6420422807,Tramonto,Tramonto Rooftop,restaurant,55.666804,12.5330623,Vesterbro-Kongens Enghave,4.3,43.0,30,https://tramonto.dk/,Mo-Fr 12:00-24:00; Sa-Su 13:00-24:00
+4333065201,Lundgren V.I.P,Lundgren V.I.P.,restaurant,55.6729608,12.5547773,Vesterbro-Kongens Enghave,4.3,43.0,30,https://lundgren-vip.dk/bagerstraede/,11:30-22:00; Fr-Sa 11:30-24:00; Su 13:00-21:00
+5907952827,MaMeMi,Pizzeria MaMeMi & Wine Bar,restaurant,55.66785,12.547969,Vesterbro-Kongens Enghave,4.7,47.0,30,https://pizzeriamamemi.dk/,
+6659001290,Great China,Great China,restaurant,55.6721055,12.5628926,Vesterbro-Kongens Enghave,3.7,37.0,30,https://greatchina.dk/,12:00-22:00
+6661450274,Hot Pot Republic,Hot Pot Republic,restaurant,55.6704466,12.5407277,Vesterbro-Kongens Enghave,4.1,41.0,30,https://hotpotrepublic.dk/,"Su-Th 17:30-22:30, Fr,Sa 17:00-23:00, Sa,Su 12:30-15:30"
+4460697704,Kødbyens Fiskebar,Kødbyens Fiskebar,restaurant,55.66785,12.55927,Vesterbro-Kongens Enghave,4.3,43.0,30,https://fiskebaren.dk/en/,"Su-Th 11:30-24:00, Fr,Sa 11:30-01:00"
+6685620858,OISHI Sushi - Sydhavn,OISHI Sushi - Sydhavn,restaurant,55.6493523,12.5544884,Vesterbro-Kongens Enghave,4.5,45.0,30,https://oishi.dk/sydhavn.html,Mo-Sa 12:00-21:00; Su 16:00-21:00
+9155650841,Delphine,Delphine,restaurant,55.672505,12.5557822,Vesterbro-Kongens Enghave,4.0,40.0,30,https://cofoco.dk/en/delphine/,"07:00-11:00,17:30-24:00; Su off; Sa 07:30-11:30,17:30-24:00; Su 07:30-11:30"
+9152669143,Bloom Vesterbro,Bloom,restaurant,55.672457,12.5569539,Vesterbro-Kongens Enghave,4.8,48.0,30,,
+9094826567,Mæxico Vesterbrogade,Mæxico Vesterbro,restaurant,55.6726717,12.5534758,Vesterbro-Kongens Enghave,4.5,45.0,30,https://maexico.com/,11:30-22:30; Fr-Sa 11:30-24:00; Su 11:30-21:30
+9091517114,Thai Corner,Kin Arai Thai Corner,restaurant,55.6706023,12.5576196,Vesterbro-Kongens Enghave,4.4,44.0,30,,
+9806695502,Op La restaurant,OP LA restaurant,restaurant,55.670409,12.540563,Vesterbro-Kongens Enghave,4.6,46.0,30,https://oplarestaurant.dk/opla2/,16:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00
+9642934835,Madklubben Vesterbro,Madklubben Vesterbro,restaurant,55.6727157,12.5529918,Vesterbro-Kongens Enghave,4.2,42.0,30,https://madklubben.dk/en/restaurants/madklubben-vesterbro/,17:00-24:00
+8204076049,El Tapeo de Cervantes,El Tapeo de Cervantes,restaurant,55.672795,12.555682,Vesterbro-Kongens Enghave,4.6,46.0,30,https://www.eltapeodecervantes.dk/,
+8168142119,Brasserie Saigon,Brasserie Saigon,restaurant,55.672528,12.554985,Vesterbro-Kongens Enghave,4.5,45.0,30,https://sai-gon.dk/,08:00-22:00; Sa-Su 09:00-22:00
+7829314215,Bjørns,Bjørns,restaurant,55.672726,12.553059,Vesterbro-Kongens Enghave,4.1,41.0,30,https://madklubben.dk/restauranter/bjoerns-koebenhavn/,"07:00-11:30,12:00-16:00,17:00-24:00; Sa 09:00-16:00,17:00-24:00; Su 09:30-16:00"
+7206690636,Bulko,Bulko,restaurant,55.666567,12.539532,Vesterbro-Kongens Enghave,4.5,45.0,30,https://www.bulko.dk/,Tu-Su 16:00-22:00
+7335193977,Retour Vesterbro,Retour,restaurant,55.6739197,12.5605647,Vesterbro-Kongens Enghave,4.3,43.0,30,https://www.restaurantretour.dk/vesterbro,17:00+
+4012790862,Fu Hao,Fu Hao,restaurant,55.6716979,12.5627315,Vesterbro-Kongens Enghave,4.0,40.0,30,http://fuhao.dk/,12:00-22:00; We off
+9824301025,Alexanders bistro,Alexanders Bistro,restaurant,55.6672661,12.5315743,Vesterbro-Kongens Enghave,4.2,42.0,30,https://www.alexandersbistro.dk,Tu-Su 15:00-23:00
+4006260940,Mash Penthouse,MASH Penthouse – Restaurant København,restaurant,55.6662129,12.5653754,Vesterbro-Kongens Enghave,4.2,42.0,30,https://www.mashsteak.dk/restauranter/mash-penthouse/,"11:30-15:00,17:30-22:00; Th-Sa 11:30-15:00,17:30-23:00"
+3772684953,Baan Thai Isarn,Baan Thai Isarn,restaurant,55.6706228,12.5602574,Vesterbro-Kongens Enghave,4.4,44.0,30,https://baanthaiisarn.dk/,12:00-23:00
+3849745310,Restaurant Tokyo,Restaurant Tokyo,restaurant,55.6724308,12.549453,Vesterbro-Kongens Enghave,4.6,46.0,30,,Mo-Sa 17:00-23:00; Su off
+3976573844,Restaurant Mellemfortet,Tutten på Mellemfortet,restaurant,55.6377277,12.5426159,Vesterbro-Kongens Enghave,4.3,43.0,30,http://mellemfortet.dk/faciliteter/tutten/,10:00-20:00; Su 10:00-16:00; Mo off
+4011664526,Ammessi,Ammessi,restaurant,55.6727887,12.551931,Vesterbro-Kongens Enghave,4.1,41.0,30,,Su-Th 11:00-22:00; Fr-Sa 11:00-23:00
+4007924191,Osteria 16,Osteria 16,restaurant,55.667618,12.545708,Vesterbro-Kongens Enghave,4.5,45.0,30,http://osteria16.dk/,"18:00-24:00, Fr-Sa 18:00-02:00"
+12833749802,Kagayaki,Kagayaki | Authentic Ramen in Copenhagen,restaurant,55.6731039,12.5602008,Vesterbro-Kongens Enghave,4.6,46.0,30,https://www.kagayaki.dk/,12:00-22:00
+10840055401,Lamar,LAMAR,restaurant,55.6735056,12.5554531,Vesterbro-Kongens Enghave,4.2,42.0,30,https://www.restaurantlamar.com/,Mo-Sa 17:30-24:00
+888305518,Restaurant Shezan,Shezan,restaurant,55.6709081,12.5585764,Vesterbro-Kongens Enghave,4.3,43.0,30,https://www.shezan.dk/,12:00-23:00
+10560161629,Sholay Indian Cuisine,Sholay,restaurant,55.6522197,12.5495151,Vesterbro-Kongens Enghave,4.4,44.0,30,https://sholay.dk/,Mo-Fri 15:00-22:00; Sa-Sun 12:00-23:00
+10273675714,Beyla,Beyla,restaurant,55.6672684,12.5359176,Vesterbro-Kongens Enghave,4.8,48.0,30,https://www.beyla.dk/homecby,"We, Th 17:00-22:00; Fr 17:00-23:00; Sa 10:00-15:00, 17:00-23:00; Su 10:00-15:00, 17:00-21:00"
+10905241413,Midori sushi,Midori sushi,restaurant,55.6714019,12.5444509,Vesterbro-Kongens Enghave,4.7,47.0,30,https://midorisushi.dk/,14:00-21:00
+10724725413,Pauli,Pauli,restaurant,55.6517111,12.537905,Vesterbro-Kongens Enghave,4.8,48.0,30,https://paulicph.dk/,
+672726761,La Neta,La Neta Vesterbro,restaurant,55.6692157,12.5530946,Vesterbro-Kongens Enghave,4.2,42.0,30,https://mikkeller.com/locations/la-neta-vesterbro,"Su-Th 12:00-22:00; Fr,Sa 12:00-22:30"
+12950465064,Madklubben Home of Carlsberg,Madklubben Home of Carlsberg,restaurant,55.6648953,12.5299646,Vesterbro-Kongens Enghave,4.1,41.0,30,https://www.madklubben.dk/restauranter/koebenhavn/madklubben/home-of-carlsberg,11:30-24:00
+12950465066,Caronte Restaurant,Caronte,restaurant,55.6652252,12.534026,Vesterbro-Kongens Enghave,4.6,46.0,30,https://caronte.dk/,"We 17:00-23:00; Th-Sa 12:00-14:00,17:00-23:00"
+12986437042,Anhs takeaway & eatery,Anh's Spiseri og Takeaway,restaurant,55.6708616,12.5423034,Vesterbro-Kongens Enghave,4.8,48.0,30,https://www.anhs.dk/,
+12891709279,Retro Gusto,Ristorante Retro Gusto I/S,restaurant,55.6726902,12.558418,Vesterbro-Kongens Enghave,4.5,45.0,30,https://www.retrogusto.dk/,17:30-23:00; Su-Mo off
+12842963164,Wokxpress,WokXpress Vesterbrogade,restaurant,55.6723174,12.5545657,Vesterbro-Kongens Enghave,4.8,48.0,30,,
+733779556,Cofoco,Restaurant Cofoco,restaurant,55.6718039,12.5583805,Vesterbro-Kongens Enghave,4.5,45.0,30,https://cofoco.dk/,Mo-Sa 17:30-24:00
+12800830944,Viet Restaurant - Fisketorvet,Viet,restaurant,55.66253,12.562661,Vesterbro-Kongens Enghave,3.7,37.0,30,,
+12950418898,Levantin,Levantin,restaurant,55.6729187,12.5501495,Vesterbro-Kongens Enghave,4.7,47.0,30,https://levantin.dk/,"Tu-Th 17:30-22:00;Fr 17:30-24:00;Su 10:30-14:30,17:00-21:00; Sa 10:30-14:30,17:00-24:00;"
+733791085,Les trois cochons,Les Trois Cochons,restaurant,55.6737032,12.550029,Vesterbro-Kongens Enghave,4.1,41.0,30,https://cofoco.dk/,"Mo-Sa 12:00-14:30,17:30-24:00; Su 17:30-24:00"
+12950418900,Bottega di Graziano,Bottega di Graziano,restaurant,55.6736854,12.5500395,Vesterbro-Kongens Enghave,4.1,41.0,17,,
+12533542134,Superbon,SUPERBON,restaurant,55.6692523,12.5587175,Vesterbro-Kongens Enghave,4.4,44.0,30,,Mo-Su 17:00-00:00
+12688411001,Pastabro,Pastabro,restaurant,55.6689057,12.5570312,Vesterbro-Kongens Enghave,4.8,48.0,30,,Mo-Su 12:00-21:00
+12582044465,Alle Tiders,Alle Tiders,restaurant,55.670035,12.5605229,Vesterbro-Kongens Enghave,4.2,42.0,29,,Mo-We 08:00-22:00; Th-Fr 08:00-24:00; Sa 09:00-24:00; Su 09:00-17:00
+12833749801,Stuffed,Stuffed.,restaurant,55.6738313,12.5592899,Vesterbro-Kongens Enghave,4.9,49.0,30,https://getstuffed.dk/,14:00-23:00; Fr-Sa 14:00-24:00; Su-Mo off
+12833708898,Bryggerens Spisekammer,Bryggerens Spisekammer,restaurant,55.667332,12.5335335,Vesterbro-Kongens Enghave,3.9,39.0,30,https://bryggerensspisekammer.dk/,11:30-22:30;Fr-Sa 11:30-24:00;Su 11:30-17:00; Mo off
+9253887118,Spiseriet Teglholmen,Spiseriet Copenhagen,restaurant,55.6512651,12.5460454,Vesterbro-Kongens Enghave,4.0,40.0,30,https://spiserietteglholmen.dk/,Tu-Th 17:00-22:00; Fr 17:00-23:00; Sa 12:00-23:00; Su 10:00-16:00
+10807009237,Lun,LUN Restaurant & vinbar,restaurant,55.6728689,12.560654,Vesterbro-Kongens Enghave,4.6,46.0,30,https://www.restaurantlun.dk/,"17:00-23:00, Th 17:00-01:00, Fr-Sa 15:00-02:00, Mo off"
+1274385925,Mother,mother,restaurant,55.6685053,12.5576615,Vesterbro-Kongens Enghave,3.8,38.0,30,https://mother.dk/,"11:00-01:00, Su 11:00-23:00"
+10839839400,Resto Bar,Resto Bar,restaurant,55.6718061,12.5550178,Vesterbro-Kongens Enghave,4.1,41.0,30,https://www.restobar.dk/,11:00-24:00; Su-Mo off; Fr-Sa 11:00-01:00
+1452350634,Spuntino,Restaurant Spuntino,restaurant,55.6727576,12.5521715,Vesterbro-Kongens Enghave,4.2,42.0,30,https://cofoco.dk/en/restaurants/spuntino/,Mo-Sa 17:30-24:00
+4515551975,Boulevarden,Boulevardcafeen,bar,55.6654227,12.5488293,Vesterbro-Kongens Enghave,4.2,42.0,27,,
+4460697811,Mesteren & Lærlingen,Mesteren & Lærlingen,bar,55.66769,12.5589,Vesterbro-Kongens Enghave,3.7,37.0,30,,
+13476696703,Bar Solis,Bar Solis,bar,55.6697011,12.5453057,Vesterbro-Kongens Enghave,4.9,49.0,15,,
+13072511275,Laban,Laban wine bar,bar,55.6658544,12.5576613,Vesterbro-Kongens Enghave,4.6,46.0,30,https://www.labancph.dk/,
+6071076502,Duck and Cover,Duck and Cover,bar,55.671848,12.552391,Vesterbro-Kongens Enghave,4.7,47.0,30,https://duckandcoverbar.dk/,Tu-Sa 16:00-22:00
+4593377199,Ancestrale,Ancestrale,bar,55.671211,12.5496708,Vesterbro-Kongens Enghave,4.4,44.0,30,https://ancestrale.dk/,Mo-Th 16:00-23:00; Fr-Sa 16:00-24:00
+6689640698,Belma,Belma,bar,55.6702083,12.5563878,Vesterbro-Kongens Enghave,4.6,46.0,30,https://www.belma.dk/,"09:00-24:00,Th 09:00-01:00,Fr-Sa 09:00-03:00"
+4424224041,Portvinsbaren,Portvinsbaren,bar,55.671923,12.545461,Vesterbro-Kongens Enghave,4.6,46.0,30,http://vinhulen.dk/portvinsbaren.asp,"Fr,Sa 17:00-01:00"
+9760636342,Luna Cocktailbar,Luna Bar,bar,55.670982,12.558493,Vesterbro-Kongens Enghave,3.8,38.0,30,,
+9777932856,Klase - F & B Engholmene,Klase Trattoria,bar,55.6554279,12.560771,Vesterbro-Kongens Enghave,4.3,43.0,30,https://klasevinbar.superbexperience.com/,Mo-Fr 16:00-22:00; Sa 12:30-22:00; Su 12:30-21:00
+9110835344,PioVin,Pio Vin & Bar,bar,55.672712,12.55484,Vesterbro-Kongens Enghave,4.7,47.0,30,http://www.piovin.dk/,
+9091818725,Two Socks,Two Socks,bar,55.671027,12.5612102,Vesterbro-Kongens Enghave,4.5,45.0,30,https://two-socks.dk/,"16:00-24:00, Fr-Sa 12:00-02:00; Su off"
+8184307408,Det Ny Teater Bar 2,Det Ny Teater,bar,55.6732293,12.555517,Vesterbro-Kongens Enghave,4.6,46.0,30,,
+8130376024,Café Engholmen,Café Engholmen,bar,55.6509256,12.5363932,Vesterbro-Kongens Enghave,4.2,42.0,30,,"Mo-Th 10:00-24:00, Fr,Sa 10:00-02:00, Su 10:00-20:00"
+8137959592,Vaest,VAEST,bar,55.6711275,12.5433807,Vesterbro-Kongens Enghave,4.6,46.0,30,https://www.vaest.dk/,"Fr,Sa 16:00-02:00, We 16:00-23:00, Th 16:00-24:00"
+7785159023,Åben,"ÅBEN Brewery, Tank Bar & Restaurant",bar,55.6682632,12.5615533,Vesterbro-Kongens Enghave,4.5,45.0,30,https://www.aabenbryg.dk/aaben-koedbyen,"Mo-We 12:00-24:00,Th 14:00-01:00,FR-Sa 13:00-02:00,Su 14:00-23:00"
+7331635026,Atze Peng,Atze Peng,bar,55.6657876,12.5430459,Vesterbro-Kongens Enghave,4.7,47.0,30,,"Th 18:00-24:00; Fr,Sa 18:00-01:00"
+8112535192,Jojo,JOJO Sundevedsgade,bar,55.670728,12.543986,Vesterbro-Kongens Enghave,4.7,47.0,30,https://jojovesterbro.dk/,16:00-22:00; Th 16:00-23:00; Fr-Sa 15:00 - 24:00; Su-Tu off
+8119069640,Bennis Bar,Benni's Bar,bar,55.6657102,12.5435479,Vesterbro-Kongens Enghave,4.3,43.0,30,,
+8218113059,Cocktailbar banegaarden,Cocktailbar +,bar,55.6587534,12.542553,Vesterbro-Kongens Enghave,5.0,50.0,11,,
+7833009689,Cocktail Bar 1656,1656,bar,55.669926,12.558393,Vesterbro-Kongens Enghave,4.6,46.0,30,http://cocktailkompagniet.dk/,Su-We 18:00-01:00; Th 18:00-02:00; Fr 17:00-02:00; Sa 18:00-02:00
+8193709898,Vores Vinbar,Vores Vinbar,bar,55.664071,12.545413,Vesterbro-Kongens Enghave,4.9,49.0,30,https://voresvinbar.dk/,16:30-22:00; Sa 14:30-22:00; Su-We off
+8144238945,Sydhavnens Vinbar,Sydhavnens Vinbar,bar,55.649652,12.534874,Vesterbro-Kongens Enghave,4.8,48.0,30,https://sydhavnensvinbar.dk,"Mo-Th 16:00-24:00, Fr,Sa 12:00-24:00"
+8158377269,Hats Boots & Bourbon,"Hats, Boots & Bourbon",bar,55.6714096,12.5601413,Vesterbro-Kongens Enghave,4.8,48.0,30,https://hatsbootsbourbon.com/,
+4883742491,Zeppelin,Zeppelin Rock Bar,bar,55.6722464,12.5558859,Vesterbro-Kongens Enghave,4.3,43.0,30,https://zeppelincph.dk/welcome-to-copenhagens-finest-rock-bar/,
+5075577872,Absalon Bar,Absalon Bar,bar,55.6717046,12.5617535,Vesterbro-Kongens Enghave,4.3,43.0,13,,
+281255286,The Goat,The GOAT - Vesterbro Torv,bar,55.6719584,12.5547149,Vesterbro-Kongens Enghave,4.3,43.0,30,,
+13063637408,Bodega Danza,Bodega Danza,bar,55.6686528,12.5594802,Vesterbro-Kongens Enghave,4.8,48.0,30,https://bodegadanza.dk/,
+442948295,Ramblin,Ramblin' Bar,bar,55.6632044,12.5421818,Vesterbro-Kongens Enghave,4.5,45.0,30,https://ramblin.dk/,
+430486590,Bootleggers Vesterbro,Bootleggers Vesterbro,bar,55.6681772,12.5494792,Vesterbro-Kongens Enghave,4.5,45.0,30,https://bootleggers.dk/vesterbro/,Mo-Fr 08:00-00:00; Sa-Su 10:00-00:00
+10911741232,Ølmand,Ølmand,bar,55.6701802,12.545563,Vesterbro-Kongens Enghave,4.3,43.0,30,https://oelmand.dk/,"We 16:00-22:00; Th 16:00-23:00; Fr, Sa 15:00-24:00; Mo, Tu, Su off"
+12241099607,ÅBEN Carlsberg Byen,ÅBEN Carlsberg Byen,bar,55.6659167,12.5347551,Vesterbro-Kongens Enghave,4.5,45.0,21,https://www.aabenbryg.dk/carlsbergbyen,"Mo,Tu 15:00-22:00, We 15:00-23:00, Th 15:00-24:00, Fr,Sa 13:00-02:00, Su 14:00-20:00"
+1439744394,Library Bar,The Library Bar,bar,55.6738595,12.5646995,Vesterbro-Kongens Enghave,4.5,45.0,30,,
+899019395,Vinbaren Vesterbro Torv,Vinbaren Vesterbro Torv,bar,55.671677,12.5547467,Vesterbro-Kongens Enghave,4.4,44.0,30,http://vinbarenvesterbrotorv.dk/,
+818898743,Mikkeller Bar Viktoriagade,Mikkeller Bar Viktoriagade,bar,55.6719575,12.5575483,Vesterbro-Kongens Enghave,4.6,46.0,30,https://mikkeller.com/locations/mikkeller-viktoriagade,Mo-Th 15:00-00:00; Fr 15:00-01:00; Sa 12:00-01:00; Su 14:00-23:00
+698801245,Tove,Tove,bar,55.6701566,12.5580817,Vesterbro-Kongens Enghave,4.4,44.0,30,,
+727411650,Märkbar,Märkbar,bar,55.6717251,12.5458974,Vesterbro-Kongens Enghave,4.4,44.0,30,,"Tu-Th 16:00-02:00, Fr,Sa 16:00-04:00"
+727436488,Jernbanecafeen,Jernbanecafeen,bar,55.6721637,12.5636709,Vesterbro-Kongens Enghave,4.3,43.0,30,http://www.jernbanecafeen.dk,"Mo-Su,PH 07:00-02:00"
+10839411812,Vesterhus Wine & Charcuterie,Vesterhus,bar,55.670575,12.558256,Vesterbro-Kongens Enghave,4.6,46.0,30,https://vesterhus.dk/,15:30-23:00 ; Fr-Sa 15:30-24:00 ; Su-Mo off
+10691958839,Hos Rune,Hos Rune,bar,55.6635852,12.5423259,Vesterbro-Kongens Enghave,4.9,49.0,30,,"Tu 13:00-18:00; We,Th 13:00-19:00; Fr,Sa 12:00-21:00; Su,Mo off"
+1473380726,Syd Vest,Sydvest Bodega,bar,55.6522734,12.5352733,Vesterbro-Kongens Enghave,4.1,41.0,30,,
+3404321298,Spunk Bar,Spunk,bar,55.671218,12.5604749,Vesterbro-Kongens Enghave,4.1,41.0,30,,
+10839839384,Vestervino,Vestervino,bar,55.6742587,12.5591944,Vesterbro-Kongens Enghave,4.3,43.0,12,https://www.vestervino.dk/,"Mo-We 15:00-24:00,Th-Sa 14:00-01:00"
+1473374585,Cafe Fremforalt,Cafe Fremforalt,bar,55.6462515,12.5244533,Vesterbro-Kongens Enghave,4.4,44.0,30,https://cafeffa.dk/,"Su-Th 10:00-22:00, Fr-Sa 10:00-02:00"
+9585572020,Cafe Sommersted,Sommersted Bar,bar,55.6674433,12.5550445,Vesterbro-Kongens Enghave,4.2,42.0,30,,Th 17:00-02:00; Fr-Sa 17:00-05:00
+12474478576,Daisy Kunstbar,Daisy Kunstbar,bar,55.6702992,12.5566435,Vesterbro-Kongens Enghave,4.9,49.0,30,https://www.instagram.com/daisy_kunstbar/?hl=en,We-Sa 15:00-00:00
+746302702,Det Lille Øresund,Det Lille Øresund,bar,55.6690764,12.5500661,Vesterbro-Kongens Enghave,4.4,44.0,30,,
+888340138,Cube,Cube Bar,bar,55.673194,12.5612145,Vesterbro-Kongens Enghave,4.3,43.0,30,,
+870440497,Kennedys Irish Bar,Kennedy's Irish Bar,bar,55.6736923,12.5560021,Vesterbro-Kongens Enghave,4.4,44.0,30,,Mo-Su 12:00-02:00
+738821350,Café Ludwigsen,Cafe Ludwigsen,bar,55.6709507,12.5436884,Vesterbro-Kongens Enghave,3.9,39.0,30,http://www.cafeludwigsen.dk/,"Mo-We 14:00-02:00, Fr,Sa 14:00-05:00, Su 14:00-02:00, Th 14:00-04:00"
+734870384,Grusgraven,Grusgraven Værtshus,bar,55.6708206,12.546286,Vesterbro-Kongens Enghave,4.4,44.0,30,,
+12881142012,Inferno,Inferno,bar,55.6707739,12.558206,Vesterbro-Kongens Enghave,4.6,46.0,30,,We 18:00-00:00; Th 18:00-00:00; Fr 15:00-03:00; Sa 18:00-03:00
+13032006215,Le Caviste,Le Caviste,bar,55.6703997,12.5414426,Vesterbro-Kongens Enghave,4.7,47.0,30,https://www.lecavistecph.com/,Mo-Sa 11:00-22:00
+13043234688,Curfew,Curfew,bar,55.6731097,12.558738,Vesterbro-Kongens Enghave,4.5,45.0,30,https://curfew.dk/,
+12891709281,Pinden Bodega,Pinden Bar,bar,55.6733784,12.56272,Vesterbro-Kongens Enghave,4.3,43.0,30,,
+12959895456,Bar Pineau,Pineau,bar,55.6663158,12.551343,Vesterbro-Kongens Enghave,4.8,48.0,11,,Mo-Sa 14:30-23:00
+12954825388,ViktoriaBar,Viktoria Bar,bar,55.6720185,12.55748,Vesterbro-Kongens Enghave,5.0,50.0,24,,Tu-Th 15:00-24:00;Fr-Sa 14:00-24:00;Su 14:00-22:00
+12986437053,Banken,Banken,bar,55.6706347,12.5575866,Vesterbro-Kongens Enghave,4.9,49.0,30,,"Th 18:00-24:00;,Fr-Sa 18:00-02:00"
+12986434350,Club 34,Club 34,bar,55.6708737,12.5585115,Vesterbro-Kongens Enghave,4.3,43.0,10,https://club34.dk/,
+676009938,Mc Kluud,McKluud,bar,55.6683619,12.5501454,Vesterbro-Kongens Enghave,4.1,41.0,30,http://www.mckluud.dk/,14:00-02:00
+698800833,Freddys Bar,Freddys Bar,bar,55.6696351,12.5582526,Vesterbro-Kongens Enghave,4.3,43.0,30,,
+698796999,St. Pauli Minibar,St. Pauli 54,bar,55.668674,12.5565742,Vesterbro-Kongens Enghave,4.4,44.0,30,,
+683141422,Riesen,Riesen Bar,bar,55.6692729,12.5496981,Vesterbro-Kongens Enghave,4.2,42.0,30,,
+674777891,Bar 33 Vesterbro,Bar 33,bar,55.6660602,12.5535057,Vesterbro-Kongens Enghave,3.9,39.0,15,https://bar33.dk/,"Fr,Sa 11:00-02:00, Su-Th 11:00-24:00"
+674787360,Café Snork,Café Snork,bar,55.667143,12.5479089,Vesterbro-Kongens Enghave,4.5,45.0,30,http://cafesnork.dk/,14:00-02:00
+674852970,Café 42,Bar 42,bar,55.6672208,12.553453,Vesterbro-Kongens Enghave,4.1,41.0,30,https://bar42.dk/,
+674047419,Fermentoren,Fermentoren,bar,55.6679147,12.5563801,Vesterbro-Kongens Enghave,4.6,46.0,30,http://www.fermentoren.com,Mo-We 15:00-24:00; Th 14:00-01:00; Fr-Sa 14:00-02:00; Su 14:00-24:00
+324488860,Lidkøb,Lidkoeb,bar,55.6733081,12.551714996908764,Vesterbro-Kongens Enghave,4.5,45.0,30,https://lidkoeb.dk/,Tu-Sa 16:00-02:00; Mo 18:00-02:00
+277364372,Café Moccador,Café Moccador,cafe,55.6817592,12.5343154,Frederiksberg,4.0,40.0,30,https://www.cafemoccador.com/,
+279143826,Café Viggo,Café Viggo,cafe,55.6740704,12.5496175,Frederiksberg,4.2,42.0,30,http://cafeviggo.com/,"Mo-We 10:30-24:00, Th 10:30-01:00, Fr 10:30-02:00, Sa 11:00-02:00"
+280034116,Sokkelund,Sokkelund Café & Brasserie,cafe,55.6794091,12.5259137,Frederiksberg,4.4,44.0,30,,
+518902404,Café Funder,Funder,cafe,55.6750492,12.5314395,Frederiksberg,4.3,43.0,30,http://www.funders.dk/frederiksberg.html,Mo-Su 10:00-17:00
+1793525259,Olivers Oase,Oliver’s Oase,cafe,55.6744728,12.5337902,Frederiksberg,4.3,43.0,30,,08:00-18:00
+4393789055,Kaffevaerk,Kaffevaerk,cafe,55.6790664,12.5291806,Frederiksberg,4.6,46.0,30,,Mo-Fr 08:00-17:30; Sa 09:00-15:00
+4393789050,Ipsen & Co.,Ipsen & Co,cafe,55.6760239,12.5438236,Frederiksberg,4.4,44.0,30,,
+4407012209,Starbucks,Starbucks,cafe,55.681362,12.532342,Frederiksberg,3.7,37.0,30,,
+4222913303,Cafe Vivaldi Frederiksberg,Cafe Vivaldi,cafe,55.6803093,12.5336372,Frederiksberg,3.9,39.0,30,https://cafevivaldi.dk/cafe/Falkoner-all%C3%A9,10:00-22:00; Fr-Sa 10:00-24:00; PH 10:00-22:00
+4389544404,Berlin Bar,Berlin Bar,cafe,55.6770104,12.538444,Frederiksberg,4.4,44.0,30,,Mo-Th 14:00-01:00; Fr-Sa 12:00-04:00; Su 12:00-24:00
+4402639620,Nanis,Café Nanis - The Coffee Club,cafe,55.6815066,12.5180534,Frederiksberg,4.3,43.0,30,https://www.nanis.dk/,
+4008454825,OCAK,Ocak,cafe,55.6701676,12.5378425,Frederiksberg,4.6,46.0,30,https://www.ocakcafeogsandwich.dk/,10:00-21:00; Sa-Su 11:00-21:00
+4001597686,Frederiksberghallens Restauratation,Frederiksberg Selskabslokaler,cafe,55.6758618,12.4975741,Frederiksberg,3.9,39.0,21,http://fhrestaurant.dk/,
+4194381066,Væksthuset,Cafe Væksthuset,cafe,55.6809322,12.5404491,Frederiksberg,4.0,40.0,30,,May-Sep 10:00-17:00
+4330149149,Shabaz,Shabaz Kaffebar,cafe,55.6836568,12.5461919,Frederiksberg,4.1,41.0,30,https://www.shabaz.dk/,
+5299631423,Frede & Vesters,Frede & Vester's,cafe,55.679071,12.529086,Frederiksberg,4.6,46.0,30,,"Mo-Fr 09:00-17:00; Sa,Su 10:00-17:00"
+5418428774,Café Oha - Frederiksberg,Cafe OHA,cafe,55.681273,12.516548,Frederiksberg,4.5,45.0,30,https://www.cafeoha.dk/,Mo-Fr 10:00-21:00; Sa-Su 10:00-17:00
+5732125813,Mad og Kaffe Frederiksberg,Mad & Kaffe Frederiksberg,cafe,55.6867408,12.53187,Frederiksberg,4.3,43.0,30,https://madogkaffe.dk/,08:30-21:00
+4593377201,Den go’e kaffebar,Den Go'e Kaffebar,cafe,55.6738135,12.5436413,Frederiksberg,4.4,44.0,30,http://www.dengoekaffebar.dk/,"Mo-Fr 07:30-17:00; Sa,Su 09:30-17:00"
+4593377211,Pauseriet,Pauseriet,cafe,55.6742602,12.5552155,Frederiksberg,4.6,46.0,30,https://www.pauseriet.com/,
+4612759841,Vintage N Coffee,Vintage N Coffee,cafe,55.6791128,12.5127352,Frederiksberg,4.0,40.0,30,,
+7710272256,Bartof Station,Bartof Station,cafe,55.680974,12.5331594,Frederiksberg,5.0,50.0,4,https://bartofstation.dk/#,
+8117602435,Flintholm Svømmehal Café Familieområdet,Flintholm Svømmehal,cafe,55.6850722,12.5068612,Frederiksberg,3.8,38.0,30,,
+6700157347,Cph Antiques & Café,Café og antik,cafe,55.673767,12.539534,Frederiksberg,4.5,45.0,30,https://www.cphantiques.com/,
+6764367312,Café Flindt Foyer,Café Flindt,cafe,55.6851099,12.5068613,Frederiksberg,4.0,40.0,3,,
+7308449130,Baryl,Baryl Frederiksberg,cafe,55.6878034,12.5330572,Frederiksberg,4.5,45.0,30,,
+7189139602,Original Coffee,Original Coffee Gammel Kongevej,cafe,55.677947,12.534294,Frederiksberg,4.2,42.0,30,,Mo-Su 08:00-16:00
+7204852693,Mig & Venner,Mig & Venner,cafe,55.6706738,12.5350467,Frederiksberg,4.7,47.0,30,https://www.migogvenner.dk/,Mo-Su 08:00-18:00
+7934080649,Lau's,Lau's,cafe,55.6806044,12.5341186,Frederiksberg,4.6,46.0,30,https://www.instagram.com/laus_copenhagen,Mo-Th 09:30-22:00; Fr-Sa 09:30-23:00; Su 09:30-20:00
+4434074414,Joe & The Juice,Joe & The Juice,cafe,55.6755816,12.5456943,Frederiksberg,3.3,33.0,30,https://www.joejuice.com/stores/denmark-sjaelland/gl-kongevej-ii/,
+4493434778,Joe & The Juice,Joe & the Juice,cafe,55.6816661,12.5319567,Frederiksberg,3.1,31.0,30,,
+10784787031,Botti,Botti - Vinhandel & Bar,cafe,55.6753283,12.5456968,Frederiksberg,4.6,46.0,21,https://www.botti.dk/,11:00-23:00; Su 11:00-17:00; Mo-Tu off
+9881108293,Bakkehusets Orangeri,Bakkehusets Orangeri,cafe,55.6681369,12.5317994,Frederiksberg,4.1,41.0,15,https://frederiksbergmuseerne.dk/da/bakkehuset/bakkehusets-orangeri/,
+9546207348,Mariendalshallen Cafeteria,Mariendalshallen,cafe,55.688915,12.537388,Frederiksberg,4.1,41.0,30,,
+9157832230,Homeland Kitchen,Homeland kitchen,cafe,55.6937694,12.533331,Frederiksberg,4.6,46.0,30,https://homelandkitchen.dk/,
+9091517110,Grannys House,Grannys House,cafe,55.6786204,12.5471712,Frederiksberg,4.3,43.0,30,https://grannyshouse.dk/frederiksberg/,"Mo-Fr 07:00-18:00; Sa,Su 07:00-17:00"
+9095746138,Scandic Falkoner kaffebar og kaffestationer,Scandic Falkoner,cafe,55.6797368,12.5334441,Frederiksberg,4.3,43.0,30,,
+8849254690,Katz,Katz,cafe,55.6823746,12.5513726,Frederiksberg,4.0,40.0,30,https://katz.dk/en/home/,
+12923665111,Lipa,Lipa,cafe,55.6909026,12.5356333,Frederiksberg,4.6,46.0,30,,
+12929967040,Cafe MØS,MØS FRB,cafe,55.6783875,12.5277088,Frederiksberg,4.6,46.0,30,https://www.mosfrb.dk/,11:00-22:30; Th-Fr 11:00-24:00; Sa 09:00-24:00;Su 09:00-17:00;Mo off
+13017363995,Smagsløget Frederiksberg,Smagsløget Frederiksberg,cafe,55.6782255,12.4955984,Frederiksberg,4.4,44.0,30,,09:00-22:00
+13115227249,Coffee by Impact Roasters,Impact Roasters,cafe,55.6856669,12.4987123,Frederiksberg,4.8,48.0,30,,Mo-Fr 07:00-18:00; Sa-Su 09:00-17:00
+13467866848,De La Finca House,de la finca,cafe,55.6703992,12.5384632,Frederiksberg,4.9,49.0,22,,
+13511996007,Kaffe Karma,Kaffe Karma,cafe,55.6701683,12.5016224,Frederiksberg,4.7,47.0,17,https://kaffekarma.dk/,Ti-Fr: 10.00-19.00 og Lø-Sø: 10.00-17.00
+12793364822,Kaffe Borup,Kaffe Borup,cafe,55.6938201,12.5317383,Frederiksberg,4.4,44.0,29,,
+12842993373,Kalles Kaffe - Savannen,Kalles Kaffe,cafe,55.672071,12.520716,Frederiksberg,1.8,18.0,4,,
+12919991688,Sonny,Sonny,cafe,55.673307,12.5482066,Frederiksberg,4.2,42.0,30,https://www.sonnycph.dk/,08:00-17:00; Th-Fr 08:00-18:00; Sa 08:30-18:00;Su 08:30-17:00
+12843042174,little house Frederiksberg,little house Frederiksberg,cafe,55.6832932,12.5473942,Frederiksberg,4.0,40.0,16,,09:00-18:00; Sa 09:00-13:00; Su 09:00-12:00
+12832296700,Lorraine,Lorraine,cafe,55.6791925,12.5259484,Frederiksberg,4.8,48.0,30,https://www.lorraine.dk/,11:00-24:00; Su 11:00-16:00; Mo off
+12818249595,Coffee Bar Marguerite Vibys Plads 8,Prolog Coffee Bar Marguerite Vibys Plads,cafe,55.6837765,12.5048525,Frederiksberg,4.7,47.0,25,,
+12800963150,Un Caffe,Un caffe,cafe,55.6885583,12.5251616,Frederiksberg,5.0,50.0,10,,
+12076124392,Malthe P Café,MALTHE P KAFÈ,cafe,55.6821718,12.5353015,Frederiksberg,4.8,48.0,30,https://www.malthep.dk,Mo-Fr 07:00-18:00; Sa-Sun 09:00-17:00
+12800963153,Godt nr.1,Godt,cafe,55.6873407,12.5304046,Frederiksberg,4.8,48.0,13,,
+12809462102,Harlo & Meyer,Harlo & Meyer,cafe,55.6753044,12.5458044,Frederiksberg,4.2,42.0,30,http://harlomeyer.dk,Mo-Su 07:00-17:00
+10773051996,Aurens Deli,Auren's Deli,cafe,55.686526,12.532749,Frederiksberg,4.6,46.0,30,https://aurensdeli.com/,08:00-16:00; Th-Sa 08:00-18:00; Mo-Tu off
+13621107601,Atelier September Gl. Kongevej,Atelier September,cafe,55.6757716,12.5449805,Frederiksberg,4.4,44.0,11,,
+2493545931,Spis,SPIS,restaurant,55.6812354,12.5494101,Frederiksberg,4.5,45.0,30,,
+2713774755,Formel B,formel B,restaurant,55.670698,12.5355288,Frederiksberg,4.5,45.0,30,https://formelb.dk/,Mo-Th 17:30-24:00; Fr-Sa 17:30-01:00
+3150510624,Enomania,Enomania,restaurant,55.6706559,12.5319708,Frederiksberg,4.8,48.0,30,http://www.enomania.dk/,"Tu-Th 17:30-24:00; Th-Fr 12:00-15:00,17:30-24:00,PH off; week 42 off"
+4006260957,Danafrika,Danafrika Restaurant,restaurant,55.69691,12.53588,Frederiksberg,4.0,40.0,30,http://restaurant.danafrika.dk/,
+4007480896,Restaurant Anarki,Anarki,restaurant,55.679345,12.554631,Frederiksberg,4.5,45.0,30,http://restaurant-anarki.dk/anarki/,17:30-24:00; Su-Mo off
+4007924194,Candido,Gastronomia Candido,restaurant,55.6871785,12.5299759,Frederiksberg,4.6,46.0,30,,13:00-23:00; Sa 11:00-23:00; Tu off
+4007966795,San Marco Junior,San Marco JUNIOR,restaurant,55.6792203,12.5337989,Frederiksberg,4.6,46.0,30,https://www.sanmarcojunior.dk/,Mo-Fr 10:00-23:00; Sa 10:00-23:30; Su 10:00-21:30
+4007994173,Famosi E Golosi,Famosi & Golosi,restaurant,55.6847688,12.5405472,Frederiksberg,4.6,46.0,30,https://famosiegolosi.dk/,17:00-24:00; Su off
+2445858333,Mielcke & Hurtigkarl,Mielcke & Hurtigkarl,restaurant,55.6747014,12.5309092,Frederiksberg,4.7,47.0,30,https://www.mhcph.com/,"Tu-Sa ""evenings"""
+1793525283,Hansens Gamle Familiehave,Hansens Gamle Familiehave,restaurant,55.6726005,12.5313911,Frederiksberg,4.3,43.0,30,https://www.hansenshave.dk/,"Jan-Feb We-Sa 11:00-24:00,Su 11:00-18:00; Mar Tu-Sa 11:00-24:00,Su 11:00-18:00; Apr-Sep 11:00-24:00; Oct 1-Nov 11 Tu-Sa 11:00-24:00,Su 11:00-18:00; Nov 12-Dec 22 Mo-Sa 11:00-24:00"
+1630507528,Mêlée,Melee,restaurant,55.6757981,12.5426451,Frederiksberg,4.4,44.0,30,http://www.melee.dk,Tu-Sa 17:30-24:00
+8104231051,Fasangården,Fasangården,restaurant,55.675047,12.521294,Frederiksberg,4.2,42.0,30,https://www.fasangaardenfrb.dk/,
+6877609013,Granen,Restaurant Granen,restaurant,55.6769008,12.4945664,Frederiksberg,4.1,41.0,30,https://www.kb-boldklub.dk/om-kb/faciliteter/restauranter/restaurant-granen/,
+5418428772,Ewalds,Ewalds Brasserie,restaurant,55.6776484,12.5334459,Frederiksberg,4.3,43.0,30,https://ewalds-frb.dk/,
+7189139601,Frankies Pizza Frederiksberg,Frankies Pizza,restaurant,55.675014,12.532789,Frederiksberg,3.6,36.0,30,https://frankiespizza.dk/frankies-frederiksberg/,
+4393789054,Sushi2500 Smallegade,Sushi2500 - Frederiksberg,restaurant,55.6789481,12.5299118,Frederiksberg,3.9,39.0,30,,
+4008485364,Dinner Sushi,Dinner Sushi,restaurant,55.6798507,12.5480343,Frederiksberg,4.4,44.0,30,https://dinnersushi.dk/,Mo-Su 15:00-22:00; Sa 12:00-22:00
+4009532456,Kato Sushi,Kato Sushi,restaurant,55.682539,12.550529,Frederiksberg,4.4,44.0,30,https://www.katosushi.dk/,11:30-21:30; Sa-Su 14:00-21:30
+4009557078,Spisehuset 1820,Spisehuset 1820,restaurant,55.6734812,12.5428116,Frederiksberg,4.6,46.0,30,https://spisehuset1820.dk/,Tu-Sa 11:30-00:00
+4004983419,Xing Sushi,Xing Sushi,restaurant,55.6788468,12.5056505,Frederiksberg,4.2,42.0,20,http://xingsushi.dk/,
+3766364959,Da Claudio,da-claudio,restaurant,55.6869918,12.5320044,Frederiksberg,4.5,45.0,30,https://www.da-claudio.dk/,Mo-Sa 17:00-24:00; Su 17:00-23:00
+3499959766,Teppan House,Teppan House,restaurant,55.68485,12.50118,Frederiksberg,4.1,41.0,30,http://teppanhouse.dk/,12:00-22:00
+4001229093,Bindia Gl. Kongevej,Bindia,restaurant,55.6768048,12.5394373,Frederiksberg,3.9,39.0,30,https://www.bindia.dk/,Mo-Su 16:00-21:00
+1799341217,M.G. Petersens Familiehave,Petersens Familiehave,restaurant,55.6714583,12.530748,Frederiksberg,4.0,40.0,30,https://www.petersensfamiliehave.dk/,"Mar 24-Sep 13 12:00-19:00; May-Sep 11:00-23:00; easter - 3 days - easter + 1 day 11:00-19:00 ""season approximate"""
+1841845836,Kaleidoskop,Kaleidoskop Brunch & Dinner,restaurant,55.6787358,12.5019986,Frederiksberg,4.0,40.0,30,https://www.cafekaleidoskop.dk/,Mo-We 10:00-22:00; Th-Sa 10:00-24:00; Su 10:00-21:00
+3277677990,Frederiks Have,Restaurant Frederiks Have,restaurant,55.6791194,12.5251614,Frederiksberg,4.6,46.0,30,http://frederikshave.dk/en/,"Mo-Sa 12:00-14:30+,17:30-21:30+"
+1799341216,Krøgers Familiehave,Krøgers Familiehave,restaurant,55.6711876,12.5306595,Frederiksberg,4.0,40.0,30,https://www.kroegershave.dk/,Mo-Sa 11:30-21:00; Su 11:30-19:00
+3412208354,Sans Souci,Sans Souci 1902,restaurant,55.6762611,12.5414017,Frederiksberg,4.4,44.0,30,https://www.sanssouci1902.dk/,"Mo-Sa 12:00-16:30,17:30-21:30"
+1298364162,Cafe Lindevang,Café Lindevang,restaurant,55.6792148,12.512732,Frederiksberg,4.5,45.0,30,https://www.cafelindevang.dk/,"Mo-Sa 11:30-15:30,16:30-21:00; PH off"
+313709499,Temporada Tapasbodega,Temporada Tapas & Vin,restaurant,55.6844488,12.5541773,Frederiksberg,4.7,47.0,30,https://www.tapas-bar.dk/,We-Sa 15:00-23:00
+340581907,Bjælkehuset,Bjælkehuset,restaurant,55.6670575,12.5253346,Frederiksberg,4.3,43.0,30,https://www.bjaelke-huset.dk/,Apr 1-Dec 20 11:00-17:00
+1785167350,Fuji Sushi,Fuji Sushi,restaurant,55.6709733,12.5314567,Frederiksberg,3.7,37.0,30,https://www.fujisushi.dk/,14:00-23:00
+281544325,Akropolis,Akropolis v/Georgios Vusios,restaurant,55.6843632,12.5515978,Frederiksberg,4.5,45.0,30,http://www.restaurant-akropolis.dk/,"Mo,Th,Sa 16:00-01:00, Sa-Su 16:00-05:00"
+281544394,Nyu Sakura,Nyu Sakura,restaurant,55.6841005,12.5514227,Frederiksberg,4.1,41.0,30,https://www.nyu-sakura.dk/,12:00-22:00
+281541738,La Fiesta Mexicana,La Fiesta Mexicana,restaurant,55.6732568,12.5452292,Frederiksberg,4.3,43.0,30,https://www.lafiestamexicana.dk/,17:00-01:00
+4007994174,Restaurant Fabio,Restaurant Fabio v/Fabio Avenoso,restaurant,55.6835576,12.5368874,Frederiksberg,4.6,46.0,30,https://www.restaurantfabio.dk/,17:00-22:00; Fr-Sa 17:00-24:00
+12843042173,Alf,Restaurant Alf,restaurant,55.6748603,12.5488534,Frederiksberg,4.5,45.0,30,https://www.restaurantalf.dk/,"17:00-24:00,Fr-Sa 17:00-02:00, Su-Mo off"
+12071658272,Yue,Yue Noodle & Sushi Bar,restaurant,55.6787369,12.5318062,Frederiksberg,4.9,49.0,30,https://www.yuensbar.dk/,Mo-Su 12:00-22:00
+12791295457,Venus Punjab Palace,Venus Punjab Palace,restaurant,55.6818749,12.5074368,Frederiksberg,3.8,38.0,30,,
+12508829650,Bouillon,Restaurant Bouillon,restaurant,55.6809946,12.5332486,Frederiksberg,4.3,43.0,30,https://restaurantbouillon.dk/,Mo-Su 11:30-23:00
+12655367595,Pho Viet,Pho Viet,restaurant,55.6793533,12.497499,Frederiksberg,4.3,43.0,30,https://phoviet.dk,Mo 16:00-21:00; Tu Closed; We-Th 16:00-21:00; Fr-Sa 16:00-22:00; Su 16:00-21:00
+12812488840,THE RICE,The rice canteen,restaurant,55.6847457,12.5406106,Frederiksberg,4.5,45.0,30,https://therice.dk/,12:00-21:30
+12890550834,Fojetta,Fojetta,restaurant,55.6935297,12.5337802,Frederiksberg,4.8,48.0,30,https://fojetta.dk/,We-Sa 17:30-23:30
+12840215676,Sonni's Kitchen,Sonni’s Kitchen,restaurant,55.6817647,12.5350741,Frederiksberg,4.7,47.0,30,https://www.sonniskitchen.dk/,
+12832379001,Kargo Apartment,KARGO APARTMENT,restaurant,55.6792291,12.5256139,Frederiksberg,4.0,40.0,30,https://kargoapartment.dk/,17:00-23:00; Fr-Sa 17:00-24:00;Su-Tu off
+10909125995,Piola Pastificio,Piola Pastificio,restaurant,55.6804002,12.548289,Frederiksberg,4.6,46.0,30,,
+9630212016,Madklubben Frederiksberg,Madklubben,restaurant,55.6810539,12.531986,Frederiksberg,4.1,41.0,30,https://madklubben.dk/restauranter/madklubben-frederiksberg/,"11:30-15:30,17:00-24:00; Su-Mo 11:30-15:30,17:00-23:00"
+9103890446,Shirzad Persisk Restaurant,Restaurant Shirzad,restaurant,55.6814834,12.5186154,Frederiksberg,4.0,40.0,30,https://shirzad.dk/,
+11599156756,The Kebab,The Kebab,restaurant,55.6718865,12.5071995,Frederiksberg,4.2,42.0,30,,Mo-Su 11:00-21:00
+9156241499,Koreansk B.B.Q.,Seoul Koreansk B.B.Q- Frederiksberg,restaurant,55.6845961,12.5022718,Frederiksberg,4.4,44.0,30,https://www.koreanskbbq.dk/,
+13032006218,Ngon,Ngon Vietnamese Cuisine,restaurant,55.6764024,12.5421239,Frederiksberg,4.7,47.0,30,https://ngonrestaurant.dk/,Mo-Th 15:00-21:00; Fr 15:00-22:00; Sa-Su 12:00-21:00
+12929967043,Hanzo Frederiksberg,Hanzō Frederiksberg,restaurant,55.6810591,12.5315011,Frederiksberg,4.2,42.0,30,https://www.madklubben.dk/restauranter/koebenhavn/hanzo/frederiksberg,10:00-17:00; Fr 10:00-20:00; Sa 12:00-20:00; Su 14:00-20:00
+13473940351,Restaurant Bolo,Restaurant Bolo,restaurant,55.6847759,12.5526548,Frederiksberg,4.6,46.0,18,https://bolocph.dk/,"Mo,Th,Su 17:00-23:00; Fr-Sa 17:00-24:00"
+13479119396,Misterbianco LAB,Misterbianco Pasta Lab,restaurant,55.6761734,12.545888,Frederiksberg,4.5,45.0,23,https://www.misterbianco.dk/pasta-lab,11:00-18:00
+6069391569,Izumi,Izumi,restaurant,55.6771266,12.5389385,Frederiksberg,4.0,40.0,30,,
+4418201661,Mæsk,MÆSK,restaurant,55.6841367,12.5248392,Frederiksberg,4.3,43.0,30,https://www.maesk.dk/,Mo-Fr 11:00-20:00; Sa 15:00-20:00
+4885807067,Oregano Huset,Oreganohuset,restaurant,55.6904099,12.5171663,Frederiksberg,3.7,37.0,3,,
+7185304749,Restaurant Polly,Polly,restaurant,55.6754224,12.5463859,Frederiksberg,4.4,44.0,30,https://restaurantpolly.dk/polly/,11:30-24:00; Su off
+5600098462,Mash Frederiksberg,MASH - Restaurant Frederiksberg,restaurant,55.6763213,12.5424716,Frederiksberg,4.2,42.0,30,,
+4922459339,Kasai 2 Nørrebro,Kasai Sushi,restaurant,55.6966884,12.5373907,Frederiksberg,3.6,36.0,30,https://kasaisushi.dk/norrebro/,
+4995053799,Mudan Restaurant,Mudan Restaurant,restaurant,55.684331,12.503692,Frederiksberg,4.3,43.0,30,,"Tu-Fr 11:30-21:30; Sa,Su 00:30-22:00"
+4446867335,Nagoya,Nagoya,restaurant,55.6755107,12.5542313,Frederiksberg,4.2,42.0,30,https://www.nagoya.dk/,14:00-22:30; Fr-Sa 12:00-23:00
+6693337790,Ramen To Bíiru,Ramen to Bíiru,restaurant,55.6851641,12.5287451,Frederiksberg,4.4,44.0,30,https://ramentobiiru.dk/frederiksberg2/,12:00-21:00; Fr-Sa 12:00-22:00
+7179414878,CC Restaurant,CC Restaurant,restaurant,55.6846843,12.553353,Frederiksberg,4.3,43.0,30,http://ccrestaurant.dk,Mo-Th 14:00-23:00; Fr-Su 13:00-23:00
+12816602031,KAHANI COPENHAGEN,Kahani,restaurant,55.6823973,12.5501853,Frederiksberg,4.7,47.0,30,https://kahani.dk/,Mo-Su 15:00-22:00
+9280775697,Circolo,CIRCOLO,restaurant,55.6742463,12.5517912,Frederiksberg,3.9,39.0,30,https://www.ristorantecircolo.dk/,"17:30-24:00;Sa 11:30-15:30,17:30-24:00;Su 11:30-17:00;Mo-We off"
+9850974374,Bar Amore,Bar Amore,restaurant,55.6742544,12.5517043,Frederiksberg,4.1,41.0,30,https://bar-amore.dk/,Tu-Th 17:00-01:00; Fr-Sa 16:00-02:00
+13081615359,Dodos,Dodo’s,restaurant,55.6705451,12.5312704,Frederiksberg,4.4,44.0,30,http://dodos-noodles.dk/,
+12950517387,Bharat Restaurant,Bharat Indian Restaurant & Takeaway,restaurant,55.6858688,12.5367728,Frederiksberg,4.7,47.0,30,https://bharatrestaurant.dk/,Th-Fr 16:00-22:00;Sa-Su 12:00-22:00
+13476760940,The Greek,The Greek,restaurant,55.6863939,12.5343957,Frederiksberg,4.6,46.0,30,https://thegreek.dk/,
+8668638328,Govindas,Govinda’s Kitchen,restaurant,55.684884,12.5400137,Frederiksberg,4.5,45.0,30,https://www.govindas.kitchen/,Mo-Tu 10:00-19:00;Fr-Sa 10:00-20:00;Su 10:00-16:00
+8138019651,The Vietnamese Table,The Vietnamese Table,restaurant,55.6863686,12.53451,Frederiksberg,5.0,50.0,27,https://www.thevietnamesetable.dk/,11:30-15:00;17:00-23:00
+8112535199,Pub 53 Øl og Vinbar,Pub 53,bar,55.6818868,12.5066502,Frederiksberg,4.3,43.0,30,http://www.pub53.dk/,"14:00-21:00; Fr-Sa 12:00-22:00; Su,PH 12:00-19:00"
+8117602432,Guldfasanen,Guldfasanen,bar,55.679536,12.521293,Frederiksberg,4.1,41.0,30,,
+279901270,The Old Irish Pub,The Old Irish Pub,bar,55.6786581,12.5325728,Frederiksberg,3.7,37.0,30,https://oldirishpub.dk/,
+2156654226,Amigo Bar,Amigo Bar,bar,55.6744834,12.5512432,Frederiksberg,3.6,36.0,30,,
+1841849012,Domdal Bodega,Domdal Craft,bar,55.6783941,12.5004033,Frederiksberg,4.1,41.0,30,,
+3404342229,Gravens Rand,Gravens Rand,bar,55.6749832,12.519322,Frederiksberg,4.6,46.0,30,,11:00-02:00
+2121839393,Vinstue 90,Vinstue 90,bar,55.6751567,12.5476811,Frederiksberg,4.3,43.0,30,,"Su-We 11:00-01:00, Th-Sa 11:00-02:00"
+7334707798,Hos Robert,Hos Robert,bar,55.6702078,12.5371716,Frederiksberg,4.2,42.0,30,,"Mo-Th 13:00-22:00; Fr,Sa 13:00-02:00"
+7577988234,Vinstuen 29,Vinstuen 29,bar,55.6823112,12.5349285,Frederiksberg,4.2,42.0,30,,
+6699489674,Cork Vinbar,Cork Vinbar,bar,55.677426,12.5380817,Frederiksberg,4.5,45.0,30,http://corkvinbar.dk/,16:00-23:00; Th 16:00-24:00; Fr-Sa 14:00-01:00; Su off
+4886334451,Alhambra Pub,Alhambra Pub,bar,55.6866636,12.5321631,Frederiksberg,4.2,42.0,30,,
+5017934280,Gensyn,Gensyn Bar,bar,55.6841716,12.5430347,Frederiksberg,4.6,46.0,30,,"Su-Tu 16:00-24:00, We 15:00-24:00, Th 15:00-01:00, Fr 12:00-02:00, Sa 14:00-02:00"
+6610407468,Postgaarden Bar,Cafe Postgaarden,bar,55.6730015,12.5494138,Frederiksberg,4.5,45.0,30,https://www.postgaardencafe.dk/,"12:00-22:00; Th-Sa 12:00-24:00; Su,PH 12:00-20:00"
+4434074415,Betty Nansen Teaterbar,Betty Nansen Teatret,bar,55.674011,12.53701,Frederiksberg,4.4,44.0,30,,
+6687706969,Tap 21 Craft Beer,Tap 21 Craft Beer,bar,55.6783076,12.5469372,Frederiksberg,4.6,46.0,30,https://tap21.dk,"Tu,We 16:00-23:00, Fr,Sa 16:00-01:00, Th 16:00-24:00"
+823266193,Western Saloon,Western Saloon,bar,55.6788127,12.5313704,Frederiksberg,3.9,39.0,30,,
+10833583360,Blondie’s Pub,Blondies Pub 2000,bar,55.672434,12.5037805,Frederiksberg,3.6,36.0,12,,
+8138067672,Solbakken Bar,Solbakken,bar,55.680757,12.522294,Frederiksberg,4.2,42.0,30,,Mo-Su 10:00-02:00
+11898062909,bird,bird : uptown,bar,55.6758028,12.5447888,Frederiksberg,4.7,47.0,30,,
+8144238925,Café Nexus,Café Nexus,bar,55.681637,12.53076,Frederiksberg,4.4,44.0,7,https://www.cbsstudents.dk/cafe-nexus,
+8130361806,Cafe Domhuset,Cafe Domhuset,bar,55.679455,12.529418,Frederiksberg,4.3,43.0,30,https://www.cafedomhuset.dk/,"12:00-02:00, Su 12:00-23:00"
+9454954545,Bootleggers,Bootleggers Craft Beer Bar - Frederiksberg,bar,55.6806744,12.5337702,Frederiksberg,4.5,45.0,30,https://www.bootleggers.dk/kopi-af-amager,
+10744240482,Vespa Vinbar,Vespa Bar & Cafe,bar,55.6705675,12.5364019,Frederiksberg,4.9,49.0,30,,
+10722048056,Rascal,RASCAL,bar,55.68005,12.548711,Frederiksberg,4.9,49.0,30,https://rascalcph.dk/,16:00-23:00; Fr-Sa 15:00-24:00; Su-Mo off
+12929967039,Boulebar Allegade,Boulebar,bar,55.6757179,12.5331011,Frederiksberg,4.8,48.0,30,https://www.boulebar.dk/allegade,15:00-23:00;Fr 15:00-24:00;Sa 12:00-24:00;Su 12:00-20:00
+13147710863,The Union Kitchen & Bar,The Union Kitchen & Bar Frederiksberg,bar,55.6784734,12.5546174,Frederiksberg,4.6,46.0,27,https://theunionkitchen.dk/da/frb-dk/,
+279694584,Sebastopol,Sebastopol,cafe,55.6908349,12.560148,Nørrebro,4.0,40.0,30,https://www.sebastopol.dk/,"Mo-Th 08:00-24:00, Fr 08:00-01:00, Sa 09:00-01:00, Su 09:00-22:00"
+335962988,Coffee Collective,Coffee Collective Jægersborggade,cafe,55.6937182,12.542283,Nørrebro,4.5,45.0,30,https://coffeecollective.dk/,Mo-Fr 07:00-19:00; Sa 08:00-19:00; Su 08:00-19:00
+1305265783,Cafe Mellemrummet,Mellemrummet Backyard Bar,cafe,55.6886382,12.5618443,Nørrebro,4.8,48.0,3,https://www.ms.dk/mellemrummet,Mo-Th 09:00-23:00; Fr-Sa 09:00-01:00; Su 09:00-22:00
+1118919081,Cortado kaffebar,Cortado Kaffebar,cafe,55.694305,12.549428,Nørrebro,4.3,43.0,30,,07:30-22:00; Sa-Su 09:00-22:00
+705920327,Gavlen,Café Gavlen,cafe,55.6898768,12.5634116,Nørrebro,4.3,43.0,30,http://www.cafegavlen.dk/,Su 09:00-23:00; Mo-We 09:00-24:00; Th-Sa 09:00-02:00
+4009393511,Cafe Tjili Pop 1,Tjili Pop,cafe,55.6863998,12.5502327,Nørrebro,4.4,44.0,30,,"Su,Mo 09:00-01:00, Tu,We 09:00-02:00, Th 09:00-03:00, Fr,Sa 09:00-04:00"
+4345157596,The Mad Hatter Emporium,The Mad Hatter,cafe,55.6904554,12.5604299,Nørrebro,4.2,42.0,30,https://www.themadhatter.dk/,Mo-Sa 12:00-21:00; Su 12:00-21:00
+3659149229,Mirabelle,Mirabelle Cph,cafe,55.6923802,12.5562627,Nørrebro,4.1,41.0,30,https://www.mirabelle-bakery.dk/,We-Sa 07:00-21:00; Su 07:00-16:00
+4182734509,Kaffehuset,Kaffehuset,cafe,55.696138,12.5459016,Nørrebro,4.1,41.0,30,,"Mo-Fr 08:00-22:00; Sa,Su 09:00-22:00"
+4127643189,Kaf,Kaf,cafe,55.6907968,12.5579427,Nørrebro,4.6,46.0,30,https://cafekaf.com/,09:00-17:30
+4673713469,De Gamles By S 140 Slottet,Slottet,cafe,55.6937732,12.556569,Nørrebro,4.4,44.0,6,,
+4717223443,Arrebo,Arrebo,cafe,55.700936,12.541864,Nørrebro,4.4,44.0,30,,Mo-Fr 07:30-19:00; Sa-Su 09:00-19:00
+4550004310,rannør,Rannør Bar & Coffee,cafe,55.6861368,12.551085,Nørrebro,4.9,49.0,30,,"Tu,We 13:00-24:00, Th 13:00-01:00, Fr,Sa 13:00-02:00; Su,Mo off"
+4554558857,Impact Roasters,Impact Roasters,cafe,55.6895012,12.5554682,Nørrebro,4.8,48.0,30,,Mo-Th 08:00-18:00; Fr 08:00-23:00; Sa 09:00-18:00; Su 09:00-18:00
+4564195837,Dexters,Dexter's,cafe,55.6828742,12.5561574,Nørrebro,4.9,49.0,30,,"We,Th,Su 16:00-24:00, Fr,Sa 14:00-02:00"
+4401313190,Ristet Rug Cafe,Ristet Rug,cafe,55.6934386,12.5523766,Nørrebro,4.5,45.0,21,http://www.nordicfastfood.dk/,
+4387720612,Shabaz,Shabaz Kaffebar,cafe,55.6851824,12.5535567,Nørrebro,4.2,42.0,30,,"Mo-Fr 07:30-19:00; Sa, Su 09:00-19:00"
+7713115155,Minas Kaffebar,Minas Kaffebar,cafe,55.691335,12.553689,Nørrebro,4.5,45.0,30,,
+6700526582,The Sixteen Twelve,The Sixteen Twelve,cafe,55.6920064,12.5451068,Nørrebro,4.5,45.0,29,http://www.sixteentwelve.dk/,Mo-Fr 09:00-16:00; Sa-Su 08:00-16:00
+7158516382,Friheden,Friheden,cafe,55.69814,12.5410185,Nørrebro,4.2,42.0,30,https://www.frihedenkbh.dk/,"Mo-We 09:00-24:00,Th 09:00-01:00,Fr-Sa 09:00-02:00,Su 09:00-18:00"
+7183310142,La Pausa,La Pausa,cafe,55.682798,12.5577193,Nørrebro,4.1,41.0,30,,
+7704631091,Grums,Grums,cafe,55.694918,12.547722,Nørrebro,4.4,44.0,30,,"Mo-Fr 07:30-18:00; Sa,Su 09:00-18:00"
+5876718093,Send Flere Krydderier,Send Flere Krydderier,cafe,55.6995794,12.5431051,Nørrebro,3.2,32.0,23,https://www.sendflerekrydderier.dk,Mo-Fr 09:30-21:00; Sa-Su 10:00-20:00
+5418412773,Andersen og Maillard,Andersen & Maillard,cafe,55.6903643,12.5550855,Nørrebro,4.4,44.0,30,,"Mo-Fr 07:00-18:00; Sa,Su,PH 08:00-18:00"
+4895451160,Riccos Kaffe,Riccos,cafe,55.6956091,12.5441585,Nørrebro,4.2,42.0,30,https://www.riccos.dk,Mo-Su 07:30-18:00
+4818936061,Stefanos Mad & Kaffe,Stefanos MAD & KAFFE,cafe,55.6947779,12.5435241,Nørrebro,4.0,40.0,30,,
+5131575240,The Mudhoney,The Mudhoney,cafe,55.6917728,12.5579888,Nørrebro,4.4,44.0,30,,
+5039860997,Cafe Au Leg,Folkets Kaffe (Café Au Leg),cafe,55.6890815,12.5421103,Nørrebro,4.7,47.0,30,,07:00-21:00
+4392868874,Original Coffee Dosseringen,Original Coffee Dosseringen,cafe,55.688135,12.56342,Nørrebro,4.3,43.0,30,,
+9623689390,Take And Eat Nørrebro,TAKE & EAT SHAWARMA,cafe,55.6886472,12.5590297,Nørrebro,4.4,44.0,30,,
+10719240511,Waynes coffee,Waynes Coffee,cafe,55.700489,12.539545,Nørrebro,4.2,42.0,30,,Mo-Fr 07:00-20:00; Sa-Su 09:00-20:00
+10722325879,Oberra,Oberra,cafe,55.7034731,12.549995,Nørrebro,4.1,41.0,30,https://oberra.dk/,09:00-23:00; Th-Sa 09:00-24:00; Su 09:00-17:00 ; Mo off
+9550726604,Ellys kaffebar,Elly's Kaffebar,cafe,55.690991,12.539603,Nørrebro,4.3,43.0,30,,
+9370103432,Shabaz,Shabaz Kaffebar,cafe,55.693323,12.5644258,Nørrebro,4.2,42.0,30,,
+9392533486,SELVA,Selva,cafe,55.6898665,12.5588829,Nørrebro,4.7,47.0,30,,Mo-Sa 11:00-21:00; Su 11:00-16:00
+9153194897,Dzidra,Dzidra,cafe,55.698319,12.544017,Nørrebro,4.5,45.0,30,https://dzidra.dk/,
+8712878659,Café Castro,Café Castro,cafe,55.6986296,12.5420351,Nørrebro,3.7,37.0,30,https://cafecastro.dk/,"Su-Th 10:00-22:00; Fr,Sa 10:00-23:00"
+9094826563,IO,io いほ,cafe,55.6868567,12.5589006,Nørrebro,4.9,49.0,30,https://www.io-te.dk/,
+8223382241,Taste of Taiwan,Taste of Taiwan,cafe,55.6889811,12.5580805,Nørrebro,4.2,42.0,30,https://www.tasteoftaiwan.dk/,Mo-Sa 12:00-19:00; Su 12:00-18:00
+12909125248,Fatter & Havmanden,Fatter & Havmanden,cafe,55.6972447,12.5553948,Nørrebro,5.0,50.0,16,,
+13017363996,BRÆT - Board Games & Brews,BRÆT - Board Games and Brews,cafe,55.6922576,12.5447623,Nørrebro,4.9,49.0,18,https://www.braetcafe.dk/,We-Th 10:00-22:00;Fr-Sa 10:00-23:00;Su 10:00-18:00;Mo-Tu off
+13103077893,Props coffee shop,Props Coffee Shop,cafe,55.6876289,12.5597841,Nørrebro,4.2,42.0,30,http://www.propscoffeeshop.dk/,
+13469156189,Kaffebaren 42,Kaffebaren 42,cafe,55.689288,12.557353,Nørrebro,5.0,50.0,30,,
+13098274256,BAFI,BAFI,cafe,55.6871328,12.5482879,Nørrebro,5.0,50.0,15,,
+12375674740,Bastard Café Nørrebro,Bastard Café Nørrebro,cafe,55.702561,12.5401572,Nørrebro,4.7,47.0,30,https://bastardcafe.dk/locations/norrebro/,Mo-Fr 09:00-24:00; Sa 10:00-24:00; Su 10:00-22:00
+12842618560,Phonk Tagensvej,Phonk,cafe,55.7016042,12.5505142,Nørrebro,4.8,48.0,30,https://www.phonk.dk/,17:00-22:00; Fr-Sa 17:00-24:00; Su 15:00-21:00; Mo-Tu off
+12842618561,Cafe Mønt,Mønten 2200,cafe,55.7020812,12.5496609,Nørrebro,4.5,45.0,30,https://cafe-mønt.dk,08:00-20:00
+12887194402,Caféen4,Caféen4,cafe,55.6869468,12.5619114,Nørrebro,4.9,49.0,30,,
+12909125231,Kala,KALA,cafe,55.6920774,12.5667828,Nørrebro,4.6,46.0,30,https://kalabar.dk/,
+12798373367,The Pond,The Pond - Queer Bookstore Café,cafe,55.6920743,12.5592215,Nørrebro,4.9,49.0,29,https://www.thepondcph.com/,Tu-Th 11:00-18:00; Fr-Sa 11:00-19:00; Su 11:00-18:00; Mo off
+12798373362,Norange,norange coffee roasters,cafe,55.6909302,12.561685,Nørrebro,4.9,49.0,30,,
+12798474010,Marias Kaffebar,Marias Kaffebar,cafe,55.6994614,12.5534906,Nørrebro,4.7,47.0,30,,
+10905057338,Jazzed on Grains,Jazzed on Grains,cafe,55.6997629,12.5509922,Nørrebro,5.0,50.0,30,https://www.jazzedongrains.com/,Mo-Fr 10:00-16:00; Sa 12:00-17:00
+10928222994,Cafe Feel Good and Eatery,Café Feel Good,cafe,55.6893702,12.5607914,Nørrebro,4.5,45.0,30,https://www.cafefeelgood.com/,08:30-15:30; Tu-We off
+11680948860,Harbo Bar,Harbo Bar,cafe,55.6876568,12.5595034,Nørrebro,4.3,43.0,30,https://www.facebook.com/Harbobar,"Mo-Th 08:30-00:00, Fr 08:30-02:00, Sa 09:30-02:00, Su 09:30-23:00"
+10790777608,SUND Universitetsparken,Universitetsparken,cafe,55.7028355,12.5613173,Nørrebro,4.2,42.0,24,https://sund.ku.dk/kontakt/kantine/,
+13657822401,Arabica,Arabica,cafe,55.6870731,12.5588274,Nørrebro,4.6,46.0,30,,
+13513210478,Saftig Kaffe,Saftig Kaffe,cafe,55.6940315,12.551044,Nørrebro,5.0,50.0,30,https://www.saftig.coffee/,
+13476760944,Bonni,Bonni,cafe,55.6963878,12.5572488,Nørrebro,4.9,49.0,24,,
+3907723431,Restaurant Ayuttaya,AYUTTAYA,restaurant,55.6859501,12.5528263,Nørrebro,4.4,44.0,30,https://www.ayuttaya.dk/,12:00-23:00
+12364328075,Bar MORO,Bar MORO,restaurant,55.6930347,12.5656242,Nørrebro,4.4,44.0,30,https://www.barmoro.dk/,
+3907723432,Ramen To Bíiru,Ramen to Bíiru Nørrebro,restaurant,55.6878253,12.5540103,Nørrebro,4.4,44.0,30,https://ramentobiiru.dk/norrebro/,Mo-Th 12:00-21:00; Fr-Sa 12:00-24:00; Su 12:00-20:00
+1837425226,Nha Trang,Nha Trang,restaurant,55.6874043,12.5467207,Nørrebro,4.5,45.0,30,https://www.nhatrang.dk/,Mo-Su 17:00-22:00
+3659148934,Bæst,Bæst,restaurant,55.692219,12.555909,Nørrebro,4.2,42.0,30,https://baest.dk/,Tu-Su 17:00-22:30
+24971137,Juma,Juma,restaurant,55.690348,12.5640201,Nørrebro,4.5,45.0,30,https://restaurantjuma.dk/,
+6699329873,SASAA det afrikanske køkken,Sasaa,restaurant,55.6877088,12.5595553,Nørrebro,4.7,47.0,30,https://sasaa.dk/,17:00-22:00
+7710466844,Mr. Hot Pot Restaurant,Mr. Hot Pot 大叔火锅,restaurant,55.68824,12.560122,Nørrebro,4.6,46.0,21,,
+7297000783,Mosob,Mosob Restaurant - Eritrean & Ethiopian Restaurant,restaurant,55.6886848,12.5550878,Nørrebro,4.8,48.0,30,https://www.mosob.dk/,"Mo-Th 16:00-22:30, Fr,Sa 11:30-24:00, Su 12:00-22:00"
+7710414078,Ma Cuisine,Ma Cuisine,restaurant,55.689321,12.562685,Nørrebro,4.7,47.0,30,,
+7283562743,Flavour Bastards,Flavour Bastards,restaurant,55.688453,12.562121,Nørrebro,4.1,41.0,30,https://www.flavourbastards.dk/,
+5961663419,Baka d'Busk,Baka d' Busk,restaurant,55.6872816,12.547796,Nørrebro,4.7,47.0,30,https://bakabistro.dk/,18:00-24:00; Mo-Tu off
+4430569497,Mevlana,Mevlana Restaurant,restaurant,55.6968977,12.5513956,Nørrebro,4.7,47.0,30,http://mevlana.dk/,Mo-Su 12:00-24:00
+5715669833,Food Club,Food Club Nørrebro,restaurant,55.6880399,12.5632502,Nørrebro,4.3,43.0,30,http://food-club.dk/,Mo-Sa 17:00+; Su off
+5873205715,Manifesto Pizza,Manifesto pizza.bar,restaurant,55.696125,12.5432144,Nørrebro,4.7,47.0,30,https://mf-pizza.dk,tu-th 16:00-22:00; fr 16:00-24:00; sa 12:00-24:00; su 12:00-22:00
+7183310145,Restaurant Safari,SAFARI,restaurant,55.6868108,12.5599782,Nørrebro,4.3,43.0,30,https://www.restaurantsafari.dk/,
+4008499558,Hidmona Restaurant,Hidmona Eritrean & Ethiopian Restaurant,restaurant,55.6888015,12.5551904,Nørrebro,4.5,45.0,30,,11:00-23:00
+2064264133,Ranee's,Ranees,restaurant,55.686718,12.5572861,Nørrebro,4.3,43.0,30,http://ranees.dk/,Mo-Sa 17:00-23:00
+3714129425,Takii,Takii,restaurant,55.6965107,12.5510082,Nørrebro,4.3,43.0,30,https://www.takii.dk/,Mo-Su 13:00-22:00
+3735046232,Govinda,Govinda Vegetarian Vegan Restaurant,restaurant,55.6827437,12.5563467,Nørrebro,4.6,46.0,30,https://www.govinda.dk/,Tu-Fr 11:00-14:00; Mo-Sa 17:00-20:30; Su 12:00-19:00
+1828989467,Grød,Grød,restaurant,55.6936028,12.5428999,Nørrebro,4.5,45.0,30,https://www.groed.com/restaurant/noerrebro-jaegersborggade,Mo-Fr 07:30-21:00; Sa-Su 09:00-21:00
+1775489880,Kung Fu II Izakaya Bar,Kung Fu,restaurant,55.6889266,12.562565,Nørrebro,4.3,43.0,30,https://kungfubar.dk/noerrebro/frontpage/,Mo-Sa 17:30+
+1448400019,Oysters & Grill,Oysters & Grill,restaurant,55.6928738,12.551605,Nørrebro,4.4,44.0,30,https://cofoco.dk/da/restauranter/oysters-and-grill/,Mo-Th 17:30-21:30; Fr-Sa 17:30-22:00; Su 17:30-21:15
+335975477,Kreta,Taverna Kreta,restaurant,55.6934573,12.547615,Nørrebro,4.4,44.0,30,http://www.tavernakreta.dk/contact.html,16:00-24:00
+706670438,Scarpetta,Scarpetta,restaurant,55.6854535,12.5522738,Nørrebro,4.3,43.0,30,https://cofoco.dk/da/restauranter/scarpetta-rantzausgade/,17:30-24:00
+624518502,Kiin Kiin,Kiin Kiin,restaurant,55.6918479,12.5573009,Nørrebro,4.4,44.0,30,https://www.kiin.dk/,Mo-Sa 17:30-24:00
+281998976,Zafran,Zafran,restaurant,55.6873787,12.5595118,Nørrebro,3.8,38.0,30,http://www.zafran.dk/,17:00-22:00
+281002969,Safir Kebab,Safir Kebab,restaurant,55.690498,12.5441844,Nørrebro,4.0,40.0,30,,Mo-Fr 11:00-24:00; Sa-Su 12:00-24:00
+679011950,Mae Pen,Mae Pen,restaurant,55.6969787,12.5458449,Nørrebro,3.8,38.0,30,http://www.maepen.dk,Su-Th 15:00-21:30; Fr-Sa 15:00-22:00
+12909125245,Indian Flames,Indian Flames,restaurant,55.6884596,12.5548826,Nørrebro,4.5,45.0,30,https://indianflames.dk/,16:00-21:00; Mo off
+12798373371,BRUS,BRUS,restaurant,55.6918656,12.5557824,Nørrebro,4.5,45.0,30,https://tapperietbrus.dk/eatery/,
+13147361659,Restaurant Habesha,Habesha II,restaurant,55.6921215,12.5460879,Nørrebro,4.9,49.0,27,,Mo-Su 16:00-22:00
+13619064246,Sol & Luna,Sol & Luna,restaurant,55.6878142,12.5629432,Nørrebro,4.2,42.0,5,https://www.madklubben.dk/restauranter/koebenhavn/sol-luna/sortedam-dossering-3,
+10808075093,Goldie,El Goldie,restaurant,55.688369,12.5544934,Nørrebro,4.7,47.0,30,https://www.goldie2200.dk/,"17:30+; Su-Tu off; Su 10:30-15:00; Sa 10:30-15:00,17:00+"
+12798373363,Villette DK,Villette,restaurant,55.6891678,12.5603031,Nørrebro,4.1,41.0,30,https://etteetteette.dk/villette/,08:30-22:00;Tu 08:30-17:00;Fr 08:30-24:00;Sa 09:30-24:00; Su 09:30-17:00
+12798373368,Graziano,Graziano,restaurant,55.6910802,12.556136,Nørrebro,4.5,45.0,30,https://graziano.dk/,
+9546090781,Casamadre,Casamadre,restaurant,55.7012459,12.5510939,Nørrebro,4.4,44.0,30,,
+9645439910,Hanzo Nørrebro,Hanzō Nørrebro,restaurant,55.6879324,12.5630935,Nørrebro,4.3,43.0,30,https://madklubben.dk/hanzo/hanzo-noerrebro/,17:00-24:00
+10948833120,Cleo,cleo,restaurant,55.6877976,12.5464592,Nørrebro,4.5,45.0,30,https://restaurantcleo.dk/,Mo-Su 16:00-24:00
+12287548374,Babel,Babel,restaurant,55.6898696,12.5558674,Nørrebro,4.2,42.0,28,https://babelcph.dk/,
+11083771616,Lunden,Lunden,restaurant,55.6936897,12.5368145,Nørrebro,4.3,43.0,30,https://lundenkbh.dk/,"12:00-16:00,18:00-21:00"
+12812488846,Calma,Restaurant Calma,restaurant,55.6929948,12.5437412,Nørrebro,4.6,46.0,30,https://www.calmacph.dk/,17:30-24:00;Fr-Sa 12:00-24:00
+9714313244,Lees Kitchen,Lee's Kitchen,restaurant,55.6831555,12.555704,Nørrebro,4.7,47.0,30,https://leeskitchen.dk/,07:00-21:00; Sa-Su 12:00-21:00; Mo off
+9438189411,Jatak,Jatak,restaurant,55.6870442,12.5478519,Nørrebro,4.5,45.0,30,https://www.jatakcph.com/,17:00-23:00; Mo-We off
+9203541143,Sufra Restaurant & Cafe,Sufra,restaurant,55.6970205,12.5450633,Nørrebro,4.7,47.0,30,https://www.sufra-cph.dk/,
+10722325887,Yankii Sushi,Yankii sushi,restaurant,55.6852904,12.5570282,Nørrebro,4.8,48.0,30,https://www.yankii.dk,Mo-Su 12:00-22:00
+10807672194,Biang Biang Heroes,Biang Biang Heroes Amager,restaurant,55.690236,12.5609112,Nørrebro,4.5,45.0,30,,Tu-Su 16:00-22:00
+9550726606,Bar Pasta,Pasta La Pasta - Nørrebro,restaurant,55.6881393,12.5546282,Nørrebro,4.9,49.0,25,https://www.barpasta.dk/,
+10110206731,Traktor CPH,Traktor Cph,restaurant,55.6933618,12.566242,Nørrebro,4.5,45.0,30,https://www.traktorcph.dk/,Mo-Sa 11:00-21:30
+9153366898,Restaurant Bruce,Restaurant Bruce,restaurant,55.6920914,12.5671944,Nørrebro,4.9,49.0,30,https://brucecph.dk/,Mo off; Tu-Th 11:30-22:00; Fr-Sa 11:30-23:30; Su 11:30-14:30
+8582838546,Silberbauers Bistro,Silberbauers Bistro,restaurant,55.6932511,12.5434247,Nørrebro,4.7,47.0,30,,
+8117602447,Barbarian,Barbarian,bar,55.687525,12.559342,Nørrebro,4.3,43.0,30,https://barberianscph.com/,
+8124919091,Café Coma,Cafe Coma,bar,55.7022,12.550238,Nørrebro,4.4,44.0,17,,
+8124949019,Nørrebro Teater Bar,Nørrebro Teater,bar,55.688107,12.561284,Nørrebro,4.4,44.0,30,,
+8124949018,Léanowski Bar,Léanowski,bar,55.689782,12.560259,Nørrebro,4.4,44.0,30,,
+1778854834,Kind of Blue,Kind Of Blue,bar,55.6891027,12.5624146,Nørrebro,4.6,46.0,29,https://www.kindofblue.dk/,"Mo-We 16:00-24:00, Th-Sa 16:00-02:00, Su off"
+1775543925,The Barking Dog,The Barking Dog,bar,55.6901037,12.5624942,Nørrebro,4.5,45.0,30,https://www.thebarkingdog.dk/,"Su 16:00-24:00; Tu-Th 16:00-24:00, Fr-Sa 16:00-02:00"
+281998525,Blågårds Apotek,Blågårds Apotek,bar,55.6864556,12.5579695,Nørrebro,4.4,44.0,30,https://www.kroteket.dk/,"Mo-Th 14:00-02:00, Fr-Su 12:00-02:00"
+25904721,Café Viking,Cafe Viking,bar,55.6996104,12.5467101,Nørrebro,4.4,44.0,30,,"Mo-Sa 09:00-02:00, Su 09:00-20:00"
+298723979,ALEFARM NBRO,Alefarm,bar,55.6871555,12.5621011,Nørrebro,4.8,48.0,30,,
+664252429,Karrusellen,Karrusellen,bar,55.6979488,12.5449768,Nørrebro,4.1,41.0,30,,09:00-02:00
+8109952245,mBAR,mBAR,bar,55.6991981,12.5569106,Nørrebro,4.8,48.0,5,,
+7061980768,Bip Bip Bar,Bip Bip Bar,bar,55.6889032,12.559758,Nørrebro,4.4,44.0,30,https://bipbipbar.dk/,Mo-We 15:00-00:00; Th 15:00-01:00; Fr 15:00-03:00; Sa 12:00-04:00
+6029934580,Skovbar,Skovbar,bar,55.690773,12.5445454,Nørrebro,4.7,47.0,30,,"Tu-Th 16:00-24:00, Fr-Sa 15:00-24:00"
+4387037489,Hvepsereden,Hvepsereden,bar,55.7009477,12.53982,Nørrebro,3.8,38.0,30,,"Mo-Th 10:00-22:00, Fr,Sa 10:00-02:00, Su 10:00-20:00"
+4723359794,Osborne,Osborne,bar,55.6902991,12.5595621,Nørrebro,4.3,43.0,30,,
+4736814543,Sabotøren,Sabotøren,bar,55.6960863,12.5563343,Nørrebro,4.8,48.0,30,,
+5741803461,Pompette,Pompette,bar,55.6905596,12.5554085,Nørrebro,4.4,44.0,30,https://shop.pompette.dk/,
+5840032285,Rødder & Vin,Rødder & Vin: Boutique & Bar,bar,55.6883505,12.561933,Nørrebro,4.8,48.0,30,https://rodderogvin.dk/bar/,We-Sa 18:00-21:00
+5786719592,Escobar,Escobar København,bar,55.6877393,12.5595897,Nørrebro,4.5,45.0,30,https://escobarcph.dk,Mo-Th 16:00-02:00; Fr-Sa 16:00-04:00; Su 16:00-02:00
+4387720611,Vinhanen,Vinhanen,bar,55.6869467,12.5594593,Nørrebro,4.4,44.0,30,,
+1584391960,Dispensary,Dispensary,bar,55.6972572,12.544631,Nørrebro,4.6,46.0,30,,
+664252432,Café Lille Peter,Cafe Lille Peter,bar,55.6957863,12.5439384,Nørrebro,4.1,41.0,30,,08:00-24:00
+1200105789,Kassen,KASSEN,bar,55.6880152,12.5606456,Nørrebro,4.1,41.0,30,https://kassen.dk/,We 20:00-02:00; Th 20:00-03:00; Fr 16:00-04:00; Sa 20:00-04:00
+664252430,Café Ægir,Cafe Ægir,bar,55.69858,12.545621,Nørrebro,4.2,42.0,30,,Su-Tu 10:00-24:00; We-Sa 10:00-02:00
+664252431,Det Gamle Sted,Café Det Gamle Sted,bar,55.6999384,12.5467477,Nørrebro,4.4,44.0,30,,
+3473014569,Tolv Haner,Kølsters Tolv Haner,bar,55.6876336,12.5470224,Nørrebro,4.4,44.0,30,,"Fr,Sa 14:00-01:00, Mo-Th 15:00-24:00, Su 14:00-22:00"
+3656367927,Klør Dame,Bodega Klør Dame,bar,55.701174,12.551194,Nørrebro,4.0,40.0,29,,Mo-Su 09:00-24:00
+2163836323,Understellet,Cafe Understellet,bar,55.688325,12.5598233,Nørrebro,3.8,38.0,30,http://www.understellet.dk/,Mo-Su 17:00-05:00
+2229062918,Mikkeller & Friends,Mikkeller & Friends,bar,55.6946446,12.5432229,Nørrebro,4.6,46.0,30,https://www.mikkeller.com/locations/mikkeller-and-friends,Mo-We 15:00-22:00; Th 14:00-23:00; Fr 14:00-01:00; Sa 12:00-01:00; Su 12:00-22:00
+1828989455,Terroiristen,Terroiristen,bar,55.693679,12.5427877,Nørrebro,4.5,45.0,30,https://www.terroiristen.dk/,Tu-Th 12:00-18:00; Fr 12:00-19:00; Sa 11:00-18:00
+2008179830,Dupong,Dupong,bar,55.6859481,12.5523945,Nørrebro,4.5,45.0,30,,"We 18:00-01:00, Th 18:00-02:00, Fr 18:00-03:00, Sa 18:00-03:00"
+4170928389,Mimers Bodega,Mimers Bodega,bar,55.6983406,12.5503495,Nørrebro,4.2,42.0,30,,Mo-We 12:00-22:00; Th-Fr 12:00-24:00; Sa 11:00-24:00; Su 11:00-22:00
+4328366224,LuLu,Lulu,bar,55.6885594,12.5621783,Nørrebro,4.4,44.0,30,https://luluravnsborggade.dk/,"16:00-24:00, Fr-Sa 16:00-02:00"
+8197943616,The Flatiron,The Flatiron,bar,55.690637,12.558319,Nørrebro,4.2,42.0,24,https://www.theflatiron.dk/,
+12798474011,People Like Us,People Like Us Beer Bar,bar,55.6982424,12.5529683,Nørrebro,4.7,47.0,30,https://peoplelikeus.dk/,14:00-24:00;Su 15:00-22:00
+12798474007,Dagmars Bodega,Dagmars Bodega,bar,55.6977382,12.546883,Nørrebro,4.7,47.0,23,,
+12897927507,Under Træet,Under Træet,bar,55.6878032,12.5596601,Nørrebro,4.6,46.0,13,,
+12838475029,Lucy,Lucy Bar,bar,55.6933387,12.5474817,Nørrebro,4.3,43.0,3,https://www.lucybar.dk/,
+10808075090,Bootleggers Nørrebro,Bootleggers Nørrebro,bar,55.6863168,12.5505493,Nørrebro,4.4,44.0,30,,
+9157591532,Pulp,Pulp bar,bar,55.6904787,12.5603817,Nørrebro,4.8,48.0,30,,
+8486140275,Sorte René,Sorte René,bar,55.6851195,12.5527485,Nørrebro,4.3,43.0,30,,
+9645439911,Fantom Bar,Fantom Bar,bar,55.6893943,12.555331,Nørrebro,4.6,46.0,18,,"Th 19:00-02:00, Fr,Sa 19:00-03:00"
+12798373370,Panache,Panache,bar,55.6919446,12.5570701,Nørrebro,5.0,50.0,29,https://www.panachecph.dk/,
+13047580834,Holy Bean Coffee and Cocktails,Holy Bean Coffee & Cocktails,bar,55.6885968,12.5622143,Nørrebro,5.0,50.0,30,https://holybean.dk/,
+13067756457,Andre Wine Bar,Andre,bar,55.6959216,12.5440751,Nørrebro,4.7,47.0,30,,
+12912596452,Cafe Bageriet,Cafe Bageriet,bar,55.7058703,12.5534412,Nørrebro,3.8,38.0,25,,
+12950517389,Væskebalancen,Væskebalancen Blågårdsgade - Bar & Bottleshop,bar,55.6864751,12.5584108,Nørrebro,4.8,48.0,30,https://vaeskebalancen.dk/,"Mo-Th 14:00-24:00, Fr-Sa 13:00-02:00,Su 14:00-21:00"
+147291402,Lumskebuksen,Lumskebuksen,bar,55.7039381,12.557041894724776,Nørrebro,4.2,42.0,30,https://www.lumskebuksen.dk/,
+279183613,Cafe Bopa,Café Bopa,cafe,55.7052359,12.581411,Østerbro,3.9,39.0,30,https://www.cafebopa.dk/,Mo-Th 09:00-00:00; Fr 09:00-02:30; Sa 10:00-02:30; Su 10:00-22:00
+511004151,Charlottehaven,Charlottehaven,cafe,55.7053563,12.5883124,Østerbro,4.3,43.0,30,https://www.charlottehaven.com,07:00-17:00; Sa-Su 10:00-16:00; Dec 23-Dec 26 off; Dec 31 off; Jan 1 off
+332631902,Shabaz,Shabaz,cafe,55.6958385,12.5724364,Østerbro,4.1,41.0,30,https://www.shabaz.dk/,Mo-Fr 08:00-22:00; Sa-Su 09:00-20:00
+298723448,Den Franske Cafe,Den Franske Cafe,cafe,55.6976437,12.5781018,Østerbro,3.8,38.0,30,https://denfranskecafe.dk/,"Mo-Fr 09:00-23:00; Sa,Su,PH 10:00-23:00"
+1141451336,Laundromat Cafe,The Laundromat Café,cafe,55.7060804,12.5807091,Østerbro,4.1,41.0,30,https://www.thelaundromatcafe.com/,Mo-Fr 08:00-23:00; Sa-Su 10:00-23:00
+3738120003,Bottega Estadio,Bottega Estadio,cafe,55.7047665,12.5742647,Østerbro,4.1,41.0,30,https://estadio.dk/,"11:00-23:00, Th 11:00-24:00, Sa 11:00-01:00, Tu,We 17:00-23:00, Fr 15:00-01:00"
+2094182726,Cafe Sundet,Café Sundet Svanemøllen,cafe,55.7177,12.5883432,Østerbro,4.1,41.0,30,https://www.cafesundet.dk/,Su-Fr 11:00-22:00
+2097696410,Clausens Sandwich,Clausens sandwich,cafe,55.7063206,12.5829119,Østerbro,4.5,45.0,30,https://www.clausenssandwichogjuice.dk/,Mo-Su 10:00-16:00
+2120271820,Shabaz Strandboulevarden,Shabaz Kaffebar,cafe,55.7068903,12.586435,Østerbro,4.0,40.0,30,http://shabaz.dk/en/,Mo-Fr 08:00-22:00; Sa-Su 09:00-20:00
+2537886171,Designcafeen,Designcafeen,cafe,55.7097919,12.5597202,Østerbro,4.0,40.0,30,https://designcafeen.dk/,09:00-18:00
+2682742405,Ryes Café,Ryes Café,cafe,55.6973339,12.5755118,Østerbro,4.1,41.0,7,,"Tu-We 11:00-13:00, Th 18:00-21:00"
+3872240464,Rosetta,Rosetta Østerbro,cafe,55.7006922,12.5798316,Østerbro,4.3,43.0,30,https://rosetta.dk/,"Mo-Th 10:30-21:00, Sa 10:30-19:00, Su 11:30-21:00"
+3872240459,Savana Café & Restaurant,Restaurant Savana,cafe,55.7024719,12.583743,Østerbro,4.3,43.0,30,,"Mo-Th 12:00-22:00; Fr,Sa 12:00-23:00; Su 12:00-22:00"
+4150773980,Pixie,Café Pixie,cafe,55.7050696,12.5812485,Østerbro,3.7,37.0,29,https://www.cafe-pixie.com/,"Mo-Th 08:00-24:00, Su 10:00-17:00, Sa 10:00-02:00, Fr 08:00-02:00"
+4310161611,Petit Cafe,Petit Cafe,cafe,55.702179,12.5822528,Østerbro,4.7,47.0,30,https://petitcafe.dk/,Mo-Fr 07:30-17:30; Sa-Su 09:00-16:00
+4340421648,Salonen,Salonen,cafe,55.7126136,12.577818,Østerbro,4.5,45.0,30,,10:00-18:00
+4436461236,Cafe Livingstone,Livingstone,cafe,55.6960996,12.5746866,Østerbro,3.8,38.0,30,https://www.cafelivingstone.dk,Mo-Th 09:00-22:00; Fr 09:00-00:00; Sa 08:00-00:00; Su 08:00-21:00
+5258297788,PS Østerbro,PS Bar & Grill - Østerbro,cafe,55.7030598,12.577698,Østerbro,3.9,39.0,30,https://psbargrill.dk/%C3%B8sterbro,"11:00-24:00, Th 11:00-01:00, Fr,Sa 11:00-01:30, Su 11:00-23:00"
+7706081105,Bistro cocorico,Bistro Cocorico,cafe,55.6984732,12.5758896,Østerbro,4.4,44.0,30,https://www.bistrococorico.dk/,11:00-21:00; Mo off
+8112535204,Krudttønden,Krudttønden,cafe,55.705339,12.5749125,Østerbro,4.3,43.0,30,https://krudttonden.kk.dk/om-os,"""at events"""
+6753626525,GRØD,Grød,cafe,55.700326,12.5791834,Østerbro,4.2,42.0,30,https://www.groed.com/butikker/nordre-frihavnsgade,Mo-Fr 07:30-21:00; Sa-Su 09:00-21:00
+6689617070,Little House Viborggade,little house Østerbro,cafe,55.705328,12.582677,Østerbro,4.3,43.0,30,https://little-house.dk/,Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su 09:00-12:00
+9650489822,Joe & The Juice,Joe & the Juice,cafe,55.7064589,12.5948668,Østerbro,4.0,40.0,30,,"Mo-Fr 08:00-20:00; Sa,Su 09:00-19:00"
+10703137149,Prolog,Prolog kaffebar Randersgade,cafe,55.7051662,12.5806754,Østerbro,4.5,45.0,30,,07:00-18:00; Sa-Su 09:00-18:00
+9955779453,Pas Normal Studios,Pas Normal Studios Flagship Store,cafe,55.7072517,12.5930814,Østerbro,4.5,45.0,30,,
+8203988445,Danmarks Nationalbank,Danmarks Nationalbank,cafe,55.7020367,12.600204,Østerbro,3.6,36.0,30,,
+8269993820,Espresso House,Espresso House,cafe,55.6956612,12.5659708,Østerbro,3.6,36.0,30,https://espressohouse.com/coffee-shops/rigshospitalet/,"Mo-Fr 06:30-18:30; Sa,Su 08:30-17:00"
+8569870526,Woolstock,Woolstock,cafe,55.7072019,12.5660828,Østerbro,4.7,47.0,30,,"Su,Mo,PH off; Tu 11:00-16:00; We,Th 13:00-18:00; Fr 11:00-16:00; Sa 11:00-15:00"
+9151044944,Dallas Coffee,Dallas Coffee,cafe,55.6981334,12.5792287,Østerbro,4.5,45.0,30,https://www.dallascph.dk/,Th 08:00-14:00; Mo-We 08:00-16:00; Fr 09:00-14:00
+9157480741,Hans Christian's,Hans Christian's,cafe,55.699649,12.5792696,Østerbro,4.3,43.0,30,https://www.hanschristians.dk/,"Mo-Fr 08:30-19:00; Sa,Su 10:00-18:00"
+9938231855,April Coffee Store & Showroom,April,cafe,55.6961049,12.5733124,Østerbro,4.5,45.0,30,https://www.aprilcoffeeroasters.com/,
+7769649951,Gotland,Gotland - Café & Vinbar,cafe,55.7128995,12.5778126,Østerbro,4.3,43.0,30,,
+6898216412,Leckerbaer,Leckerbaer,cafe,55.6977345,12.5768138,Østerbro,4.6,46.0,30,https://leckerbaer.dk/,Tu-Fr 10:30-16:45; Sa 10:00-15:00; Su off
+5418514625,Gani's,Gani's kaffebar,cafe,55.7123806,12.5751193,Østerbro,4.4,44.0,30,,08:00-18:00; Sa-Su 08:30-18:00
+5273679998,Baryl,Baryl,cafe,55.7063877,12.5835701,Østerbro,4.5,45.0,30,https://baryl.dk,Mo-Fr 09:30-15:30; Sa-Su 09:00-16:30
+6069084513,Olioli,OLIOLI Østerbro,cafe,55.7006247,12.5771509,Østerbro,3.9,39.0,30,https://www.oliolipoke.com/,11:00-21:00
+5626862948,Original Coffee,Original Coffee,cafe,55.706913,12.597788,Østerbro,4.3,43.0,30,,"Mo-Fr 07:00-18:00; Sa,Su 08:00-18:00"
+11748385717,Original Coffee Orientkaj,Original Coffee Orientkaj,cafe,55.7122042,12.594303,Østerbro,4.6,46.0,30,,
+11145960605,The Coffee Station,The Coffee Station,cafe,55.7316069,12.5676058,Østerbro,4.9,49.0,30,,
+10825289826,Lagoni & Co.,Lagoni & Co.,cafe,55.695081,12.571759,Østerbro,3.9,39.0,30,https://www.lagoniogco.dk/,07:30-22:00; Sa-Su 08:30-22:00
+10743945794,Original Coffee Stubkaj,Original Coffee,cafe,55.709793,12.5948266,Østerbro,4.3,43.0,27,https://originalcoffee.dk/pages/stubkaj,07:00-18:00; Sa-Su 08:00-18:00; PH 08:00-16:00
+12468469452,Mazaco,Mazaco Café ApS,cafe,55.7095136,12.5948815,Østerbro,5.0,50.0,3,,We-Sa 15:00-20:00
+12709489959,El Amigo Østerbro,El Amigo ApS,cafe,55.704524,12.5808573,Østerbro,4.8,48.0,13,https://elamigo.dk/,10:30-21:00
+12736733673,Nordhus,Nordhus,cafe,55.7071234,12.5926533,Østerbro,4.2,42.0,23,https://nordhus.dk/nordhus-fonden/,Tu-Su 12:00+
+12779961223,Amator,Amator,cafe,55.7001781,12.5783862,Østerbro,4.8,48.0,30,,
+13017363997,MORI DK,Matcha MORI Café Atelier,cafe,55.7079025,12.5963018,Østerbro,4.5,45.0,29,https://moricph.dk/,07:30-19:00;Sa-Su 08:30-18:00
+12417470332,KAP .3,Kap3,cafe,55.7084937,12.5777412,Østerbro,4.3,43.0,30,,
+12468469411,Cafe Nord,Cafe Nordø,cafe,55.7069759,12.6018749,Østerbro,4.8,48.0,4,,
+11837798757,Atelier September Nordhavnen,Atelier September,cafe,55.7073187,12.5933154,Østerbro,4.0,40.0,30,https://cafeatelierseptember.com/,Mo-Fr 07:30-18:00;Sa-Su 09:00-17:00
+13442698404,Original Coffee Østerfælled Torv,Original Coffee Østerfælled Torv,cafe,55.7054035,12.5764892,Østerbro,4.0,40.0,3,,
+13452645757,La Cabra Nordhavn,La Cabra,cafe,55.7071731,12.592049,Østerbro,4.5,45.0,30,https://lacabra.com/pages/nordhavn,07:30-18:00; Sa-Su 08:00-18:00
+328226297,Eventyrkiosken,Eventyrkiosken,cafe,55.70297405,12.570095478426122,Østerbro,4.1,41.0,30,,
+13452645756,Lille Vie,Restaurant VIE,cafe,55.7073832,12.5937418,Østerbro,4.7,47.0,30,,Tu-Sa 11:00-18:00
+12952792169,Copenhagen Coffee Lab,Copenhagen Coffee Lab,cafe,55.7110847,12.5647811,Østerbro,4.2,42.0,29,,Mo-Su 07:00-19:00
+280955740,Hong Cheng,Hong Cheng,restaurant,55.7089635,12.5754032,Østerbro,3.8,38.0,30,https://hongcheng.dk/,13:00-23:00
+286402481,Le Saint Jacques,Le Saint Jacques,restaurant,55.7034223,12.5779306,Østerbro,4.4,44.0,30,https://www.lesaintjacques.dk/,"12:00-15:00,18:00-22:00; Sa 12:00-16:00,18:00-22:00; Su 12:00-15:00,17:00-22:00"
+298078187,Bindia Blegdamsvej,Bindia,restaurant,55.6986394,12.5761578,Østerbro,4.1,41.0,30,https://www.bindia.dk/,Mo-Su 16:00-21:00
+9283353179,A Dresscode,A Dresscode,restaurant,55.7000499,12.5940935,Østerbro,4.7,47.0,6,,
+8076215261,Le Lac,Le Lac,restaurant,55.696816,12.581625,Østerbro,4.6,46.0,30,https://www.lelac.dk/,11:00-23:00; Th-Sa 11:00-24:00; Su-Mo off
+8092337138,Hija de Sanchez Cantina,Hija de Sanchez Cantina,restaurant,55.7078534,12.5970153,Østerbro,3.8,38.0,30,https://lovesanchez.com/,"11:00-15:00, 17:00-21:30; Su-Tu off"
+8235550080,Captain H,Captain H,restaurant,55.697319,12.573688,Østerbro,4.4,44.0,30,,
+6673610071,Wokshop,Wokshop Østerbro,restaurant,55.7002445,12.5772079,Østerbro,4.5,45.0,30,https://www.wokshop.dk/oesterbro/,"Su-Th 11:30-21:00; Fr,Sa 11:30-22:00"
+279183730,Kafe Kapers,Kafe Kapers,restaurant,55.7050842,12.5768017,Østerbro,3.7,37.0,30,https://www.kafekapers.dk/,Su-Th 09:00-24:00; Fr-Sa 09:00-01:00
+5118447349,Corsa Pizza,Corsa Pizza Nordhavn,restaurant,55.7066274,12.5964343,Østerbro,4.2,42.0,30,https://corsapizza.dk/,12:00-23:00
+4589341695,Lupa,Bistro Lupa,restaurant,55.7035065,12.5851589,Østerbro,4.7,47.0,30,https://www.bistrolupa.dk,11:00-22:00; Sa 10:00-22:00; Su-Tu off
+4393789048,Otto,Otto,restaurant,55.6979574,12.5936223,Østerbro,4.0,40.0,29,,
+4506468277,Det Simrer,Det Simrer,restaurant,55.7033707,12.5852357,Østerbro,4.4,44.0,30,https://detsimrer.dk/,11:30-22:00; Sa 10:00-22:00; Su 10:00-21:30
+3997565318,OHO Thai Food,OHO autentisk thaimad,restaurant,55.7011678,12.5801946,Østerbro,4.6,46.0,30,,
+5155844061,Tavola Calda,Tavola Calda,restaurant,55.731353,12.56454,Østerbro,4.6,46.0,30,https://www.ca-cucina.dk/tavola-calda/,17:30-22:00; Su-Tu off
+9942956373,Koreansk BBQ,Seoul Koreansk B.B.Q - Nordhavn,restaurant,55.7075182,12.5968605,Østerbro,4.6,46.0,30,https://www.koreanskbbq.dk/,12:00-22:00; Fr-Sa 12:00-24:00
+9803937901,Kanagawa Sushi,Kanagawa sushi,restaurant,55.7036591,12.5874645,Østerbro,4.5,45.0,30,https://www.kanagawasushi.dk/,"Mo-Su,PH 14:00-22:00"
+9351158460,Maekhong,Maekhong Thai Take Away,restaurant,55.6958568,12.5728961,Østerbro,4.6,46.0,30,,
+9236236621,Panza,Panza,restaurant,55.6950428,12.5693931,Østerbro,4.7,47.0,30,https://panza.dk/,17:00-23:00 ; Sa 17:00- 24:00; Su-Mo off
+8316167657,Comwell Copenhagen Portside,Comwell Copenhagen Portside Dolce by Wyndham,restaurant,55.7126955,12.5937576,Østerbro,4.3,43.0,30,https://comwell.com/hoteller/copenhagen-portside,
+9841200324,Svovl,SVOVL - private dining - events - pop-up,restaurant,55.7059768,12.579502,Østerbro,4.7,47.0,16,https://rasmuskjaer.dk/svovl/,Th 18:00-20:00
+12736818152,Arnfeldt København,Arnfeldt København,restaurant,55.6979552,12.5827481,Østerbro,4.5,45.0,30,https://arnfeldthotel.dk/copenhagen,
+12373511052,Hooked Østerbro,Fiskerestaurant Hooked Østerbro,restaurant,55.7013809,12.5771052,Østerbro,4.5,45.0,30,,
+6673610070,John & Woo,John&Woo Nordhavn,restaurant,55.706779,12.597831,Østerbro,4.3,43.0,30,https://www.johnogwoo.dk/,"Mo-Th 10:00-23:00; Fr,Sa 10:00-24:00; Su 10:00-22:00"
+5626862949,Ramen To Bíiru,Ramen to Bíiru Østerbro,restaurant,55.7017375,12.5810648,Østerbro,4.3,43.0,30,https://mikkeller.com/locations/ramen-to-biiru-osterbro,Mo-Su 12:00-21:00
+5961450906,Hanzo Østerbro,Hanzō Østerbro,restaurant,55.7040289,12.5771735,Østerbro,4.2,42.0,30,https://www.madklubben.dk/restauranter/koebenhavn/hanzo/osterbro,17:00 -23:00 ; Fr-Sa 17:00-24:00; Su-Tu off
+5273679997,Silo Cph,Silo CPH,restaurant,55.7081532,12.597972,Østerbro,4.2,42.0,30,https://silocph.dk/,12:00-23:00; Su 10:00-15:30; Mo-We off
+5626862947,Coq en Pâte,Coq en Pate,restaurant,55.7136261,12.5770248,Østerbro,4.6,46.0,30,https://www.coqenpate.dk/,17:00-22:00
+7684795890,Hind,Hind Indisk Restaurant,restaurant,55.7129214,12.5686768,Østerbro,4.7,47.0,30,https://hindindisk.dk/,16:00-21:30; Sa 15:00-21:30; Su 16:00-21:30
+4025723946,Shimizu,Shimizu Østerbro,restaurant,55.7169093,12.5769753,Østerbro,4.1,41.0,30,,Mo-Su 12:00-22:00
+3872240462,Kashmir,Kashmir,restaurant,55.6989421,12.5874463,Østerbro,4.0,40.0,30,https://www.kashmir-restaurant.dk/,17:00-21:00
+3997565314,Royal Cuisine,Royal Cuisine,restaurant,55.7082863,12.5578782,Østerbro,4.1,41.0,30,https://royalcuisine.dk/,Mo-Su 14:00-22:00
+3999367664,Ristorante Tio Mario's,Tio Marios,restaurant,55.6983219,12.5939267,Østerbro,4.6,46.0,30,https://tiomarios.dk/,11:00-22:00; Sa-Su 12:00-22:00
+738164607,Taormina,Restaurant Taormina v/Mukuntharaj Karunaratnam,restaurant,55.6985159,12.5811113,Østerbro,4.3,43.0,30,https://www.taormina.dk/,Mo-Sa 17:00-24:00
+1674345539,Geranium,Geranium,restaurant,55.7037103,12.5720401,Østerbro,4.7,47.0,30,https://www.geranium.dk/,"We 18:30-24:00; Th-Sa 12:00-15:30,18:30-24:00 ""last reservation 13:30 for lunch, 21:00 for dinner"""
+5124146241,Restaurant Grim,Restaurant Grim,restaurant,55.6946659,12.5706939,Østerbro,4.5,45.0,30,https://www.restaurantgrim.dk/,We-Sa 17:30-23:30
+4717234777,Solène,Solène,restaurant,55.7060862,12.5782646,Østerbro,4.3,43.0,11,https://donda.dk/solene/,"Fr-Sa 09:00-16:00,17:00-24:00; Su 09:00-16:00; We-Th 17:00-24:00"
+4881585260,Gro spiseri,Gro Spiseri,restaurant,55.7112828,12.564172,Østerbro,4.4,44.0,30,https://grospiseri.dk,"Mo,Th,Fr 17:30-23:00; Sa,Su 10:00-23:00"
+512049155,Romarin,Restaurant Romarin,restaurant,55.6962411,12.5736203,Østerbro,3.9,39.0,30,https://restaurant-romarin.dk/,Mo-Sa 17:00-23:30
+3799815317,Indian Maharaja,Maharaja Indian Restaurant,restaurant,55.7043566,12.5869692,Østerbro,3.8,38.0,30,https://restaurantmaharaja.dk/,12:00-22:30
+1781913430,Hos Fischer,Hos Fischer,restaurant,55.7017253,12.5807559,Østerbro,4.0,40.0,30,https://hosfischer.dk/,We-Sa 11:30-22:00
+1449431262,Yuan Hong,Yuan Hong,restaurant,55.7131196,12.5738763,Østerbro,4.5,45.0,30,,Mo-Su 13:00-22:00
+13452645754,Fanico Cph,Fanico,restaurant,55.7097123,12.5944609,Østerbro,4.9,49.0,30,,
+12811866055,Ikigai,IKIGAI,restaurant,55.6989422,12.5793436,Østerbro,4.3,43.0,27,https://www.ikigaicph.dk/,09:30-18:00; Fr 09:30-17:00;Sa-Su 10:00-16:30; Mo off
+12866932925,Sushi Anaba,Sushi Anaba,restaurant,55.7064695,12.6022452,Østerbro,4.9,49.0,30,https://www.sushianaba.com/,
+13452645755,ESSE Restaurant,ESSE Restaurant,restaurant,55.7068122,12.593848,Østerbro,5.0,50.0,24,https://esserestaurant.dk/,Tu-Sa 18:00-24:00; Su-Mo off
+13059514756,Restaurant KOAN,Restaurant Koan,restaurant,55.6955606,12.5998845,Østerbro,4.7,47.0,30,https://www.koancph.dk/,"Tu-Fr 18:00-24:00; ""occational Sa 18:00-24:00"""
+13479119394,India Royale Nordhavn,India Royale Nordhavn,restaurant,55.7070394,12.5977321,Østerbro,4.7,47.0,16,https://indiaroyale.dk/en/indisk-restaurant-nordhavn/,
+11751815870,MIMINO,Mimino,restaurant,55.7077514,12.5770616,Østerbro,4.2,42.0,30,,
+12459617359,Another Pizza,Another Pizza,restaurant,55.7078071,12.5770709,Østerbro,4.3,43.0,30,,"Mo, Tu 15:00-21:00; We 15:00-22:00; Th-Su 12:00-22:00"
+12157417960,Sushi Nord,Sushi Nord,restaurant,55.7065615,12.5958044,Østerbro,4.8,48.0,30,https://sushinord.dk/,
+11750463642,Pier 3,Pier 3 Nordhavn,restaurant,55.7093662,12.5947902,Østerbro,4.4,44.0,30,,Mo-Sa; Su off
+12732170615,Ramen Hokkaido Nordhavn,Ramen Hokkaido Nordhavn,restaurant,55.7080239,12.596424,Østerbro,4.5,45.0,30,https://ramenhokkaido.dk/,13:00-21:30; Sa-Su 12:30-22:00
+11837818533,Meyers Post,Brasserie Post,restaurant,55.6995976,12.5749903,Østerbro,3.8,38.0,30,https://meyers.dk/restauranter/post/,
+5730583501,Bicycle Brewing,Bicycle Brewing - Brewery Taproom & Bar,bar,55.7055585,12.5793537,Østerbro,4.8,48.0,30,,Th-Sa 16:00-22:00
+2120271819,Frihavnskroen,Frihavnskroen,bar,55.7068296,12.5857491,Østerbro,3.9,39.0,30,,Mo-We 12:00-22:00; Th 12:00-24:00; Fr 12:00-02:00; Sa 11:00-02:00; Su 11:00-20:00
+2120271818,Bassinet,Bassinet,bar,55.7063599,12.5833171,Østerbro,4.5,45.0,30,,"PH,Mo-Su 09:00-24:00"
+2102146391,X-pressen,Bodega X-PRESSEN,bar,55.7058942,12.5786014,Østerbro,4.1,41.0,30,,Mo-Su 10:00-01:00
+2102142194,TAP10,Tap10,bar,55.7048999,12.5776915,Østerbro,4.0,40.0,30,http://bunkerbeer.dk/14/index.php/da/olbaren-tap10,"Tu-Th 14:00-24:00, Fr-Sa 14:00-02:00; week 30-31 off"
+1141451331,Bubbles,Bubbles Bar,bar,55.7059235,12.5789264,Østerbro,4.3,43.0,30,http://www.bubblesbar.dk/,"18:00-03:00, We-Th 16:00-24:00, Su-Tu off"
+1278093389,Perikles Bodega,Perikles,bar,55.7141553,12.5717271,Østerbro,4.2,42.0,30,,
+738164312,Holstein Bodega,Holstein,bar,55.6987309,12.5812029,Østerbro,4.0,40.0,30,,08:00-02:00
+4330149164,Parken Bar,Parken,bar,55.701691,12.572473,Østerbro,4.2,42.0,30,,
+4558623949,Fyret,Cafe Fyret,bar,55.7035356,12.5899983,Østerbro,4.3,43.0,30,,
+4558623948,Chevy's,Chevy's,bar,55.7037349,12.5900058,Østerbro,4.4,44.0,30,,Mo-We 10:00-22:00; Th-Sa 10:00-02:00; Su off
+5017818069,Beviamo Winebar,Restaurant Beviamo by Rufino,bar,55.7024313,12.583614,Østerbro,4.2,42.0,30,,"Mo-Th 16:00-22:00; Fr,Sa 16:00-22:00"
+4961986412,Cafe Strandlyst,Café Strandlyst,bar,55.7126998,12.5768917,Østerbro,4.6,46.0,30,,12:00-24:00; Mo off
+10098322600,Paris 90,Paris90,bar,55.6973929,12.5840912,Østerbro,5.0,50.0,11,https://paris90.dk/,Mo-Fr 11:00-18:00; Sa 10:30-17:00
+9762932498,Husted Centralen,Centralen - Husted Vin,bar,55.7078454,12.595662,Østerbro,4.2,42.0,30,,"Mo,Tu 10:00-22:00; We,Th 10:00-23:00; Fr,Sa 10:00-24:00; Su 12:00-18:00"
+9352986218,TidTilVin Kargo,KARGO CPH,bar,55.7167402,12.5983032,Østerbro,4.0,40.0,25,https://tidtiloko.dk/,
+6036542117,Hermod Bodega,Hermod Bodega,bar,55.7078925,12.5778792,Østerbro,4.0,40.0,30,,"Mo-We 12:00-02:00, Th-Sa 12:00-05:00, Su 12:00-22:00"
+8076215258,Grain & Grapes,Grain and Grapes Pub,bar,55.703108,12.585711,Østerbro,4.9,49.0,20,,Mo-Th 16:30-22:30; Fr 16:30-23:30; Sa 16:00-22:30
+6786112500,Barley Bar,Barley Bar,bar,55.7127323,12.5778113,Østerbro,5.0,50.0,9,https://barleybar.dk/,15:00-22:00; Fr-Sa 13:00-24:00; Su 13:00-22:00
+13031991873,Isola,Isola,bar,55.7097312,12.5678346,Østerbro,4.9,49.0,19,,
+13048596425,ÅBEN Nordhavn,ÅBEN Nordhavn,bar,55.7072808,12.5925786,Østerbro,4.4,44.0,27,https://www.aabenbryg.dk/nordhavn,Mo-Tu 15:00-22:00; We-Th 15:00-24:00; Fr-Sa 13:00-24:00; Su 13:00-20:00
+13059514755,Skurets Vinsalg,Langelinieskurets Vinbar,bar,55.6964156,12.6000273,Østerbro,4.8,48.0,10,https://www.skuretsvinsalg.dk/,We-Sa 11:00-18:00
+307614912,Bryggens Spisehus,BRYGGENS SPISEHUS,cafe,55.6669073,12.5763106,Amager Vest,4.0,40.0,30,https://bryggens.dk/,Mo-Fr 08:00-23:00; Sa-Su 09:00-23:00
+1369086109,Norm,Norm,cafe,55.6499787,12.6124431,Amager Vest,4.7,47.0,30,,
+1141447744,Wulff & Konstali Islands Brygge,Wulff & Konstali,cafe,55.6654323,12.5780741,Amager Vest,4.2,42.0,30,https://www.wogk.dk/,"Mo-Fr 07:00-19:00; Sa,Su 07:00-18:00"
+899170201,Cafe Alma,Café Alma,cafe,55.6654831,12.5786331,Amager Vest,4.0,40.0,30,https://cafealma.dk/,Sa-Th 10:00-24:00; Fr 10:00-02:00
+4549004196,Espresso House Fields 1.,Espresso House,cafe,55.6301213,12.5776508,Amager Vest,3.6,36.0,30,,Mo-Su 10:00-20:00
+4436489215,Roast Coffee,Roast Coffee,cafe,55.6683381,12.5795336,Amager Vest,4.9,49.0,30,,"Mo-Fr 07:00-17:00; Sa,Su 09:00-17:00"
+4489479206,Cafe Analog,Cafe Analog,cafe,55.6599894,12.5909459,Amager Vest,4.8,48.0,24,https://cafeanalog.dk/,Mo-Th 08:00-15:30; Fr 08:00-13:30
+4394869434,Bingo,Bingo 156,cafe,55.655023,12.609806,Amager Vest,4.5,45.0,30,http://facebook.com/bingomadkaffevin/,Mo-Fr 08:00-18:00; Sa-Su 09:00-18:00
+4422968391,Tobi's Cafe,TOBIs,cafe,55.6649443,12.5814064,Amager Vest,4.4,44.0,30,http://www.tobiscafe.dk,Mo 08:00-19:00; Tu-Sa 08:00-23:00; Su off
+4569331142,Palæo Fields,Palæo,cafe,55.6301366,12.5787771,Amager Vest,4.3,43.0,30,,Mo-Su 10:00-20:00
+10909998421,Bryggens tehus,Bryggens tehus,cafe,55.6656782,12.578415,Amager Vest,4.9,49.0,30,,Tu-Fr 12:00-17:30; Sa 12:00-16:00
+10920282671,Nors,NORS Food & Drink,cafe,55.6578491,12.5672511,Amager Vest,4.8,48.0,30,,
+11293448285,Bella's Coffee Lab,Bellas Coffee Lab Roastery,cafe,55.6377155,12.5816288,Amager Vest,4.8,48.0,30,,"Mo-Fr 07:00-18:00; Sa,Su 09:00-18:00"
+11840948658,Joe & The Juice,Joe & The Juice,cafe,55.6385323,12.5804278,Amager Vest,3.2,32.0,22,https://www.joejuice.com/store/994,
+8223382244,Lagkagehuset,Lagkagehuset,cafe,55.6292395,12.5802557,Amager Vest,3.7,37.0,30,,"Mo-Fr 06:30-18:00; Sa,Su 07:00-17:00"
+9212856521,Sneezing fruits,Sneezing Fruits,cafe,55.6627195,12.5758015,Amager Vest,4.8,48.0,30,,Mo-Fr 08:00-16:00; Sa-Su 09:00-16:00
+9555199756,Konsjös Ørestad Syd,Konsjös,cafe,55.6194758,12.572468,Amager Vest,4.4,44.0,30,https://www.konsjos.dk/,
+10833912069,KAYs Madbodega,Kays,cafe,55.6306797,12.5805973,Amager Vest,4.3,43.0,30,,08:00-16:00; Fr 08:00-21:00
+7705669347,Café Nabo,Café Nabo,cafe,55.63164,12.579344,Amager Vest,4.3,43.0,30,,
+8089020101,Cava Cafe,Cava Café - Brunch,cafe,55.6633881,12.5975316,Amager Vest,4.6,46.0,30,https://cavacafe.dk/,09:00-22:00
+7287901884,HOFOR Cafe,HOFOR,cafe,55.6397942,12.5842278,Amager Vest,3.1,31.0,8,,
+7240865887,HK Danmark,HK Danmark,cafe,55.6677567,12.5834297,Amager Vest,3.5,35.0,6,,
+5739431035,Café Slusen,Cafe Slusen,cafe,55.6425764,12.5528384,Amager Vest,4.3,43.0,30,,Mar-Nov Tu-Th 10:00-22:00; Mar-Nov Fr 10:00-23:00; Mar-Nov Sa 11:00-13:00; Mar-Nov Su 11:00-22:00
+12954791130,Cadence down under,Cadence Down Under,cafe,55.6635218,12.5862358,Amager Vest,3.9,39.0,22,https://www.cadencecph.dk/,
+12954825394,Bryggen 11 Is og café,Bryggen 11,cafe,55.6681594,12.578809,Amager Vest,4.2,42.0,30,https://www.bryggen11.dk/,
+12986495580,JINSEI,JINSEI Coffee Cart,cafe,55.6559788,12.5647183,Amager Vest,4.8,48.0,24,https://www.jinsei.dk/,08:00-16:00; Mo off
+307614875,Aristo,Aristo Restaurant,restaurant,55.6692418,12.5791679,Amager Vest,4.0,40.0,30,https://www.restaurantaristo.dk/,Mo-Fr 11:00-21:30; Sa 11:00-22:00; Su 10:00-20:00
+115167440,Ingolfs Kaffebar,Ingolfs Kaffebar,restaurant,55.6501334,12.6119742,Amager Vest,4.4,44.0,30,https://www.ingolfskaffebar.dk/,Mo-Tu 10:00-22:00; We-Sa 10:00-24:00; Su 10:00-21:00
+9153165418,Puls Kitchen & Bar,Puls Kitchen & Bar,restaurant,55.6316349,12.5749114,Amager Vest,4.2,42.0,30,https://www.pulskitchen.dk/,Mo-Th 11:00-22:00; Fr 11:00-24:00; Sa 10:00-24:00; Su 10:00-22:00
+10833912062,Sensu Sushi,Sensu Sushi & Izakaya,restaurant,55.6178115,12.5689088,Amager Vest,4.5,45.0,30,,
+12831796285,Restaurant BARK,Restaurant BARK,restaurant,55.6272078,12.5772914,Amager Vest,3.9,39.0,30,https://www.restaurantbark.dk/,"Mo-Fr 12:00-14:00, Mo-Sa 17:00-24:00, Su 15:00-22:00"
+870361950,Hatoba,Hatoba,restaurant,55.6684525,12.5792029,Amager Vest,4.6,46.0,30,http://hatoba.dk,Mo-Th 14:00-21:30; Fr 14:00-22:30; Sa 12:00-22:30; Su 12:00-21:30
+1595066431,Barshu,Barshu,restaurant,55.6679838,12.5967108,Amager Vest,4.3,43.0,30,https://barshu.dk/,Mo-Su 12:00-22:00
+810628532,Terrassen,Terrassen,restaurant,55.6165143,12.5706189,Amager Vest,4.4,44.0,6,https://www.terrassen.cafe/,mo-fr 12:00-22:00; sa-su 10:30-22:00
+6369207890,Sukaiba,SUKAIBA,restaurant,55.6395289,12.5783056,Amager Vest,4.0,40.0,30,https://www.sukaiba.dk/,
+7228416822,Everest Curry,Everest Curry,restaurant,55.6677745,12.5792116,Amager Vest,3.8,38.0,30,,
+4004602606,Filini,Filini Restaurant,restaurant,55.6673341,12.5858715,Amager Vest,3.7,37.0,30,https://www.radissonblu.com/da/scandinaviahotel-koebenhavn/restauranter,
+4004010507,Sushi factory amager,Sushi Factory Amager,restaurant,55.663809,12.600796,Amager Vest,4.1,41.0,30,,Mo-Su 15:00-22:00
+3998934134,Restaurant Den Lykkelige Familie,Den Lykkelige Familie,restaurant,55.655626,12.603993,Amager Vest,4.0,40.0,30,http://www.denlykkeligefamilie.dk/,13:00-22:00; Fr-Su 12:00-22:00; Mo off; Dec 24-25 off
+2437951473,Scarpetta - Islands Brygge,Scarpetta,restaurant,55.6572827,12.5667896,Amager Vest,4.2,42.0,30,https://cofoco.dk/da/restauranter/scarpetta-islands-brygge/,Mo-Su 17:30-24:00
+1854768183,Rasoi,Rasoi,restaurant,55.6350236,12.5822757,Amager Vest,4.1,41.0,30,https://www.rasoi.dk/,"Mo-Th 17:00-22:00; Fr,Sa 17:00-23:00; Su 17:00-22:00"
+3966029643,Milano Restaurant,MILANO - Restaurant & Pizzaria,restaurant,55.6302032,12.5780316,Amager Vest,3.9,39.0,30,,Mo-Su 10:00-20:00
+3922414573,The American Restaurant & Diner,The American,restaurant,55.6298278,12.5776373,Amager Vest,3.7,37.0,30,https://www.theamericanfields.dk/,Mo-Su 11:00-21:30
+3989110709,Punjabi,Punjabi,restaurant,55.6511422,12.611926,Amager Vest,3.8,38.0,30,http://www.punjabii.dk/,16:00-22:00
+3799572492,CHAHBAR,Chahbar by Flames Pakistani,restaurant,55.6629911,12.6015958,Amager Vest,4.4,44.0,30,https://www.theflames.dk/,11:00-18:30
+4003450022,Islands Brygge Wok,IslandsBrygge Wok,restaurant,55.6639807,12.580112,Amager Vest,3.9,39.0,30,https://islandsbryggewok.dk/,16:00-22:00
+3999955458,Bindia Amagerbrogade,Bindia,restaurant,55.6564242,12.6091025,Amager Vest,4.0,40.0,30,https://www.bindia.dk/,Mo-Su 16:00-21:00
+6713377743,Asda,ASDA,restaurant,55.6652116,12.5994307,Amager Vest,4.8,48.0,3,,
+6755536693,Restaurant Cyprus,Cyprus,restaurant,55.6308694,12.5760643,Amager Vest,2.8,28.0,30,,
+5418382921,Fatty's,Fatty’s,restaurant,55.666441,12.580536,Amager Vest,4.5,45.0,30,https://fattys.dk,Mo-Su 11:30-21:00
+305260437,Chili's,Chilis Pizza,restaurant,55.6345603,12.5885828,Amager Vest,3.9,39.0,30,https://chilispizza.dk/,Mo-Su 14:00-22:00
+280679726,Deep,Deep Indisk,restaurant,55.666871,12.597726,Amager Vest,3.9,39.0,30,https://www.deeprestaurant.dk/,15:00-23:00
+11293437286,Nozomi,Nozomi,restaurant,55.6377829,12.5821087,Amager Vest,4.4,44.0,30,https://nozomi.dk/sushi-paa-amager/,Mo-Su 12:00-22:00
+11293447525,Dej Bella,DEJ Bella,restaurant,55.6377887,12.5818216,Amager Vest,4.0,40.0,30,https://www.dej.dk/dej-bella/,Mo-Th 11:30-22:00; Fr-Sa 11:30-23:00; Su 11:30-22:00
+11840948659,Bistro mig og Annie Ørestad,Bistro Mig og Annie - Restaurant Ørestad,restaurant,55.6377935,12.5804614,Amager Vest,4.1,41.0,30,https://migogannie.dk/mig-og-annie-oerestad/,
+5054673183,Nöah,Café Nöa'h,restaurant,55.6549809,12.5648693,Amager Vest,3.8,38.0,30,https://www.xn--nah-sna.dk/,"Mo-Th,Su 10:00-21:00; Fr-Sa 10:00-23:00"
+915114019,Giin Khao,Giin Khao Thai,restaurant,55.6663991,12.5982718,Amager Vest,4.1,41.0,30,https://www.giinkhao.dk/,Mo-Su 12:30-22:30
+12886743185,Kow,KOW,restaurant,55.6524802,12.593021,Amager Vest,4.7,47.0,30,https://kowwok.dk/,15:00-21:00
+13443049151,Martini House,Martini House,restaurant,55.6617534,12.5980009,Amager Vest,4.9,49.0,17,,
+12886372966,Elippa,Elippa,restaurant,55.6382798,12.5822251,Amager Vest,4.5,45.0,30,https://elidebrands.dk/restaurant/elippa/,09:00-22:00; Fr-Sa 09:00-23:00
+12886372964,Rangoli Bella,Rangoli,restaurant,55.6384572,12.581131,Amager Vest,4.4,44.0,30,https://rangoli.dk/,16:00-22:00; Fr-Sa 12:00-22:30;Su 12:00-22:00
+3999955460,Bones Amager,Bone's Amager,restaurant,55.6572864,12.6085209,Amager Vest,4.1,41.0,30,https://www.bones.dk/Restaurant/Amager/Se-menukortet.aspx,Mo-Fr 16:30-22:00; Sa-Su 11:30-22:00
+4006260937,Blue Elephant,Restaurant Blue Elephant Copenhagen,restaurant,55.6671884,12.5858004,Amager Vest,3.9,39.0,30,http://www.blueelephant.dk/,17:00-23:00; Su off
+532495503,Kareten,Restaurant Kareten,restaurant,55.6647417,12.599422,Amager Vest,4.5,45.0,30,https://kareten.dk/kareten/,"Tu-Th 17:00-22:00; Fr,Sa 17:00-23:00"
+746248896,Ponte Vecchio,Ponte Vecchio,restaurant,55.6656284,12.5754894,Amager Vest,4.2,42.0,30,https://pontevecchio.dk/,Mo-Fr 12:00-22:00; Sa-Su 15:00-22:00; Dec-Feb Su off
+8115001031,Roland Bar,Roland,bar,55.662793,12.591147,Amager Vest,4.4,44.0,3,,
+4436489213,Scrollbar,ScrollBar,bar,55.6593211,12.590689,Amager Vest,4.5,45.0,13,https://scrollbar.dk,
+4004309540,Amager Bryghus Taproom Bryggen,Amager Bryghus Taproom Bryggen,bar,55.665826,12.578507,Amager Vest,4.5,45.0,30,,"Mo,Tu 15:00-23:00; We,Th 15:00-24:00; Fr,Sa 14:00-24:00; Su 13:00-21:00"
+4001191951,Tingkroen,Tingkroen,bar,55.6577871,12.6026326,Amager Vest,4.5,45.0,30,,Mo-Sa 10:00-24:00; Su10:00-22:00
+746251105,Café Haraldsborg,Cafe Haraldsborg,bar,55.6675771,12.5780731,Amager Vest,4.4,44.0,30,,Mo-Su 10:00-02:00
+746251544,Isbjørnen,Isbjørnen Bar,bar,55.6678361,12.5785286,Amager Vest,4.3,43.0,30,,Mo-Su 12:00-24:00
+1862807125,Hatten Bar,Hatten Bar,bar,55.6537447,12.5909462,Amager Vest,4.9,49.0,12,,
+4557103882,Haabet Bodega Bar,Haabet Bodega Bar,bar,55.6674267,12.5972606,Amager Vest,4.3,43.0,30,http://haabetbodegabar.dk/,"Mo-Th 16:00-24:00, Fr-Sa 15:00-24:00"
+12741576266,Kellervenner,Kellervenner,bar,55.6647848,12.599493,Amager Vest,4.8,48.0,10,https://kareten.dk/da/kellervenner/,"We 16:00-24:00, Th 16:00-01:00, Fr,Sa 16:00-02:00; Su-Tu off"
+11840948668,Stamsted,Stamsted,bar,55.6199862,12.568745,Amager Vest,4.7,47.0,30,,"Tu 15:00-22:00; We,Th 15:00-23:00; Fr,Sa 15:00-24:00; Su,Mo off"
+11177525303,Gensyn,Gensyn,bar,55.665635,12.5945148,Amager Vest,4.4,44.0,30,,"Tu 16:00-23:00, We 16:00-24:00, Th 16:00-01:00, Fr 15:00-02:00, Sa 16:00-02:00; Su off"
+8119008300,Fair Play,Fair Play,bar,55.6593805,12.6024967,Amager Vest,4.1,41.0,30,,
+8184307398,Klangbar,Klangbar,bar,55.6572408,12.5890611,Amager Vest,4.1,41.0,5,https://www.drkoncerthuset.dk/dit-besoeg/mad-og-drikke/klangbar/,
+7833198996,Bullseye,Bullseye,bar,55.6646895,12.5999346,Amager Vest,4.3,43.0,30,,Tu-Th 16:00-22:00; Fr-Su 14:00-22:00
+8117585795,Café Englandshus,Cafe Englandshus,bar,55.6577524,12.6064559,Amager Vest,4.0,40.0,30,,Mo-Su 10:00-02:00
+8117585792,Gorms Kro,Gorms Kro,bar,55.643491,12.615406,Amager Vest,4.4,44.0,30,,"Mo-Th 10:00-24:00, Fr,Sa 10:00-02:00, Su 10:00-22:00"
+12886372962,BeA Bar - Italian Wine & deli,"Bea Bar, Italian Wine & Deli",bar,55.6387312,12.581538,Amager Vest,4.9,49.0,30,https://www.beawineandfood.com/pages/bea-bar,
+13317995047,Bootleggers Bryggen,Bootleggers Islands Brygge,bar,55.6665173,12.5804102,Amager Vest,4.6,46.0,30,https://bootleggers.dk/bryggen/,
+13476588702,Royal Arena - 0.1 Vinyl Room,Royal Arena Copenhagen,bar,55.6256155,12.5732699,Amager Vest,4.4,44.0,30,,
+3953562028,Couloir,Couloir To-Go,cafe,55.661509,12.63156,Amager Øst,3.9,39.0,15,https://couloir.dk/,Mo-Fr 11:00-22:00; Sa-Su 10:00-22:00
+3999971659,Copenhagen Cable Park Café,Copenhagen Cablepark,cafe,55.6806971,12.6205835,Amager Øst,4.6,46.0,30,https://www.ccp.dk/cafe,
+4955456895,Boheme,Boheme,cafe,55.6646137,12.6046561,Amager Øst,4.6,46.0,30,https://www.bohemekaffebar.com/,Mo-Su 10:00-17:00
+4402401625,Mad & Kaffe Amager,Mad & Kaffe Amagerbro,cafe,55.6590627,12.6083776,Amager Øst,4.4,44.0,30,https://madogkaffe.dk/en,Mo-Sa 08:30-21:00; Su 08:30-20:00
+4398213812,Cafe Emmanuel,Cafe Emmanuel,cafe,55.660444,12.624129,Amager Øst,4.7,47.0,26,,"Tu,We,Fr-Su 13:00-19:00; Mo,Th,PH off"
+8111960798,The Nomad & The Bean,The Nomad & The Bean,cafe,55.6643343,12.6033393,Amager Øst,4.9,49.0,30,http://www.nomadandbean.com/,"Mo-Fr 08:00-17:00; Sa,Su 10:00-15:00"
+7313071771,Yellow Bird Coffee,Yellow Bird Coffee,cafe,55.6612344,12.6319102,Amager Øst,4.1,41.0,30,https://yellowbirdcoffee.dk/,07:30-17:00; Sa-Su 09:00-17:30
+7710815532,Cafe Fusion,Fusion,cafe,55.6676706,12.6267862,Amager Øst,4.7,47.0,30,https://www.cafefusion.dk/,11:00-21:00
+8089020100,Cafe Risico Amager,Café Risico Amager,cafe,55.6641764,12.6009895,Amager Øst,4.5,45.0,30,http://caferisico.dk/,Mo-Fr 15:00-20:00
+7138529863,Børneboblen,Børneboblen,cafe,55.666872,12.6159107,Amager Øst,4.6,46.0,30,,
+6754266538,Perlemor,PerleMors Kaffebar,cafe,55.659975,12.61416,Amager Øst,4.8,48.0,30,,
+5125941663,Alice,Alice,cafe,55.6684182,12.5970178,Amager Øst,4.5,45.0,30,https://www.alicecph.dk/,Mo-Fr 08:00-17:00; Sa-Su 09:00-17:00
+9333032383,Copenhagen Coffee Lab,Copenhagen Coffee Lab - Strandlodsvej,cafe,55.6638936,12.6225385,Amager Øst,4.4,44.0,30,https://copenhagencoffeelab.com/,Mo-Fr 07:30-18:00; Sa-Su 09:00-17:00
+8475915540,Vores Kaffebar,Vores Kaffebar,cafe,55.6652582,12.6077914,Amager Øst,4.7,47.0,30,https://voreskaffebar.dk/,07:00-18:00; Sa-Su 09:00-18:00
+9294133946,Den Bette,Den Bette,cafe,55.6575857,12.612236,Amager Øst,4.8,48.0,30,,
+10990401763,La Madeleine,La Madeleine,cafe,55.6630252,12.6237849,Amager Øst,4.4,44.0,30,https://www.lamadeleinecake.com,Tu-Th 17:00-22:00; Fr 17:00-23:00; Sa 08:30-23:00; Su 08:30-15:00
+10790042795,Original Coffee,Original Coffee Strandlodsvej,cafe,55.6652455,12.6220178,Amager Øst,4.2,42.0,30,https://originalcoffee.dk/,Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00; PH 08:00-17:00
+9642934824,Gazelle Kaffebar,Gazelle Kaffebar,cafe,55.6549505,12.6104896,Amager Øst,4.7,47.0,22,,
+9556513831,Callisens,Callisens Café,cafe,55.6524459,12.6160859,Amager Øst,4.6,46.0,30,,
+8184786910,Espresso House - Amager Centret,Espresso House,cafe,55.6629094,12.6037449,Amager Øst,3.9,39.0,29,,
+8196791935,Nordic Roasting Cafe,Nordic Roasting Co,cafe,55.6690867,12.6150674,Amager Øst,4.9,49.0,30,,
+8184786911,Joe & The Juice,Joe & The Juice,cafe,55.6628424,12.60387,Amager Øst,3.1,31.0,30,,
+13476587895,Café Phenix - Amager,Cafe Phenix Amager,cafe,55.6618749,12.6302112,Amager Øst,4.2,42.0,12,https://www.cafephenix.dk/amager/,10:00-23:00
+12954825396,Coffice,COFFICE Coffee,cafe,55.666649,12.6108445,Amager Øst,5.0,50.0,30,https://coffice.dk/,
+12805056910,Another Coffee,Another Coffee,cafe,55.662848,12.6038118,Amager Øst,4.5,45.0,30,,
+13021016421,In balance studio & cafe,In balance studio & cafe,cafe,55.6681384,12.6262922,Amager Øst,5.0,50.0,10,https://www.inbalancestudiocafe.dk/,09:30-17:00;Sa-Su 09:30-13:30;Mo-Tu off
+319949905,Cibo Amager,Cibo,cafe,55.6623681,12.63261755176902,Amager Øst,3.9,39.0,30,https://www.cibo-bistro.dk,Mo-Th 11:00-22:00; Fr-Su 10:00-22:00
+10918330228,Chimi,Chimi Café & Restaurant,restaurant,55.658836,12.6097258,Amager Øst,4.7,47.0,30,https://chimifood.dk/,12:00-22:00; Sa-Su 11:00-22:00
+9338955256,Pulpo,Pulpo,restaurant,55.6646497,12.6292426,Amager Øst,4.4,44.0,30,https://pulpo.dk/,12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-17:00; Mo off
+10003832960,Ramen 88,RAMEN 88,restaurant,55.6643083,12.6226718,Amager Øst,4.3,43.0,30,https://r88.dk/,Mo-Su 12:00-21:30
+11438210501,Ælsk mad & vinbar,Ælsk Mad og Vinbar,restaurant,55.6645145,12.6006573,Amager Øst,4.8,48.0,30,,
+9067487941,Restaurant Sundby Sejl,Restaurant Sundby Sejl,restaurant,55.6644204,12.6318053,Amager Øst,3.9,39.0,30,https://restaurantsundbysejl.dk/,
+9156241500,Pirlo,Pirlo Vin | Osteria | Bar,restaurant,55.6644448,12.6219314,Amager Øst,4.6,46.0,30,https://pirlovinbar.dk/velkommen-til-pirlo/,16:00-24:00
+3998934136,Fresh Sushi,Fresh Sushi,restaurant,55.6638351,12.61804,Amager Øst,4.5,45.0,30,http://www.fresh-sushi.dk/,15:00-22:00; Sa-Su 12:00-22:00
+1574125494,Den Kinesiske Mur,Den Kinesiske Mur,restaurant,55.6455082,12.6149633,Amager Øst,3.9,39.0,30,https://www.denkinesiskemur.dk/,Mo-Su 16:30-21:30
+10835692120,Mahalle Amager,Mahalle Amager,restaurant,55.6618508,12.6298696,Amager Øst,3.5,35.0,30,https://mahalle.nu,Mo-Th 15:00-23:00; Fr-Su 12:00-23:00
+11056453600,KOBA Koreansk Barbeque,KOBA Koreansk Barbeque,restaurant,55.6464895,12.6145028,Amager Øst,4.4,44.0,30,https://koba-bbq.dk/,Mo-Th 16:00-21:30; Su 13:00-21:30; Fr 16:00-22:00; Sa 13:00-22:00
+9054731063,Kasai Sushi,Kasai Sushi,restaurant,55.6526953,12.6118561,Amager Øst,4.1,41.0,30,https://kasaisushi.dk/,Mo-Th 14:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00
+9067184659,Sushi Joint,Sushi Joint,restaurant,55.6585259,12.6346796,Amager Øst,4.4,44.0,30,https://sushi-joint.dk/,Mo-Th 15:00-22:00; Fr-Su 12:00-22:30
+9067184652,Pomodoro D'oro,Pomodoro D'oro,restaurant,55.6590358,12.6337695,Amager Øst,4.7,47.0,30,https://pomodorodoro.dk/,Mo off; Tu-Th 16:00-22:00; Fr-Su 12:00-22:00
+12886743189,Restaurant Kastrup Fort,Restaurant Kastrup Fort,restaurant,55.6486091,12.6402589,Amager Øst,4.2,42.0,30,https://www.kastrupfort.dk/,
+12914789847,På Molen,På Molen,restaurant,55.654532,12.6491214,Amager Øst,4.4,44.0,20,,
+3922414570,Salt & Pepper,Salt & Pepper,restaurant,55.6449878,12.6368397,Amager Øst,4.1,41.0,15,,11:00-23:00
+280679787,Rimini,Restaurant Rimini,restaurant,55.6681601,12.5971417,Amager Øst,4.1,41.0,30,https://rimini.dk/,Mo-Su 12:00-24:00
+13043832475,Maiya Nepali Kitchen,Maiya Nepali Kitchen,restaurant,55.6555911,12.6169271,Amager Øst,4.8,48.0,30,https://www.maiya.dk/,16:00-22:00
+6068837199,Dimsum & Sushi,Ja Dimsum Sushi Amager,restaurant,55.6671907,12.5980315,Amager Øst,4.4,44.0,30,,Mo-Sa 12:00-22:00; Su 12:00-21:30
+8137328706,Café 34,Cafe 34,bar,55.6565637,12.6124467,Amager Øst,4.2,42.0,22,,
+8119008305,Café Guldhuset,Guldhuset,bar,55.6644295,12.6081392,Amager Øst,3.9,39.0,22,,Mo-Su 15:00-22:00
+5041756421,Whammy Bar,Whammy Bar,bar,55.6655547,12.6135528,Amager Øst,4.3,43.0,30,https://www.whammybar.dk/,"Mo-Th,Su 15:00-24:00; Fr-Sa 15:00-02:00"
+6600229356,Vinøs Vinbar,Vinøs Vinbar & Vinhandel,bar,55.663505,12.6234122,Amager Øst,4.5,45.0,30,https://vinøs.dk,Tu-Th 15:00-22:00; Fr 14:00-23:00; Sa 13:00-23:00
+8119008303,Café Josephine,Josephine,bar,55.6616273,12.6074349,Amager Øst,4.5,45.0,30,,
+7830606835,CopenHill - Rooftop Bar,CopenHill,bar,55.6842537,12.6193249,Amager Øst,4.5,45.0,30,,
+10909820003,Kløvermarkens Cafe,Kløvermarkens Cafe,bar,55.67226,12.6083391,Amager Øst,4.3,43.0,8,,
+8146445536,Blue Raven,Blue Raven,bar,55.65831,12.608439,Amager Øst,4.5,45.0,30,https://www.blueravenbar.dk/,Tu-Sa 15:00-22:00; Su-Mo off
+8146445535,Holmbladet,Holmbladet,bar,55.6663302,12.6120932,Amager Øst,4.3,43.0,30,https://holmbladet.dk/,Su-Mo 12:00-00:00; Tu-Th 12:00-02:00; Fr-Sa 12:00-03:00
+8207872776,Cafe Sundet,Café Sundet,bar,55.659827,12.610603,Amager Øst,4.3,43.0,29,,
+1358980017,Jaguaren,Jaguar Bodega,bar,55.6643102,12.6032096,Amager Øst,4.1,41.0,30,,
+3106600429,Amagerhylden,Amagerhylden,bar,55.6626284,12.6043899,Amager Øst,4.3,43.0,30,http://www.amagerhylden.dk/,"Mo-Fr 10:00-19:00; Sa,Su 10:00-17:00"
+11961157607,F15mten,F15MTEN,bar,55.6646757,12.6038205,Amager Øst,3.9,39.0,25,,
+12886372937,Hop House Amager,Hop House - Amager,bar,55.6490916,12.61327,Amager Øst,4.6,46.0,30,https://www.hophouse.dk/,"Su-Th 14:00-24:00, Fr 13:00-02:00,Sa 12:00-02:00"
+12954791127,Bjørnen og De Tolv Haner,Bjørnen & de tolv haner vinbar / Amager,bar,55.664459,12.6026806,Amager Øst,4.6,46.0,20,https://www.detolvhaner.dk/,Mo-We 15:00-23:00; Th 15:00-24:00; Fr-Sa 14:00-24:00; Su 14:00-20:00
+2373138715,Cafe Sirius,Café Sirius,cafe,55.7051646,12.5331428,Bispebjerg,4.2,42.0,30,http://www.cafesirius.dk,Mo-Sa 10:00-23:00; Su 10:00-22:00
+3392492480,Bjerget,Cafe Bjerget,cafe,55.7163864,12.5318912,Bispebjerg,4.2,42.0,30,https://www.cafebjerget.dk/,"Mo-We 11:00-18:00; Th,Fr 11:00+; Sa 11:00-16:00"
+4286097029,Fovl,Fovl,cafe,55.7036994,12.5281424,Bispebjerg,4.4,44.0,30,,"Mo-We 08:00-17:30; Th,Fr 08:00-23:00; Sa 08:30-23:00; Su 08:30-17:00"
+4000534625,Café Kant,KANT Kaffebar & Eventspace,cafe,55.7022616,12.5358592,Bispebjerg,3.3,33.0,29,http://www.cafekant.dk,Mo-Fr 12:00-13:00
+4818936056,Kaffedepartementet,Kaffedepartementet,cafe,55.7077235,12.5250025,Bispebjerg,4.6,46.0,30,https://www.kaffedep.com,Mo-Su 08:00-20:00
+7180060862,Café Gazou,Café & Brasserie Gazou,cafe,55.6991379,12.529899,Bispebjerg,4.2,42.0,30,https://cafe-gazou.dk,Tu-Su 09:00-21:00; Mo off
+8088640462,Koryu,Koryu Sushi,cafe,55.7187569,12.5555325,Bispebjerg,3.9,39.0,30,https://koryusushi.dk/,12:00-21:30; Fr-Sa 12:00-21:30
+5961585590,Storm b café,Storm B,cafe,55.7095177,12.5246989,Bispebjerg,4.5,45.0,30,,Mo 08:00-17:00; Tu 09:00-21:30; We-Sa 08:00-21:30; Su 08:00-17:00
+9159451668,Flere Fugle Bageri,Flere Fugle,cafe,55.7085883,12.5217771,Bispebjerg,4.3,43.0,30,https://www.flerefugle.dk/,
+9033489975,Egestrand Kaffe & Tehus,Egestrand Kaffe & Tehus,cafe,55.7105324,12.5373977,Bispebjerg,4.7,47.0,30,,Mo-Su 08:00-18:30
+13017363993,Goose Deli,Goose Deli,cafe,55.7110605,12.5295965,Bispebjerg,4.6,46.0,30,,Th-Mo 09:00-16:00
+13031991866,Daves,Dave's,cafe,55.700597,12.533713,Bispebjerg,4.8,48.0,30,,Tu-Fr 17:00-23:00; Sa 12:00-23:00
+13319026940,Cafe Thoras,Cafe Thoras,cafe,55.7061157,12.5268434,Bispebjerg,4.6,46.0,4,https://www.thoravej29.dk/en/cafe-thoras,08:00-15:00
+9938231850,Liban Cuisine Nordvest,Liban Cuisine Nordvest,cafe,55.7036091,12.5326852,Bispebjerg,4.4,44.0,30,,
+13473623115,Cafe Soma,cafe soma,cafe,55.7063772,12.522062,Bispebjerg,5.0,50.0,6,,
+9222387821,Buakow a thai take away,Buakow Thai take away,restaurant,55.6970299,12.5259342,Bispebjerg,4.3,43.0,30,https://www.buakowthaitake.com/,15:00-21:00
+334488835,Tribeca NV,Tribeca Beer & Pizzalab,restaurant,55.7062497,12.5343603,Bispebjerg,4.1,41.0,30,https://www.tribecanv.dk/,Mo-Th 12:00-22:00; Fr-Sa 02:00-23:00; Su 05:00-21:00
+6689815444,Lebanon Restaurant,Lebanon Restaurant,restaurant,55.7031746,12.5303028,Bispebjerg,4.6,46.0,30,https://lebanonrestaurant.dk/,Mo-Su 09:00-23:00
+13470868301,Grillhouse,Grill House,restaurant,55.7270861,12.5248626,Bispebjerg,4.9,49.0,30,,
+3999936472,Behov,BEHOV Rentemestervej,restaurant,55.7091261,12.5194633,Bispebjerg,4.5,45.0,30,https://behovpizza.dk/aabningstider/,"Mo-Th,Su 11:00-21:00; Fr-Sa 11:00-22:00"
+4037441803,Gosushi,Go Sushi,restaurant,55.707882,12.532365,Bispebjerg,4.3,43.0,30,http://www.gosushi.dk/,"Mo,We,Th,Sa 15:00-21:00; Tu,Fr 13:00-21:00"
+3989110696,Cantinos,Cafe Cantinos,restaurant,55.713946,12.535047,Bispebjerg,4.3,43.0,30,,"PH,Mo-Su 10:00-22:00"
+11786615802,kima,kima,restaurant,55.701954,12.5339225,Bispebjerg,4.5,45.0,30,https://www.kimakima.dk/,
+9995990117,Injera,Injera,restaurant,55.7022544,12.5337482,Bispebjerg,4.3,43.0,30,https://injera.dk,
+8124919083,Laugskroen værtshus,Laugskroen,bar,55.7089492,12.5388346,Bispebjerg,4.2,42.0,23,,"Mo-Th 12:00-22:00; Fr 12:00-23:00; Sa 12:00-23:00; Su,PH 13:00-19:00"
+8130361800,Tomsgaards Cafe,Cafe Tomsgård,bar,55.7085946,12.5314784,Bispebjerg,4.1,41.0,23,,07:30-22:00
+8124919089,Café Fuglereden,Café Fuglereden,bar,55.7047135,12.5264504,Bispebjerg,4.5,45.0,30,https://cafefuglereden.dk/,"Mo-We 12:00-24:00, Th-Sa 12:00-02:00, Su 12:00-17:00"
+7296739573,Glentekroen,Glentekroen,bar,55.6979088,12.5354754,Bispebjerg,4.3,43.0,30,,
+5928394990,Mågekroen,Mågekroen,bar,55.702241,12.527665,Bispebjerg,3.8,38.0,24,,"Mo-Sa 11:00-24:00, Su 11:00-22:00"
+4593377197,Emdrup Bodega,Emdrup Bodega,bar,55.7180564,12.5563256,Bispebjerg,4.1,41.0,30,,"Su-Th 10:00-22:00, Fr,Sa 10:00-01:00"
+8124919082,Viggo Bar,Viggos Bar,bar,55.7083264,12.532336,Bispebjerg,4.0,40.0,30,,"Th-Sa 12:00-05:30, Su-Tu 12:00-01:30"
+8109952243,Mascot,Mascot Bodega,bar,55.6990602,12.5360293,Bispebjerg,4.3,43.0,30,,
+9645439907,Dortheas,Dortheasbar,bar,55.7099946,12.5172761,Bispebjerg,4.8,48.0,30,https://dortheasbar.dk/,"We 15:30-23:00, Th 15:30-23:00, Fr 15:00-01:00, Sa 14:00-01:00, Su 14:30-21:30"
+8130361801,Moonbar,Moon Club,bar,55.70631,12.539166,Bispebjerg,2.3,23.0,6,,
+12890612415,Gamma NV,Gamma NV,bar,55.7009959,12.534039,Bispebjerg,4.7,47.0,30,https://shop.gammabrewing.com/pages/nv,"Su-We 12:00-24:00,Th-Sa 12:00-02:00"
+12849706248,City bar,City Bar,bar,55.7024176,12.5332621,Bispebjerg,4.2,42.0,15,,
+11810226336,Bodega Konkylie,Bodega Konkylie,bar,55.7046052,12.532208,Bispebjerg,4.5,45.0,19,,
+11248179931,Den Lille,Den Lille,bar,55.6966362,12.527405,Bispebjerg,4.8,48.0,13,,
+9067467688,Bistronomi,Bistronomi Kitchen & Lounge - Amager Centret,cafe,55.6632443,12.6043902,Amager Øst,4.4,44.0,30,https://www.bistronomi.dk/,10:00-22:00; Su 10:00-17:00
+12798795912,Akmé,akmē,restaurant,55.7068401,12.5985869,Østerbro,5.0,50.0,23,https://www.akme.dk/,

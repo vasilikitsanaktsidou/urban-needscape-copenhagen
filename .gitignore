@@ -1,0 +1,29 @@
+# ---------------------------------------------------------------
+# Data policy: scraped Google Maps review text is never committed.
+# Only venue metadata (data/master_venues_metadata.csv) is tracked.
+# ---------------------------------------------------------------
+
+# Raw and processed review data
+master_venues_clean.csv
+*reviews*.csv
+scraper.log
+
+# Derived binary artifacts (regenerable from the notebooks)
+*.npy
+*.npz
+*.pkl
+
+# But keep the tracked metadata file even though data/ patterns exist
+!data/master_venues_metadata.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
